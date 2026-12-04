@@ -273,7 +273,7 @@ nav:
         - Guidelines: resources/mobilitydata-recommendations/gtfs-realtime-service-alerts/guidelines.md
         - Real-life Use Cases: resources/mobilitydata-recommendations/gtfs-realtime-service-alerts/real-life-use-cases.md
         - Real-world Examples: resources/mobilitydata-recommendations/gtfs-realtime-service-alerts/real-world-examples.md
-      - Station-stop-entrance:
+      - Stop, Station & Entrance Modelling:
         - Summary: resources/mobilitydata-recommendations/station-stop-entrance/summary.md
         - Introduction: resources/mobilitydata-recommendations/station-stop-entrance/intro.md
         - Explaining the use of stops.txt: resources/mobilitydata-recommendations/station-stop-entrance/explaining-use-of-stops.md
