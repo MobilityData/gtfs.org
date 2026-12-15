@@ -138,3 +138,22 @@ weekend_service,20220717,2
 - The field `exception_type` is set to 2, which means that service is removed for this day 
 
 <sup>[Example source](https://data.calgary.ca/download/npk7-z3bj/application%2Fzip)</sup>
+
+<hr>
+
+## Routes serving child stops at a station
+
+In the [2015 Digital Matatus feed](https://www.digitalmatatus.com/map.html) for Nairobi, four child stops share the display name “Bus Station” and reference the same parent station. Each child stop has a different `stop_id`. Use the identifiers to join the files and keep `stop_name` for display.
+
+1. In [stops.txt](../../reference/#stopstxt), select the records whose `parent_station` is `0006BSS`. Keep each child `stop_id`.
+2. In [stop_times.txt](../../reference/#stop_timestxt), select the records with those child `stop_id` values.
+3. Join those records to [trips.txt](../../reference/#tripstxt) on `trip_id`, then count distinct `route_id` values for each child stop and across all four stops.
+
+| Child stop ID | Stop-time records | Distinct route IDs |
+| --- | ---: | ---: |
+| `0512BST` | 13 | 8 |
+| `0512BSN` | 3 | 3 |
+| `0212NGS` | 2 | 1 |
+| `0512BSL` | 2 | 1 |
+
+There are 10 distinct route IDs across all four child stops because some routes use more than one child stop. The [interactive Nairobi example](https://spreadsheettoapp.ai/case-studies/nairobi-matatu-station#try-the-feed) lets readers load the publisher’s original ZIP and reproduce the counts. These counts describe the historical feed.
