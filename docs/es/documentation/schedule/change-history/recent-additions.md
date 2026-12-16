@@ -2,7 +2,7 @@
 
  La referencia del GTFS Schedule no está escrita en piedra. Más bien, es una especificación abierta desarrollada y mantenida por la comunidad de agencias de transporte, desarrolladores y otras partes interesadas que utilizan GTFS. Se espera que esta comunidad de productores y consumidores de datos GTFS tenga propuestas para ampliar la especificación para habilitar nuevas capacidades. 
  
- Para contribuir al GTFS, lea el [Proceso de modificación de GTFS Schedule](../../../../community/governance/gtfs_schedule_amendment_process) y siga las discusiones en los <a href="https://github.com/MobilityData/gtfs/issues" target="_blank">temas</a> abiertos y <a href="https://github.com/MobilityData/gtfs/pulls" target="_blank">las Pull Requests</a> en el GTFS Repositorio de Github ( <a href="https://github.com/MobilityData/gtfs" target="_blank">google/transit</a> ). ![](../../../assets/mark-github.svg) 
+ Para contribuir al GTFS, lea el [Proceso de modificación de GTFS Schedule](../../../../community/governance/gtfs-schedule-governance/change-process) y siga las discusiones en los <a href="https://github.com/MobilityData/gtfs/issues" target="_blank">temas</a> abiertos y <a href="https://github.com/MobilityData/gtfs/pulls" target="_blank">las Pull Requests</a> en el GTFS Repositorio de Github ( <a href="https://github.com/MobilityData/gtfs" target="_blank">google/transit</a> ). ![](../../../assets/mark-github.svg) 
  
  <!-- <div class="row"> 
      <div class="active-container"> 

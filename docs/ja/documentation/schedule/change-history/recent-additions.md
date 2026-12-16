@@ -2,7 +2,7 @@
 
 GTFS スケジュール リファレンスは、固定されたものではありません。GTFS を使用する交通事業者、開発者、その他の関係者のコミュニティによって開発および保守されているオープン仕様です。GTFS データのプロデューサーとコンシューマーのこのコミュニティは、新しい機能を有効にするために仕様を拡張するための提案をすることが期待されています。
 
-GTFS に貢献するには、[GTFS スケジュール修正プロセス](../../../../community/governance/gtfs_schedule_amendment_process) を読み、GTFS Github リポジトリ (<a href="https://github.com/MobilityData/gtfs" target="_blank">google/transit</a>) のオープンな <a href="https://github.com/MobilityData/gtfs/issues" target="_blank">問題</a> と <a href="https://github.com/MobilityData/gtfs/pulls" target="_blank">プル リクエスト</a> での議論に従ってください。 ![](../../../assets/mark-github.svg)
+GTFS に貢献するには、[GTFS スケジュール修正プロセス](../../../../community/governance/gtfs-schedule-governance/change-process) を読み、GTFS Github リポジトリ (<a href="https://github.com/MobilityData/gtfs" target="_blank">google/transit</a>) のオープンな <a href="https://github.com/MobilityData/gtfs/issues" target="_blank">問題</a> と <a href="https://github.com/MobilityData/gtfs/pulls" target="_blank">プル リクエスト</a> での議論に従ってください。 ![](../../../assets/mark-github.svg)
 
 <!-- <div class="row">
     <div class="active-container">

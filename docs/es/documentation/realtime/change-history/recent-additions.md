@@ -2,7 +2,7 @@
 
  La referencia GTFS Realtime no está escrita en piedra. Más bien, es una especificación abierta desarrollada y mantenida por la comunidad de agencias de transporte, desarrolladores y otras partes interesadas que utilizan GTFS Realtime. Se espera que esta comunidad de productores y consumidores de datos GTFS Realtime tenga propuestas para ampliar la especificación para habilitar nuevas capacidades. 
  
- Para contribuir a GTFS Realtime, lea el [Proceso de enmienda de GTFS Realtime](../../../../community/governance/gtfs_realtime_amendment_process) y siga las discusiones en los <a href="https://github.com/MobilityData/gtfs/issues" target="_blank">temas</a> abiertos y <a href="https://github.com/MobilityData/gtfs/pulls" target="_blank">las solicitudes de extracción</a> en el Repositorio GTFS Github ( <a href="https://github.com/MobilityData/gtfs" target="_blank">google/transit</a> ). ![](../../../assets/mark-github.svg) 
+ Para contribuir a GTFS Realtime, lea el [Proceso de enmienda de GTFS Realtime](../../../../community/governance/gtfs-realtime-amendment-process) y siga las discusiones en los <a href="https://github.com/MobilityData/gtfs/issues" target="_blank">temas</a> abiertos y <a href="https://github.com/MobilityData/gtfs/pulls" target="_blank">las solicitudes de extracción</a> en el Repositorio GTFS Github ( <a href="https://github.com/MobilityData/gtfs" target="_blank">google/transit</a> ). ![](../../../assets/mark-github.svg) 
  
  <!-- <div class="row"> 
      <div class="active-container"> 
