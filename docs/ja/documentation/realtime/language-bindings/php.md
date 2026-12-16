@@ -6,7 +6,7 @@
 
 [![PHP バージョン](https://badge.fury.io/ph/google%2Fgtfs-realtime-bindings.svg)](https://badge.fury.io/ph/google%2Fgtfs-realtime-bindings)
 
-[GTFS-realtime](https://github.com/google/transit/tree/master/gtfs-realtime) プロトコルバッファ仕様から生成された PHP クラスを提供します。これらのクラスを使用すると、バイナリ プロトコルバッファ GTFS-realtime データフィードを PHP オブジェクトに解析できます。
+[GTFS-realtime](https://github.com/MobilityData/gtfs/tree/master/gtfs-realtime) プロトコルバッファ仕様から生成された PHP クラスを提供します。これらのクラスを使用すると、バイナリ プロトコルバッファ GTFS-realtime データフィードを PHP オブジェクトに解析できます。
 
 他の言語のバインディングについては、[gtfs-realtime-bindings](https://github.com/google/gtfs-realtime-bindings) プロジェクトをご覧ください。
 
@@ -53,4 +53,4 @@ foreach ($feed->getEntityList() as $entity) {
 }
 ```
 
-[gtfs-realtime.proto](https://github.com/google/transit/blob/master/gtfs-realtime/proto/gtfs-realtime.proto) から生成される PHP クラスの命名規則の詳細については、[gtfs-realtime.php ソース ファイル](https://github.com/google/gtfs-realtime-bindings-php/blob/master/src/gtfs-realtime.php) を参照してください。
+[gtfs-realtime.proto](https://github.com/MobilityData/gtfs/blob/master/gtfs-realtime/proto/gtfs-realtime.proto) から生成される PHP クラスの命名規則の詳細については、[gtfs-realtime.php ソース ファイル](https://github.com/google/gtfs-realtime-bindings-php/blob/master/src/gtfs-realtime.php) を参照してください。

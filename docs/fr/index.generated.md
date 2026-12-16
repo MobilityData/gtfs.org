@@ -68,7 +68,7 @@ Rejoignez la chaîne Slack officielle et participez au chat en direct avec d’a
 
 Le référentiel google/transit sur GitHub est l’endroit où réside le standard. Proposer des idées et engager des discussions.
 
-[Visitez Github](https://github.com/google/transit)
+[Visitez Github](https://github.com/MobilityData/gtfs)
 
 ### GTFS Digest
 

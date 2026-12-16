@@ -8,9 +8,9 @@ GTFS リアルタイムの `trip.schedule_relationship` の `DUPLICATED` は、�
 
 * `ADDED` `ADDED`列挙型を**使用していない**プロデューサーまたはコンシューマーの場合、何もする必須はありません。`ADDED` エンティティを生成/消費することなく、`NEW` または`DUPLICATED` の便を生成/消費できます。* 
 
-`NEW` 列挙型の完全な履歴については、[GitHub の `NEW` および `REPLACEMENT` 提案](https://github.com/google/transit/pull/504) をご覧ください。
+`NEW` 列挙型の完全な履歴については、[GitHub の `NEW` および `REPLACEMENT` 提案](https://github.com/MobilityData/gtfs/pull/504) をご覧ください。
 
-`DUPLICATED` 列挙の完全な履歴については、[GitHub の `DUPLICATED` 提案](https://github.com/google/transit/pull/221) をご覧ください。
+`DUPLICATED` 列挙の完全な履歴については、[GitHub の `DUPLICATED` 提案](https://github.com/MobilityData/gtfs/pull/221) をご覧ください。
 
 ### どちらに移行するか
 

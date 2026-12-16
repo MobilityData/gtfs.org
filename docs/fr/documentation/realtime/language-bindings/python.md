@@ -3,7 +3,7 @@
  [![Version PyPI](https://badge.fury.io/py/gtfs-realtime-bindings.svg)](http://badge.fury.io/py/gtfs-realtime-bindings) 
  
  Fournit des classes Python générées à partir du protocole 
- [GTFS-realtime](https://github.com/google/transit/tree/master/gtfs-realtime) Buffer spécification. Ces classes vous permettront d’analyser un flux de données binaires en temps réel Protocol Buffer GTFS dans des objets Python. 
+ [GTFS-realtime](https://github.com/MobilityData/gtfs/tree/master/gtfs-realtime) Buffer spécification. Ces classes vous permettront d’analyser un flux de données binaires en temps réel Protocol Buffer GTFS dans des objets Python. 
  
 ## Ajouter la dépendance 
  
@@ -33,4 +33,4 @@ for entity in feed.entity:
     print(entity.trip_update)
 ```
  
- Pour plus de détails sur les conventions de dénomination des classes Python générées à partir du [gtfs-realtime.proto](https://github.com/google/transit/blob/master/gtfs-realtime/proto/gtfs-realtime.proto), consultez le [Code généré par Python](https://developers.google.com/protocol-buffers/docs/reference/python-generated) section du site des développeur·euse de Protocol Buffers. 
+ Pour plus de détails sur les conventions de dénomination des classes Python générées à partir du [gtfs-realtime.proto](https://github.com/MobilityData/gtfs/blob/master/gtfs-realtime/proto/gtfs-realtime.proto), consultez le [Code généré par Python](https://developers.google.com/protocol-buffers/docs/reference/python-generated) section du site des développeur·euse de Protocol Buffers. 

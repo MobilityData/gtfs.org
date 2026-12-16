@@ -8,9 +8,9 @@
 
  *Si vous êtes un producteur ou un consommateur qui n’a **pas** utilisé l’énumération `ADDED`, aucune action n’est requise- vous pouvez produire/consommer des trajets `NEW` et/ou `DUPLICATED` sans produire/consommer d’entités `ADDED` .* 
 
- Pour un historique complet de l’énumération `NEW`, consultez la [proposition `NEW` et `REPLACEMENT` sur GitHub](https://github.com/google/transit/pull/504). 
+ Pour un historique complet de l’énumération `NEW`, consultez la [proposition `NEW` et `REPLACEMENT` sur GitHub](https://github.com/MobilityData/gtfs/pull/504). 
  
- Pour un historique complet de l’énumération `DUPLICATED`, voir la [proposition `DUPLICATED` sur GitHub](https://github.com/google/transit/pull/221). 
+ Pour un historique complet de l’énumération `DUPLICATED`, voir la [proposition `DUPLICATED` sur GitHub](https://github.com/MobilityData/gtfs/pull/221). 
 
 ### Vers lequel migrer
 

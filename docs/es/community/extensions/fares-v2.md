@@ -49,13 +49,13 @@ Puede mantenerse date y unirse a las discusiones sobre Tarifas v2 uniéndose a n
 ## Historia
 
 - **2017**: Investigación de la industria y modelado de datos
-- **Octubre 2021**: <a href="https://github.com/google/transit/pull/286#issue-1026848880" target="_blank">Implementación Base redactada y compartida</a> 
-- **Diciembre 2021**: <a href="https://github.com/google/transit/pull/286#issuecomment-990258396" target="_blank">Votación abierta#1 → no pasó</a> 
-- **Marzo de 2022**: <a href="https://github.com/google/transit/pull/286#issuecomment-1080716109" target="_blank">Votación abierta#2 → no pasó</a> 
-- **Mayo de 2022**: <a href="https://github.com/google/transit/pull/286#issuecomment-1121392932" target="_blank">Votación abierta#3 → aprobó</a> 
-- **Agosto de 2022**: <a href="https://github.com/google/transit/issues/341" target="_blank">Comienza el debate comunitario sobre la próxima fase de Tarifas v2</a> 
-- **Noviembre de 2022**: <a href="https://github.com/google/transit/pull/355" target="_blank">Se abre la solicitud de extracción del borrador de medios de tarifas para recibir comentarios</a> 
-- **Diciembre de 2022**: <a href="https://github.com/google/transit/issues/341#issuecomment-1339947915" target="_blank">La comunidad identifica el orden de clasificación de las funciones parapriorizar las iteraciones</a> 
-- **Marzo 2023**: <a href="https://github.com/google/transit/pull/355#issuecomment-1468326858" target="_blank">Tarifas de pases de medios</a> 
-- **Julio de 2023**: <a href="https://github.com/google/transit/pull/357#issuecomment-1653561813" target="_blank">Tarifas que varían según los pases de hora/día</a> 
-- **Noviembre de 2023**: <a href="https://github.com/google/transit/pull/405#issuecomment-1830665141" target="_blank">Archivos dedicados para definir redes</a> 
+- **Octubre 2021**: <a href="https://github.com/MobilityData/gtfs/pull/286#issue-1026848880" target="_blank">Implementación Base redactada y compartida</a> 
+- **Diciembre 2021**: <a href="https://github.com/MobilityData/gtfs/pull/286#issuecomment-990258396" target="_blank">Votación abierta#1 → no pasó</a> 
+- **Marzo de 2022**: <a href="https://github.com/MobilityData/gtfs/pull/286#issuecomment-1080716109" target="_blank">Votación abierta#2 → no pasó</a> 
+- **Mayo de 2022**: <a href="https://github.com/MobilityData/gtfs/pull/286#issuecomment-1121392932" target="_blank">Votación abierta#3 → aprobó</a> 
+- **Agosto de 2022**: <a href="https://github.com/MobilityData/gtfs/issues/341" target="_blank">Comienza el debate comunitario sobre la próxima fase de Tarifas v2</a> 
+- **Noviembre de 2022**: <a href="https://github.com/MobilityData/gtfs/pull/355" target="_blank">Se abre la solicitud de extracción del borrador de medios de tarifas para recibir comentarios</a> 
+- **Diciembre de 2022**: <a href="https://github.com/MobilityData/gtfs/issues/341#issuecomment-1339947915" target="_blank">La comunidad identifica el orden de clasificación de las funciones parapriorizar las iteraciones</a> 
+- **Marzo 2023**: <a href="https://github.com/MobilityData/gtfs/pull/355#issuecomment-1468326858" target="_blank">Tarifas de pases de medios</a> 
+- **Julio de 2023**: <a href="https://github.com/MobilityData/gtfs/pull/357#issuecomment-1653561813" target="_blank">Tarifas que varían según los pases de hora/día</a> 
+- **Noviembre de 2023**: <a href="https://github.com/MobilityData/gtfs/pull/405#issuecomment-1830665141" target="_blank">Archivos dedicados para definir redes</a> 

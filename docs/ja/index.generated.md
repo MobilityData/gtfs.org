@@ -68,7 +68,7 @@ GTFS Realtimeは、常に変化する公共交通事業者に焦点を当て、�
 
 GitHubのgoogle/transitリポジトリに標準が保存されています。アイデアを提案し、議論に参加してください。
 
-[Githubにアクセス](https://github.com/google/transit)
+[Githubにアクセス](https://github.com/MobilityData/gtfs)
 
 ### GTFSダイジェスト
 

@@ -48,13 +48,13 @@ Vous pouvez vous tenir informé et participer aux discussions autour de Fares v2
 
 ## Historique
 - **2017** : Recherche et modélisation des données
-- **Octobre 2021** : <a href="https://github.com/google/transit/pull/286#issue-1026848880" target="_blank">Implémentation de base rédigée et partagée</a> 
-- **Décembre 2021** : <a href="https://github.com/google/transit/pull/286#issuecomment-990258396" target="_blank">Vote ouvert #1 → n’a pas réussi</a> 
-- **Mars 2022** : <a href="https://github.com/google/transit/pull/286#issuecomment-1080716109" target="_blank">Vote ouvert #2 → n’a pas réussi</a> 
-- **Mai 2022** : <a href="https://github.com/google/transit/pull/286#issuecomment-1121392932" target="_blank">Vote ouvert #3 → a réussi</a> 
-- **Août 2022** : <a href="https://github.com/google/transit/issues/341" target="_blank">Début des discussions de la communauté sur la prochaine phase de Fares v2</a> 
-- **Novembre 2022** : <a href="https://github.com/google/transit/pull/355" target="_blank">Pull request de projet de support tarifaire ouverte pour commentaires</a> 
-- **Décembre 2022** : <a href="https://github.com/google/transit/issues/341#issuecomment-1339947915" target="_blank">La communauté identifie l’ordre des fonctionnalités pour prioriser les itérations</a> 
-- **Mars 2023** : <a href="https://github.com/google/transit/pull/355#issuecomment-1468326858" target="_blank">Fare media est approuvé</a> 
-- **Juillet 2023** : <a href="https://github.com/google/transit/pull/357#issuecomment-1653561813" target="_blank">Tarifs variables selon les horaires/jours est approuvé</a> 
-- **Novembre 2023** : <a href="https://github.com/google/transit/pull/405#issuecomment-1830665141" target="_blank">Fichiers dédiés à la définition des réseaux</a> 
+- **Octobre 2021** : <a href="https://github.com/MobilityData/gtfs/pull/286#issue-1026848880" target="_blank">Implémentation de base rédigée et partagée</a> 
+- **Décembre 2021** : <a href="https://github.com/MobilityData/gtfs/pull/286#issuecomment-990258396" target="_blank">Vote ouvert #1 → n’a pas réussi</a> 
+- **Mars 2022** : <a href="https://github.com/MobilityData/gtfs/pull/286#issuecomment-1080716109" target="_blank">Vote ouvert #2 → n’a pas réussi</a> 
+- **Mai 2022** : <a href="https://github.com/MobilityData/gtfs/pull/286#issuecomment-1121392932" target="_blank">Vote ouvert #3 → a réussi</a> 
+- **Août 2022** : <a href="https://github.com/MobilityData/gtfs/issues/341" target="_blank">Début des discussions de la communauté sur la prochaine phase de Fares v2</a> 
+- **Novembre 2022** : <a href="https://github.com/MobilityData/gtfs/pull/355" target="_blank">Pull request de projet de support tarifaire ouverte pour commentaires</a> 
+- **Décembre 2022** : <a href="https://github.com/MobilityData/gtfs/issues/341#issuecomment-1339947915" target="_blank">La communauté identifie l’ordre des fonctionnalités pour prioriser les itérations</a> 
+- **Mars 2023** : <a href="https://github.com/MobilityData/gtfs/pull/355#issuecomment-1468326858" target="_blank">Fare media est approuvé</a> 
+- **Juillet 2023** : <a href="https://github.com/MobilityData/gtfs/pull/357#issuecomment-1653561813" target="_blank">Tarifs variables selon les horaires/jours est approuvé</a> 
+- **Novembre 2023** : <a href="https://github.com/MobilityData/gtfs/pull/405#issuecomment-1830665141" target="_blank">Fichiers dédiés à la définition des réseaux</a> 

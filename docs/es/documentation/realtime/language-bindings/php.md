@@ -3,7 +3,7 @@
  [![Versión de PHP](https://badge.fury.io/ph/google%2Fgtfs-realtime-bindings.svg)](https://badge.fury.io/ph/google%2Fgtfs-realtime-bindings) 
  
  Proporciona clases PHP generadas a partir de 
- [GTFS-realtime](https://github.com/google/transit/tree/master/gtfs-realtime) Protocolo 
+ [GTFS-realtime](https://github.com/MobilityData/gtfs/tree/master/gtfs-realtime) Protocolo 
  Especificación del buffer. Estas clases le permitirán analizar un protocolo binario 
  Buffer GTFS en tiempo real para alimentar datos en objetos PHP. 
  
@@ -59,5 +59,5 @@ foreach ($feed->getEntityList() as $entity) {
 ```
  
  Para obtener más detalles sobre las convenciones de nomenclatura para las clases PHP generadas a partir de 
-, [gtfs-realtime.proto](https://github.com/google/transit/blob/master/gtfs-realtime/proto/gtfs-realtime.proto), 
+, [gtfs-realtime.proto](https://github.com/MobilityData/gtfs/blob/master/gtfs-realtime/proto/gtfs-realtime.proto), 
  consulte [el archivo fuente gtfs-realtime.php](https://github.com/google/gtfs-realtime-bindings- php/blob/master/src/gtfs-realtime.php). 

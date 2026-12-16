@@ -6,7 +6,7 @@
  
  [![Version PHP](https://badge.fury.io/ph/google%2Fgtfs-realtime-bindings.svg)](https://badge.fury.io/ph/google%2Fgtfs-realtime-bindings) 
  
- Fournit des classes PHP générées à partir du [GTFS-realtime](https://github.com/google/transit/tree/master/gtfs-realtime) Protocole Spécification du tampon. Ces classes vous permettront d’analyser un flux de données binaires en temps réel de protocole Buffer GTFS dans des objets PHP. 
+ Fournit des classes PHP générées à partir du [GTFS-realtime](https://github.com/MobilityData/gtfs/tree/master/gtfs-realtime) Protocole Spécification du tampon. Ces classes vous permettront d’analyser un flux de données binaires en temps réel de protocole Buffer GTFS dans des objets PHP. 
  
  Pour les liaisons dans d’autres langues, consultez le projet[gtfs-realtime-bindings](https://github.com/google/gtfs-realtime-bindings). 
  
@@ -53,4 +53,4 @@ foreach ($feed->getEntityList() as $entity) {
 }
 ``` 
  
- Pour plus de détails sur les conventions de dénomination des classes PHP générées à partir du le [gtfs-realtime.proto](https://github.com/google/transit/blob/master/gtfs-realtime/proto/gtfs-realtime.proto), consultez le [le fichier source gtfs-realtime.php](https://github.com/google/gtfs-realtime-bindings- php/blob/master/src/gtfs-realtime.php). 
+ Pour plus de détails sur les conventions de dénomination des classes PHP générées à partir du le [gtfs-realtime.proto](https://github.com/MobilityData/gtfs/blob/master/gtfs-realtime/proto/gtfs-realtime.proto), consultez le [le fichier source gtfs-realtime.php](https://github.com/google/gtfs-realtime-bindings- php/blob/master/src/gtfs-realtime.php). 

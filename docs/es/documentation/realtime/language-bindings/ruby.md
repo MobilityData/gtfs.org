@@ -3,7 +3,7 @@
  [![Versión Gem](https://badge.fury.io/rb/gtfs-realtime-bindings.svg)](https://Badge.fury.io/rb/gtfs-realtime-bindings) 
  
  Proporciona clases Ruby generadas a partir de 
- [GTFS-realtime](https://github.com/google/transit/tree/master/gtfs- tiempo real) Protocolo 
+ [GTFS-realtime](https://github.com/MobilityData/gtfs/tree/master/gtfs- tiempo real) Protocolo 
  Especificación del buffer. Estas clases le permitirán analizar un protocolo binario 
  Buffer GTFS, fuente de datos en tiempo real en objetos Ruby. 
  
@@ -42,5 +42,5 @@ end
 ```
  
  Para obtener más detalles sobre las convenciones de nomenclatura para las clases Ruby generadas a partir de 
- el [gtfs-realtime.proto](https://github.com/google/transit/blob/master/gtfs-realtime/proto/gtfs-realtime.proto), 
+ el [gtfs-realtime.proto](https://github.com/MobilityData/gtfs/blob/master/gtfs-realtime/proto/gtfs-realtime.proto), 
  consulte [el archivo fuente gtfs-realtime.pb.rb](https://github.com/MobilityData/gtfs-realtime-bindings/blob/master/ruby/lib/google/transit/gtfs-realtime.pb.rb). 

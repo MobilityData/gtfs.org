@@ -20,7 +20,7 @@ GTFS リアルタイム v2.0 以降では、*必須* 列は、交通事業者デ
 * **必須**: このフィールドは、GTFS リアルタイム フィード プロデューサーが提供するしなければならない。
 * **条件付きで必須**: このフィールドは、フィールド *説明* で概説されている特定の条件下では必須です。これらの条件以外では、フィールドは任意です。
 * **条件付きで禁止**: このフィールドは、*説明*フィールドに記載されている特定の条件下では禁止されています。これらの条件以外では、フィールドは任意です。
-* **任意**: このフィールドは任意であり、プロデューサーが実装する必須はありません。ただし、基礎となる自動車両位置システム（例： VehiclePosition `timestamp` ）でデータが利用可能な場合は、可能であればプロデューサーがこれらの任意フィールドを提供することが推奨 *セマンティック要件は GTFS リアルタイム バージョン 1.0 では定義されていないため、`gtfs_realtime_version`が`1`のフィードはこれらの要件を満たさないしてもよいがあることに注意してください（詳細については、[セマンティック要件の提案](https://github.com/google/transit/pull/64)を参照してください）。*
+* **任意**: このフィールドは任意であり、プロデューサーが実装する必須はありません。ただし、基礎となる自動車両位置システム（例： VehiclePosition `timestamp` ）でデータが利用可能な場合は、可能であればプロデューサーがこれらの任意フィールドを提供することが推奨 *セマンティック要件は GTFS リアルタイム バージョン 1.0 では定義されていないため、`gtfs_realtime_version`が`1`のフィードはこれらの要件を満たさないしてもよいがあることに注意してください（詳細については、[セマンティック要件の提案](https://github.com/MobilityData/gtfs/pull/64)を参照してください）。*
 
 ### カーディナリティ
 
@@ -28,7 +28,7 @@ GTFS リアルタイム v2.0 以降では、*必須* 列は、交通事業者デ
 * **1**- このフィールドには 1つの要素を指定してもよい。これは、[プロトコル バッファの *必須* および *任意* 基数](https://developers.google.com/protocol-buffers/docs/proto#simple) にマップされます。
 * **多数**- このフィールドには多数の要素 (0、1、またはそれ以上) を指定してもよい。これは、[プロトコル バッファの *繰り返し* 基数](https://developers.google.com/protocol-buffers/docs/proto#simple) にマップされます。
 
-フィールドが必須、条件付きで必須、または任意 であるかどうかを確認するには、常に *必須* フィールドと *説明* フィールドを参照してください。プロトコル バッファのカーディナリティについては、[`gtfs-realtime.proto`](https://github.com/google/transit/blob/master/gtfs-realtime/proto/gtfs-realtime.proto) を参照してください。
+フィールドが必須、条件付きで必須、または任意 であるかどうかを確認するには、常に *必須* フィールドと *説明* フィールドを参照してください。プロトコル バッファのカーディナリティについては、[`gtfs-realtime.proto`](https://github.com/MobilityData/gtfs/blob/master/gtfs-realtime/proto/gtfs-realtime.proto) を参照してください。
 
 ### プロトコル バッファのデータ型
 
@@ -508,7 +508,7 @@ trip_idが不明な場合は、 TripUpdateの駅シーケンス ID では不十�
 
 ## _message_ ModifiedTripSelector
 
-サービスが旅行の変更の影響を受ける場合、`ModifiedTripSelector` を使用して旅行を選択します。詳細については、[旅行のModification](https://github.com/google/transit/blob/master/gtfs-realtime/spec/en/trip-modifications.md#linkage-to-tripupdates)仕様を参照してください。
+サービスが旅行の変更の影響を受ける場合、`ModifiedTripSelector` を使用して旅行を選択します。詳細については、[旅行のModification](https://github.com/MobilityData/gtfs/blob/master/gtfs-realtime/spec/en/trip-modifications.md#linkage-to-tripupdates)仕様を参照してください。
 
 **値**
 
@@ -626,19 +626,19 @@ Textのスニペットまたは URL の言語別バージョンを含む国際�
 | _**フィールド名**_ | _**タイプ**_ | _**必須**_ | _**カーディナリティ**_ | _**説明**_ |
 |------------------|------------|----------------|-------------------|-------------------|
 |**stop_id**| [string](https://protobuf.dev/programming-guides/proto2/#scalar) |必須| 1つ | 停留所の識別子。(CSV) GTFS で定義されている`stop_id`と異なる必要がしなければならない。|
-|**stop_code**| [TranslatedString](#message-translatedstring) |任意| 1つ | (CSV) GTFS の [停留所等.stop_code](https://github.com/google/transit/blob/master/gtfs/spec/en/reference.md#stopstxt) の定義を参照してください。|
-|**stop_name**| [TranslatedString](#message-translatedstring) |必須| 1つ | (CSV) GTFS の [停留所等 .stop_name](https://github.com/google/transit/blob/master/gtfs/spec/en/reference.md#stopstxt) の定義を参照してください。|
-|**tts_stop_name**| [TranslatedString](#message-translatedstring) |任意| 1つ | (CSV) GTFS の [停留所等.tts_stop_name](https://github.com/google/transit/blob/master/gtfs/spec/en/reference.md#stopstxt) の定義を参照してください。|
-|**stop_desc**| [TranslatedString](#message-translatedstring) |任意| 1つ | (CSV) GTFS の [停留所等.stop_desc](https://github.com/google/transit/blob/master/gtfs/spec/en/reference.md#stopstxt) の定義を参照してください。|
-|**stop_lat**| [float](https://protobuf.dev/programming-guides/proto2/#scalar) |必須| 1つ | (CSV) GTFS の [停留所等.stop_lat](https://github.com/google/transit/blob/master/gtfs/spec/en/reference.md#stopstxt) の定義を参照してください。|
-|**stop_lon**| [float](https://protobuf.dev/programming-guides/proto2/#scalar) |必須| 1つ | (CSV) GTFS の [停留所等.stop_lon](https://github.com/google/transit/blob/master/gtfs/spec/en/reference.md#stopstxt) の定義を参照してください。|
-|**zone_id**| [string](https://protobuf.dev/programming-guides/proto2/#scalar) |任意| 1つ | (CSV) GTFS の [停留所等.zone_id](https://github.com/google/transit/blob/master/gtfs/spec/en/reference.md#stopstxt) の定義を参照してください。|
-|**stop_url**| [TranslatedString](#message-translatedstring) |任意| 1つ | (CSV) GTFS の [停留所等.stop_url](https://github.com/google/transit/blob/master/gtfs/spec/en/reference.md#stopstxt) の定義を参照してください。|
-|**parent_station**| [string](https://protobuf.dev/programming-guides/proto2/#scalar) |任意| 1つ | (CSV) GTFS の [停留所等.parent_station](https://github.com/google/transit/blob/master/gtfs/spec/en/reference.md#stopstxt) の定義を参照してください。|
-|**stop_timezone**| [string](https://protobuf.dev/programming-guides/proto2/#scalar) |任意| 1つ | (CSV) GTFS の [停留所等](https://github.com/google/transit/blob/master/gtfs/spec/en/reference.md#stopstxt) の定義を参照してください。|
-|**wheelchair_boarding**| [WheelchairBoarding](#enum-wheelchairboarding) |任意| 1つ | (CSV) GTFS の [停留所等](https://github.com/google/transit/blob/master/gtfs/spec/en/reference.md#stopstxt) の定義を参照してください。|
-|**level_id**| [string](https://protobuf.dev/programming-guides/proto2/#scalar) |任意| 1つ | (CSV) GTFS の [停留所等](https://github.com/google/transit/blob/master/gtfs/spec/en/reference.md#stopstxt) の定義を参照してください。|
-|**platform_code**| [TranslatedString](#message-translatedstring) |任意| 1つ | (CSV) GTFS の [停留所等](https://github.com/google/transit/blob/master/gtfs/spec/en/reference.md#stopstxt) の定義を参照してください。|
+|**stop_code**| [TranslatedString](#message-translatedstring) |任意| 1つ | (CSV) GTFS の [停留所等.stop_code](https://github.com/MobilityData/gtfs/blob/master/gtfs/spec/en/reference.md#stopstxt) の定義を参照してください。|
+|**stop_name**| [TranslatedString](#message-translatedstring) |必須| 1つ | (CSV) GTFS の [停留所等 .stop_name](https://github.com/MobilityData/gtfs/blob/master/gtfs/spec/en/reference.md#stopstxt) の定義を参照してください。|
+|**tts_stop_name**| [TranslatedString](#message-translatedstring) |任意| 1つ | (CSV) GTFS の [停留所等.tts_stop_name](https://github.com/MobilityData/gtfs/blob/master/gtfs/spec/en/reference.md#stopstxt) の定義を参照してください。|
+|**stop_desc**| [TranslatedString](#message-translatedstring) |任意| 1つ | (CSV) GTFS の [停留所等.stop_desc](https://github.com/MobilityData/gtfs/blob/master/gtfs/spec/en/reference.md#stopstxt) の定義を参照してください。|
+|**stop_lat**| [float](https://protobuf.dev/programming-guides/proto2/#scalar) |必須| 1つ | (CSV) GTFS の [停留所等.stop_lat](https://github.com/MobilityData/gtfs/blob/master/gtfs/spec/en/reference.md#stopstxt) の定義を参照してください。|
+|**stop_lon**| [float](https://protobuf.dev/programming-guides/proto2/#scalar) |必須| 1つ | (CSV) GTFS の [停留所等.stop_lon](https://github.com/MobilityData/gtfs/blob/master/gtfs/spec/en/reference.md#stopstxt) の定義を参照してください。|
+|**zone_id**| [string](https://protobuf.dev/programming-guides/proto2/#scalar) |任意| 1つ | (CSV) GTFS の [停留所等.zone_id](https://github.com/MobilityData/gtfs/blob/master/gtfs/spec/en/reference.md#stopstxt) の定義を参照してください。|
+|**stop_url**| [TranslatedString](#message-translatedstring) |任意| 1つ | (CSV) GTFS の [停留所等.stop_url](https://github.com/MobilityData/gtfs/blob/master/gtfs/spec/en/reference.md#stopstxt) の定義を参照してください。|
+|**parent_station**| [string](https://protobuf.dev/programming-guides/proto2/#scalar) |任意| 1つ | (CSV) GTFS の [停留所等.parent_station](https://github.com/MobilityData/gtfs/blob/master/gtfs/spec/en/reference.md#stopstxt) の定義を参照してください。|
+|**stop_timezone**| [string](https://protobuf.dev/programming-guides/proto2/#scalar) |任意| 1つ | (CSV) GTFS の [停留所等](https://github.com/MobilityData/gtfs/blob/master/gtfs/spec/en/reference.md#stopstxt) の定義を参照してください。|
+|**wheelchair_boarding**| [WheelchairBoarding](#enum-wheelchairboarding) |任意| 1つ | (CSV) GTFS の [停留所等](https://github.com/MobilityData/gtfs/blob/master/gtfs/spec/en/reference.md#stopstxt) の定義を参照してください。|
+|**level_id**| [string](https://protobuf.dev/programming-guides/proto2/#scalar) |任意| 1つ | (CSV) GTFS の [停留所等](https://github.com/MobilityData/gtfs/blob/master/gtfs/spec/en/reference.md#stopstxt) の定義を参照してください。|
+|**platform_code**| [TranslatedString](#message-translatedstring) |任意| 1つ | (CSV) GTFS の [停留所等](https://github.com/MobilityData/gtfs/blob/master/gtfs/spec/en/reference.md#stopstxt) の定義を参照してください。|
 
 ### _enum_ WheelchairBoarding
 

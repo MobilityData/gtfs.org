@@ -3,230 +3,230 @@
 ### Historial de revisiones
 
 #### Noviembre de 2026
-* Se agregó un nuevo campo para hacer referencia a los identificadores SPDX de licencias estándar y un nuevo archivo `licenses.txt` para describir la información de la licencia. Ver [discusión](https://github.com/google/transit/pull/607).
+* Se agregó un nuevo campo para hacer referencia a los identificadores SPDX de licencias estándar y un nuevo archivo `licenses.txt` para describir la información de la licencia. Ver [discusión](https://github.com/MobilityData/gtfs/pull/607).
 
 #### Septiembre de 2026
-* Se actualizó `shapes.txt` de "Opcional" a "Condicionalmente Obligatorio". Ver [discusión](https://github.com/google/transit/pull/660). 
-* Se corrigió el enlace de referencia para los códigos de idioma IETF BCP 47. Ver [discusión](https://github.com/google/transit/pull/658).
+* Se actualizó `shapes.txt` de "Opcional" a "Condicionalmente Obligatorio". Ver [discusión](https://github.com/MobilityData/gtfs/pull/660). 
+* Se corrigió el enlace de referencia para los códigos de idioma IETF BCP 47. Ver [discusión](https://github.com/MobilityData/gtfs/pull/658).
 
 #### Agosto de 2026
 * Obligatorio `min_transfer_time` para transferencias temporizadas (transfer_type = 2). Ver [discusión](https:).
 
 #### Abril 2026 
-* Se agregaron campos de duración segura a `trips.txt` para proporcionar mejores estimaciones de tiempo de viaje flexibles. Ver [discusión](https://github.com/google/transit/pull/598). 
+* Se agregaron campos de duración segura a `trips.txt` para proporcionar mejores estimaciones de tiempo de viaje flexibles. Ver [discusión](https://github.com/MobilityData/gtfs/pull/598). 
 
 #### Febrero de 2026 
-* Se obligaron `from_stop_id` y `to_stop_id` cuando transfer_type = 0 o está vacío (punto de transferencia recomendado). Consulte la [discusión](https://github.com/google/transit/pull/591). 
-* Se mejoró la descripción del importe de la moneda. Consulte la [discusión](https://github.com/google/transit/pull/615). 
-* Se aclaró que las reglas de transferencia de tarifas son direccionales. Consulte la [discusión](https://github.com/google/transit/pull/602). 
-* Se añadieron enlaces a referencias de/`fare_leg_rules.txt/`. Consulte la [discusión](https://github.com/google/transit/pull/601). 
-* Se añadieron los espacios que faltaban. Consulte la [discusión](https://github.com/google/transit/pull/587).
+* Se obligaron `from_stop_id` y `to_stop_id` cuando transfer_type = 0 o está vacío (punto de transferencia recomendado). Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/591). 
+* Se mejoró la descripción del importe de la moneda. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/615). 
+* Se aclaró que las reglas de transferencia de tarifas son direccionales. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/602). 
+* Se añadieron enlaces a referencias de/`fare_leg_rules.txt/`. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/601). 
+* Se añadieron los espacios que faltaban. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/587).
 
 #### Octubre de 2025
-* Se agregaron aclaraciones para `fare_transfer_rules.txt` y se introdujo un nuevo tipo de campo `hora local`. Ver [discusión] (https://github.com/google/transit/pull/561).
+* Se agregaron aclaraciones para `fare_transfer_rules.txt` y se introdujo un nuevo tipo de campo `hora local`. Ver [discusión] (https://github.com/MobilityData/gtfs/pull/561).
 
 #### Septiembre de 2025
-* Se agregó el campo `cemv_support` en `agency.txt` y `routes.txt`. Ver [discusión](https://github.com/google/transit/pull/545).
-* Se agregó el campo `stop_access` en `stops.txt`. Ver [discusión](https://github.com/google/transit/pull/515).
+* Se agregó el campo `cemv_support` en `agency.txt` y `routes.txt`. Ver [discusión](https://github.com/MobilityData/gtfs/pull/545).
+* Se agregó el campo `stop_access` en `stops.txt`. Ver [discusión](https://github.com/MobilityData/gtfs/pull/515).
 
 #### Junio ​​de 2025
-* Se agregó el campo `cars_allowed` a `trips.txt`. Ver [discusión](https://github.com/google/transit/pull/547).
+* Se agregó el campo `cars_allowed` a `trips.txt`. Ver [discusión](https://github.com/MobilityData/gtfs/pull/547).
 
 #### Abril de 2025
-* Se agregó una aclaración para permitir el valor 1 en `continuous_pickup/continuous_drop_off` para servicios sobre demanda. Ver [discusión](https://github.com/google/transit/pull/558).
+* Se agregó una aclaración para permitir el valor 1 en `continuous_pickup/continuous_drop_off` para servicios sobre demanda. Ver [discusión](https://github.com/MobilityData/gtfs/pull/558).
 
 #### Febrero de 2025
-* Se agregó `rider_categories.txt`. Ver [discusión](https://github.com/google/transit/pull/511).
+* Se agregó `rider_categories.txt`. Ver [discusión](https://github.com/MobilityData/gtfs/pull/511).
 
 #### Enero de 2025
-* Se actualizó agency_fare_url para ampliar su descripción e incluir solo información sobre tarifas. Ver [discusión](https://github.com/google/transit/pull/524).
+* Se actualizó agency_fare_url para ampliar su descripción e incluir solo información sobre tarifas. Ver [discusión](https://github.com/MobilityData/gtfs/pull/524).
 
 #### Diciembre de 2024
-* Se agregó `fare_leg_join_rules.txt` e introdujo el concepto de tramo de tarifa efectiva. Consulte [discusión](https://github.com/google/transit/pull/439).
+* Se agregó `fare_leg_join_rules.txt` e introdujo el concepto de tramo de tarifa efectiva. Consulte [discusión](https://github.com/MobilityData/gtfs/pull/439).
 
 #### Septiembre de 2024
-* Aclarar la presencia y el uso de los campos from/to_stop_id y from/to_trip_id en transfers.txt. Ver [discusión](https://github.com/google/transit/pull/455).
-* Se agregaron reglas de validez para polígonos en archivos GeoJSON. Ver [discusión](https://github.com/google/transit/pull/476)
+* Aclarar la presencia y el uso de los campos from/to_stop_id y from/to_trip_id en transfers.txt. Ver [discusión](https://github.com/MobilityData/gtfs/pull/455).
+* Se agregaron reglas de validez para polígonos en archivos GeoJSON. Ver [discusión](https://github.com/MobilityData/gtfs/pull/476)
 
 #### Agosto de 2024
-* Se modificó la presencia de stops.txt debido a los servicios bajo demanda. Ver [discusión](https://github.com/google/transit/pull/472).
-* Se aclaró el uso previsto para el timepoint en stop_times.txt. Ver [discusión](https://github.com/google/transit/pull/474).
-* Se agregó que se recomiendan los carteles de destino (Headsigns). Ver [discusión](https://github.com/google/transit/pull/485).
+* Se modificó la presencia de stops.txt debido a los servicios bajo demanda. Ver [discusión](https://github.com/MobilityData/gtfs/pull/472).
+* Se aclaró el uso previsto para el timepoint en stop_times.txt. Ver [discusión](https://github.com/MobilityData/gtfs/pull/474).
+* Se agregó que se recomiendan los carteles de destino (Headsigns). Ver [discusión](https://github.com/MobilityData/gtfs/pull/485).
 
 #### Julio de 2024
-* Se actualizaron los requisitos de prescencia de feed_info.txt. Ver [discusión](https://github.com/google/transit/pull/460).
-* Se agregó que shapes.txt debería ser incluido. Ver [discusión](https://github.com/google/transit/pull/470).
+* Se actualizaron los requisitos de prescencia de feed_info.txt. Ver [discusión](https://github.com/MobilityData/gtfs/pull/460).
+* Se agregó que shapes.txt debería ser incluido. Ver [discusión](https://github.com/MobilityData/gtfs/pull/470).
 
 #### Mayo de 2024 
 
- * Se agregó el campo `rule_priority` en `fare_leg_rules.txt`. Consulte la [discusión](https://github.com/google/transit/pull/418). 
- * Se aclaró la presencia de `stops.zone_id`. Consulte la [discusión](https://github.com/google/transit/pull/432). 
+ * Se agregó el campo `rule_priority` en `fare_leg_rules.txt`. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/418). 
+ * Se aclaró la presencia de `stops.zone_id`. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/432). 
  
 #### Abril 2024 
- * Se aclaró definición de producto tarifario. Consulte la [discusión](https://github.com/google/transit/pull/426). 
+ * Se aclaró definición de producto tarifario. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/426). 
  
 #### Marzo de 2024 
- * Se agregó GTFS Flex. Consulte la [discusión](https://github.com/google/transit/pull/433). 
+ * Se agregó GTFS Flex. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/433). 
  
 #### Noviembre de 2023 
- * Mejores prácticas: agregue pautas de publicación de conjuntos de datos y recomendaciones prácticas para todos los archivos. Consulte la [discusión](https://github.com/google/transit/pull/406). 
- * Agregar networks.txt y route_networks.txt. Consulte la [discusión](https://github.com/google/transit/pull/405). 
+ * Mejores prácticas: agregue pautas de publicación de conjuntos de datos y recomendaciones prácticas para todos los archivos. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/406). 
+ * Agregar networks.txt y route_networks.txt. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/405). 
  
 #### Agosto de 2023 
- * Agregar fare_media_type= 1. Ver [discusión](https://github.com/google/transit/pull/385). 
+ * Agregar fare_media_type= 1. Ver [discusión](https://github.com/MobilityData/gtfs/pull/385). 
  
 #### Julio 2023 
- * Prohibir subcarpetas en archivos GTFS. Consulte la [discusión](https://github.com/google/transit/pull/379). 
- * Se agregaron tarifas variables por hora o día. Consulte la [discusión](https://github.com/google/transit/pull/357). 
- * Se aclaró la zona horaria implícita en stop_times.txt. Consulte la [discusión](https://github.com/google/transit/pull/378). 
- * Especificar los horarios de parada.shape_dist_traveled no debe exceder la distancia máxima de la forma del viaje. Consulte la [discusión](https://github.com/google/transit/pull/380). 
- * Mejores prácticas: agregar presencia recomendada. Consulte la [discusión](https://github.com/google/transit/pull/386). 
+ * Prohibir subcarpetas en archivos GTFS. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/379). 
+ * Se agregaron tarifas variables por hora o día. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/357). 
+ * Se aclaró la zona horaria implícita en stop_times.txt. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/378). 
+ * Especificar los horarios de parada.shape_dist_traveled no debe exceder la distancia máxima de la forma del viaje. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/380). 
+ * Mejores prácticas: agregar presencia recomendada. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/386). 
  
 #### 14 de marzo de 2023 
  
- * Medios tarifarios agregados. Consulte la [discusión](https://github.com/google/transit/pull/355). 
+ * Medios tarifarios agregados. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/355). 
  
 #### 26 de julio de 2022 
  
- * Se agregaron transferencias de viaje a viaje con opción en el asiento. Consulte la [discusión](https://github.com/google/transit/pull/303). 
+ * Se agregaron transferencias de viaje a viaje con opción en el asiento. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/303). 
  
 #### 17 de mayo de 2022 
  
-* Implementación base GTFS-Fares v2. Consulte la [discusión](https://github.com/google/transit/pull/286). 
+* Implementación base GTFS-Fares v2. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/286). 
  
 #### 22 de octubre de 2021 
  
- * Se agregaron campos de identificación primaria y extranjera. Consulte la [discusión](https://github.com/google/transit/pull/278). 
+ * Se agregaron campos de identificación primaria y extranjera. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/278). 
  
 #### 05 de octubre de 2021 
  
- * Se agregaron traslados de viaje a viaje y de ruta a ruta. Consulte la [discusión](https://github.com/google/transit/pull/284). 
+ * Se agregaron traslados de viaje a viaje y de ruta a ruta. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/284). 
  
 #### 15 de septiembre de 2021 
  
- * Las puertas de tarifa permitidas (pathway_mode=6) serán bidireccionales. Consulte la [discusión](https://github.com/google/transit/pull/276). 
+ * Las puertas de tarifa permitidas (pathway_mode=6) serán bidireccionales. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/276). 
  
 #### 13 de septiembre de 2021 
  
- * Mejores prácticas actualizadas de `stop_name`. Consulte la [discusión](https://github.com/google/transit/pull/282). 
+ * Mejores prácticas actualizadas de `stop_name`. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/282). 
  
 #### 27 de agosto de 2021 
  
- * Calendario GTFS actualizado a [RFC 2119](https://datatracker.ietf.org/doc/html/rfc2119). Consulte la [discusión](https://github.com/google/transit/pull/277). 
+ * Calendario GTFS actualizado a [RFC 2119](https://datatracker.ietf.org/doc/html/rfc2119). Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/277). 
  
 #### 4 de enero de 2021 
  
- * Descripción aclarada de `stop_times.stop_id`. Consulte la [discusión](https://github.com/google/transit/pull/258). 
- * Signos de campo positivos y distintos de cero definidos. Consulte la [discusión](https://github.com/google/transit/pull/251). 
+ * Descripción aclarada de `stop_times.stop_id`. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/258). 
+ * Signos de campo positivos y distintos de cero definidos. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/251). 
  
 #### 2 de octubre de 2020 
  
- * Se cambió el tipo de campo de `frequencies.headway_secs` de entero no negativo a positivo. Consulte la [discusión](https://github.com/google/transit/pull/249). 
+ * Se cambió el tipo de campo de `frequencies.headway_secs` de entero no negativo a positivo. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/249). 
  
 #### 25 de mayo de 2020 
  
- * Definido `pathways.txt`, `levels.txt` y `attributions.txt` como tablas traducibles. Se agregaron recomendaciones para traducir valores `signposted_as` multilingües. Consulte la [discusión](https://github.com/google/transit/pull/220). 
+ * Definido `pathways.txt`, `levels.txt` y `attributions.txt` como tablas traducibles. Se agregaron recomendaciones para traducir valores `signposted_as` multilingües. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/220). 
  
 #### 13 de mayo de 2020 
  
- * Se agregaron `continuous_pickup` y `continuous_drop_off` a `routes.txt` y `stop_times.txt`. Se cambió `shape_id` de "Opcional" a "Requerido condicionalmente". Consulte la [discusión](https://github.com/google/transit/pull/208). 
+ * Se agregaron `continuous_pickup` y `continuous_drop_off` a `routes.txt` y `stop_times.txt`. Se cambió `shape_id` de "Opcional" a "Requerido condicionalmente". Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/208). 
  
 #### 24 de marzo de 2020 
  
- * Campo de conversión de texto a voz definido y agregado `tts_stop_name` a `stops.txt`. Consulte la [discusión](https://github.com/google/transit/pull/49). 
+ * Campo de conversión de texto a voz definido y agregado `tts_stop_name` a `stops.txt`. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/49). 
  
 #### 5 de febrero de 2020 
  
- * Se agregaron trolebuses y monorrieles `route_types`. Consulte la [discusión](https://github.com/google/transit/pull/174). 
+ * Se agregaron trolebuses y monorrieles `route_types`. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/174). 
  
 #### 9 de enero de 2020 
  
- * Se agregó `translations.txt`. Consulte la [discusión](https://github.com/google/transit/pull/180). 
+ * Se agregó `translations.txt`. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/180). 
  
 #### 26 de diciembre de 2019 
  
- * Definiciones actualizadas para teleférico y elevador aéreo en `route_type`. Consulte la [discusión](https://github.com/google/transit/pull/186). 
+ * Definiciones actualizadas para teleférico y elevador aéreo en `route_type`. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/186). 
  
 #### 20 de diciembre de 2019 
  
- * Añadido `attributions.txt`. Consulte la [discusión](https://github.com/google/transit/pull/192). 
+ * Añadido `attributions.txt`. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/192). 
  
 #### 26 de agosto de 2019 
  
- * Se especificó que `stop_lat` y `stop_lon` se coloquen donde los pasajeros esperan para abordar el vehículo. Consulte la [discusión](https://github.com/google/transit/pull/179). 
+ * Se especificó que `stop_lat` y `stop_lon` se coloquen donde los pasajeros esperan para abordar el vehículo. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/179). 
  
 #### 9 de julio de 2019 
  
- * Se agregaron mejores prácticas de horarios de llegada y salida. Consulte la [discusión](https://github.com/google/transit/pull/165). 
- * Se agregaron mejores prácticas de letreros. Consulte la [discusión](https://github.com/google/transit/pull/167). 
- * Se agregaron las mejores prácticas de `stop_id`. Consulte la [discusión](https://github.com/google/transit/pull/169). 
+ * Se agregaron mejores prácticas de horarios de llegada y salida. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/165). 
+ * Se agregaron mejores prácticas de letreros. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/167). 
+ * Se agregaron las mejores prácticas de `stop_id`. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/169). 
  
 #### 25 de junio de 2019 
  
- * Relación aclarada de puntos de forma y paradas. Consulte la [discusión](https://github.com/google/transit/pull/39). 
+ * Relación aclarada de puntos de forma y paradas. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/39). 
  
 #### 4 de abril de 2019 
  
- * Se agregó el campo `platform_code` en `stops.txt`. Consulte la [discusión](https://github.com/google/transit/pull/146). 
+ * Se agregó el campo `platform_code` en `stops.txt`. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/146). 
  
 #### 27 de marzo de 2019 
  
- * Se agregaron `pathways.txt` y `levels.txt`. Consulte la [discusión](https://github.com/google/transit/pull/143). 
+ * Se agregaron `pathways.txt` y `levels.txt`. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/143). 
  
 #### 6 de febrero de 2019 
  
- * Cambios editoriales y de formato para mayor claridad. Consulte la [discusión](https://github.com/google/transit/pull/120). 
+ * Cambios editoriales y de formato para mayor claridad. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/120). 
  
 #### 2 de octubre de 2018 
  
- * Tipos de campos factorizados. Consulte la [discusión](https://github.com/google/transit/pull/104). 
+ * Tipos de campos factorizados. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/104). 
  
 #### 14 de septiembre de 2018 
  
- * Se agregó el concepto "Condicionalmente requerido". Consulte la [discusión](https://github.com/google/transit/pull/100). 
+ * Se agregó el concepto "Condicionalmente requerido". Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/100). 
  
 #### 4 de septiembre de 2018 
  
- * Unificadas las definiciones de `agency_lang` y `feed_lang`. Consulte la [discusión](https://github.com/google/transit/pull/98). 
+ * Unificadas las definiciones de `agency_lang` y `feed_lang`. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/98). 
  
 #### 27 de agosto de 2018 
  
- * Actualizado `CHANGES.md` y última date de revisión. Consulte la [discusión](https://github.com/google/transit/pull/99). 
+ * Actualizado `CHANGES.md` y última date de revisión. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/99). 
  
 #### 22 de agosto de 2018 
  
- * Se agregaron los campos `feed_contact_email` y `feed_contact_url` en el archivo `feed_info.txt`. Consulte la [discusión](https://github.com/google/transit/pull/31). 
+ * Se agregaron los campos `feed_contact_email` y `feed_contact_url` en el archivo `feed_info.txt`. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/31). 
  
 #### 11 de diciembre de 2017 
  
- * Se agregó `route_sort_order` a `routes.txt`. Consulte la [discusión](https://github.com/google/transit/pull/83). 
+ * Se agregó `route_sort_order` a `routes.txt`. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/83). 
  
 #### 15 de marzo de 2017 
  
- * Se aclaró que el voto de un proponente no cuenta para el total. Consulte la [discusión](https://github.com/google/transit/pull/50). 
- * Especificó que antes de convocar una votación, al menos un productor de GTFS y un consumidor de GTFS deben implementar el cambio propuesto. Consulte la [discusión](https://github.com/google/transit/pull/46). 
+ * Se aclaró que el voto de un proponente no cuenta para el total. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/50). 
+ * Especificó que antes de convocar una votación, al menos un productor de GTFS y un consumidor de GTFS deben implementar el cambio propuesto. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/46). 
  
 #### 7 de febrero de 2017 
  
- * Relación aclarada de `block_id` y `service_id`. Consulte la [discusión](https://github.com/google/transit/pull/44). 
- * Se aclaró que el servicio basado en frecuencia comienza en la salida del vehículo. Consulte la [discusión](https://github.com/google/transit/pull/42). 
- * Descripciones aclaradas de `stop_id` y `stop_code`. Consulte la [discusión](https://github.com/google/transit/pull/40). 
+ * Relación aclarada de `block_id` y `service_id`. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/44). 
+ * Se aclaró que el servicio basado en frecuencia comienza en la salida del vehículo. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/42). 
+ * Descripciones aclaradas de `stop_id` y `stop_code`. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/40). 
  
 #### 11 de diciembre de 2017 
  
- * Se agregó el campo `route_sort_order` en el archivo `routes.txt`. Consulte la [discusión](https://github.com/google/transit/pull/83). 
+ * Se agregó el campo `route_sort_order` en el archivo `routes.txt`. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/83). 
  
 #### 27 de noviembre de 2016 
  
- * Se agregó la entrada de la estación como `stops.location_type`. Consulte la [discusión](https://github.com/google/transit/pull/30). 
+ * Se agregó la entrada de la estación como `stops.location_type`. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/30). 
  
 #### 2 de septiembre de 2016 
  
- * Documentación actualizada para agregar `agency_id` en `fare_attributes.txt`. Consulte la [discusión](https://github.com/google/transit/pull/27). 
+ * Documentación actualizada para agregar `agency_id` en `fare_attributes.txt`. Consulte la [discusión](https://github.com/MobilityData/gtfs/pull/27). 
  
 #### 16 de marzo de 2016 
  
- * Transición de la documentación GTFS a Github en https://github.com/google/transit
+ * Transición de la documentación GTFS a Github en https://github.com/MobilityData/gtfs
  
 #### 3 de febrero de 2016 
 

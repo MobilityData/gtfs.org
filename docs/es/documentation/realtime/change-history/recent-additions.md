@@ -2,11 +2,11 @@
 
  La referencia GTFS Realtime no está escrita en piedra. Más bien, es una especificación abierta desarrollada y mantenida por la comunidad de agencias de transporte, desarrolladores y otras partes interesadas que utilizan GTFS Realtime. Se espera que esta comunidad de productores y consumidores de datos GTFS Realtime tenga propuestas para ampliar la especificación para habilitar nuevas capacidades. 
  
- Para contribuir a GTFS Realtime, lea el [Proceso de enmienda de GTFS Realtime](../../../../community/governance/gtfs_realtime_amendment_process) y siga las discusiones en los <a href="https://github.com/google/transit/issues" target="_blank">temas</a> abiertos y <a href="https://github.com/google/transit/pulls" target="_blank">las solicitudes de extracción</a> en el Repositorio GTFS Github ( <a href="https://github.com/google/transit" target="_blank">google/transit</a> ). ![](../../../assets/mark-github.svg) 
+ Para contribuir a GTFS Realtime, lea el [Proceso de enmienda de GTFS Realtime](../../../../community/governance/gtfs-realtime-amendment-process) y siga las discusiones en los <a href="https://github.com/MobilityData/gtfs/issues" target="_blank">temas</a> abiertos y <a href="https://github.com/MobilityData/gtfs/pulls" target="_blank">las solicitudes de extracción</a> en el Repositorio GTFS Github ( <a href="https://github.com/MobilityData/gtfs" target="_blank">google/transit</a> ). ![](../../../assets/mark-github.svg) 
  
  <!-- <div class="row"> 
      <div class="active-container"> 
-         <h3 class="title"><a class="no-icon" href="https://github.com/google/transit/pull/332" target="_blank">Add cause_detail and effect_detail to Alerts</a></h3> 
+         <h3 class="title"><a class="no-icon" href="https://github.com/MobilityData/gtfs/pull/332" target="_blank">Add cause_detail and effect_detail to Alerts</a></h3> 
          <p class="maintainer">#332 opened on May 31, 2022 by <a class="no-icon" href="https://github.com/mckenzie-maidl-ibigroup" target="_blank">mckenzie-maidl-ibigroup</a></p> 
      </div> 
  </div> 
@@ -15,7 +15,7 @@
  <!-- <div class="row no-active"> 
      <div class="no-active-container"> 
          <h3 class="title">There are currently no active proposals for GTFS Realtime.</h3> 
-         <p class="prompt">Have a proposal? &ensp;➜&ensp; Open a <a href="https://github.com/google/transit/pulls" target="_blank">pull request</a>.</p> 
+         <p class="prompt">Have a proposal? &ensp;➜&ensp; Open a <a href="https://github.com/MobilityData/gtfs/pulls" target="_blank">pull request</a>.</p> 
      </div> 
  </div> 
  <div class="row"></div> --> 
@@ -27,7 +27,7 @@
  
 <div class="row"> 
 <div class="leftcontainer"> 
-<h3 class="title"> <a href="https://github.com/google/transit/pull/403" class="no-icon" target="_blank">Agregar Trip-Modifications</a></h3> 
+<h3 class="title"> <a href="https://github.com/MobilityData/gtfs/pull/403" class="no-icon" target="_blank">Agregar Trip-Modifications</a></h3> 
 <p class="maintainer">#332 por <a href="https://github.com/gcamp" class="no-icon" target="_blank">gcamp</a> se adoptó el 11 de marzo de 2024</p> 
 </div> 
 <div class="featurelist"> 
@@ -40,7 +40,7 @@
  
 <div class="row"> 
 <div class="leftcontainer"> 
-<h3 class="title"> <a href="https://github.com/google/transit/pull/352" class="no-icon" target="_blank">Agregar enum DELETED <br>a schedule_relationship</a></h3> 
+<h3 class="title"> <a href="https://github.com/MobilityData/gtfs/pull/352" class="no-icon" target="_blank">Agregar enum DELETED <br>a schedule_relationship</a></h3> 
 <p class="maintainer">#332 por <a href="https://github.com/mads14" class="no-icon" target="_blank">mads14</a> se adoptó el 30 de noviembre de 2022</p> 
 </div> 
 <div class="featurelist"> 
@@ -53,7 +53,7 @@
  
 <div class="row"> 
 <div class="leftcontainer"> 
-<h3 class="title"> <a href="https://github.com/google/transit/pull/332" class="no-icon" target="_blank">Agregar cause_detail y effect_detail a Alertas</a></h3> 
+<h3 class="title"> <a href="https://github.com/MobilityData/gtfs/pull/332" class="no-icon" target="_blank">Agregar cause_detail y effect_detail a Alertas</a></h3> 
 <p class="maintainer">#332 por <a href="https://github.com/mckenzie-maidl-ibigroup" class="no-icon" target="_blank">mckenzie-maidl-ibigroup</a> se adoptó el 26 de junio de 2022</p> 
 </div> 
 <div class="featurelist"> 
@@ -65,7 +65,7 @@
  
 <div class="row"> 
 <div class="leftcontainer"> 
-<h3 class="title"> <a href="https://github.com/google/transit/pull/340" class="no-icon" target="_blank">GTFS-rt: actualización del acceso <br>para sillas de ruedas</a></h3> 
+<h3 class="title"> <a href="https://github.com/MobilityData/gtfs/pull/340" class="no-icon" target="_blank">GTFS-rt: actualización del acceso <br>para sillas de ruedas</a></h3> 
 <p class="maintainer"># 340 por <a href="https://github.com/flaktack" class="no-icon" target="_blank">flaktack</a> se adoptó el 25 de julio de 2022</p> 
 </div> 
 <div class="featurelist"> 
@@ -78,7 +78,7 @@
  
 <div class="row"> 
 <div class="leftcontainer"> 
-<h3 class="title"> <a href="https://github.com/google/transit/pull/283" class="no-icon" target="_blank">Feature/image en alertas</a></h3> 
+<h3 class="title"> <a href="https://github.com/MobilityData/gtfs/pull/283" class="no-icon" target="_blank">Feature/image en alertas</a></h3> 
 <p class="maintainer"># 283 por <a href="https://github.com/gcamp" class="no-icon" target="_blank">gcamp</a> se adoptó el 26 de noviembre de 2021</p> 
 </div> 
 <div class="featurelist"> 
@@ -91,7 +91,7 @@
  
 <div class="row"> 
 <div class="leftcontainer"> 
-<h3 class="title"> <a href="https://github.com/google/transit/pull/272" class="no-icon" target="_blank">Agregar GTFS-NewShapes como experimental</a></h3> 
+<h3 class="title"> <a href="https://github.com/MobilityData/gtfs/pull/272" class="no-icon" target="_blank">Agregar GTFS-NewShapes como experimental</a></h3> 
 <p class="maintainer"># 272 por <a href="https://github.com/ericouyang" class="no-icon" target="_blank">ericouyang</a> se adoptó el 30 de agosto de 2021</p> 
 </div> 
 <div class="featurelist"> 

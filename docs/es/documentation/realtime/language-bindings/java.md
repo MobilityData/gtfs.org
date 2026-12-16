@@ -2,7 +2,7 @@
 
  ![Versión central de Maven](https://img.shields.io/maven-central/v/org.mobilitydata/gtfs-realtime-bindings.svg) 
  
- Proporciona clases de Java generadas a partir de la especificación [GTFS-realtime](https://github.com/google/transit/tree/master/gtfs-realtime) 
+ Proporciona clases de Java generadas a partir de la especificación [GTFS-realtime](https://github.com/MobilityData/gtfs/tree/master/gtfs-realtime) 
  Protocol Buffer. Estas clases le permitirán analizar un buffer de protocolo binario 
  fuente de datos GTFS en tiempo real en objetos Java. 
  
@@ -58,7 +58,7 @@ public class GtfsRealtimeExample {
 ```
  
  Para obtener más detalles sobre las convenciones de nomenclatura para las clases Java generadas a partir de 
-, [gtfs-realtime.proto](https://github.com/google/transit/blob/master/gtfs-realtime/proto/gtfs-realtime.proto), 
+, [gtfs-realtime.proto](https://github.com/MobilityData/gtfs/blob/master/gtfs-realtime/proto/gtfs-realtime.proto), 
  consulte el [Código generado por Java](https://developers.google.com/protocol-buffers/docs/reference/java-generated) 
  sección del sitio para desarrolladores de Protocol Buffers. 
  

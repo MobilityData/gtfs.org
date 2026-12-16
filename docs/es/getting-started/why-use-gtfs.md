@@ -15,7 +15,7 @@
  
  - **Colaboración abierta:** GTFS opera como un estándar de datos abiertos, lo que permite que cualquiera pueda contribuir con cambios o mejoras. 
  - **Evolución guiada:** La evolución de la especificación es supervisada por una organización independiente sin fines de lucro llamada [MobilityData](https://mobilitydata.org/), y sus cambios se guían por los principios de facilidad de uso, Retrocompatibilidad y cambio pragmático. 
- - **Desarrollo impulsado por la comunidad:** La especificación GTFS se perfecciona continuamente a través de aportes y revisiones de la comunidad, facilitados en plataformas como [GitHub](https://github.com/google/transit) y [Slack](https://share.mobilitydata.org/slack). 
+ - **Desarrollo impulsado por la comunidad:** La especificación GTFS se perfecciona continuamente a través de aportes y revisiones de la comunidad, facilitados en plataformas como [GitHub](https://github.com/MobilityData/gtfs) y [Slack](https://share.mobilitydata.org/slack). 
  
  [:material-chat-processing: Involúcrate](../../community/get_involved){ .md-button .md-button--primary } 
  [:material-map-plus: Proyectos Activos ](../../community/get_involved/#active-projects){ .md-button .md-button--primary } 

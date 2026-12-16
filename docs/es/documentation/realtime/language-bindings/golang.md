@@ -1,7 +1,7 @@
 # Golang GTFS-realtime Language Bindings
 
  Proporciona estructuras Golang generadas a partir del 
- [GTFS-realtime](https://github.com/google/transit/tree/master/gtfs-realtime) Protocolo 
+ [GTFS-realtime](https://github.com/MobilityData/gtfs/tree/master/gtfs-realtime) Protocolo 
  Especificación del búfer. Estas estructuras le permitirán analizar un protocolo binario 
  Buffer GTFS de datos en tiempo real en objetos Golang. 
  
@@ -72,7 +72,7 @@ func main() {
  
  Para obtener más detalles sobre las convenciones de nomenclatura para las estructuras Golang generadas 
  a partir de 
- [gtfs-realtime.proto](https://github.com/google/transit/blob/master/gtfs-realtime/proto/gtfs-realtime.proto), 
+ [gtfs-realtime.proto](https://github.com/MobilityData/gtfs/blob/master/gtfs-realtime/proto/gtfs-realtime.proto), 
  consulte el 
  [Código generado por Golang](https://developers.google.com/protocol-buffers/docs/reference/go-generated) 
  sección del sitio para desarrolladores de Protocol Buffers. 

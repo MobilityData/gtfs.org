@@ -24,7 +24,7 @@ For more information about using protobufs, see the [Protocol Buffers Developer 
 // arrival times.
 //
 // This protocol is published at:
-// https://github.com/google/transit/tree/master/gtfs-realtime
+// https://github.com/MobilityData/gtfs/tree/master/gtfs-realtime
 
 syntax = "proto2";
 option java_package = "com.google.transit.realtime";
@@ -37,7 +37,7 @@ package transit_realtime;
 // All the entity ids are resolved with respect to the GTFS feed.
 // Note that "required" and "optional" as stated in this file refer to Protocol
 // Buffer cardinality, not semantic cardinality.  See reference.md at
-// https://github.com/google/transit/tree/master/gtfs-realtime for field
+// https://github.com/MobilityData/gtfs/tree/master/gtfs-realtime for field
 // semantic cardinality.
 message FeedMessage {
   // Metadata about this feed and feed message.
@@ -873,7 +873,7 @@ message TripDescriptor {
     // the matching value from TripUpdate.TripProperties.trip_id and VehiclePosition.TripDescriptor.ScheduleRelationship
     // must also be set to DUPLICATED.
     // Existing producers and consumers that were using the ADDED enumeration to represent duplicated trips must follow
-    // the migration guide (https://github.com/google/transit/tree/master/gtfs-realtime/spec/en/examples/migration-duplicated.md)
+    // the migration guide (https://github.com/MobilityData/gtfs/tree/master/gtfs-realtime/spec/en/examples/migration-duplicated.md)
     // to transition to the DUPLICATED enumeration.
     // NOTE: This field is still experimental, and subject to change. It may be formally adopted in the future.
     DUPLICATED = 6;

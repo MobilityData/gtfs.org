@@ -3,233 +3,233 @@
 ### 改訂履歴
 
 #### 2026年11月
-* 標準ライセンスの SPDX 識別子を参照するための新しいフィールドを1つ追加し、ライセンス情報を記述するための新しいファイル `licenses.txt` を追加しました。[ディスカッション](https://github.com/google/transit/pull/607) を参照してください。
+* 標準ライセンスの SPDX 識別子を参照するための新しいフィールドを1つ追加し、ライセンス情報を記述するための新しいファイル `licenses.txt` を追加しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/607) を参照してください。
 
 #### 2026年9月
 
-* `shapes.txt` を `任意` から `条件付きで必須` に更新しました。[discussion](https://github.com/google/transit/pull/660) を参照してください。
-* IETF BCP 47 言語コードの参照リンクを修正しました。[discussion](https://github.com/google/transit/pull/658) を参照してください。
+* `shapes.txt` を `任意` から `条件付きで必須` に更新しました。[discussion](https://github.com/MobilityData/gtfs/pull/660) を参照してください。
+* IETF BCP 47 言語コードの参照リンクを修正しました。[discussion](https://github.com/MobilityData/gtfs/pull/658) を参照してください。
 
 #### 2026年8月
 
-* 時間指定乗り換え `(transfer\_type \= 2)` には `min_transfer_time` が必須。[discussion](https:://github.com/google/transit/pull/640) を参照してください。
+* 時間指定乗り換え `(transfer\_type \= 2)` には `min_transfer_time` が必須。[discussion](https:://github.com/MobilityData/gtfs/pull/640) を参照してください。
 
 #### 2026年4月 
-* より柔軟な旅行時間の見積もりを提供するために、`trips.txt`に安全な期間フィールドを追加しました。[ディスカッション](https://github.com/google/transit/commit/9769bc8638aac22ac843ee3f5c6031ee4ee784b9)を参照してください。
+* より柔軟な旅行時間の見積もりを提供するために、`trips.txt`に安全な期間フィールドを追加しました。[ディスカッション](https://github.com/MobilityData/gtfs/commit/9769bc8638aac22ac843ee3f5c6031ee4ee784b9)を参照してください。
 
 #### 2026年2月 
-* transfer_type=0 または空の場合 (推奨乗換ポイント)、`from_stop_id` と`to_stop_id`が必須。 [ディスカッション](https://github.com/google/transit/pull/591) を参照してください。
-* 通貨金額の説明を改善しました。[ディスカッション](https://github.com/google/transit/pull/615) を参照してください。
-* 運賃の乗り換えルールが方向性を持つことを明確にしました。[ディスカッション](https://github.com/google/transit/pull/602) を参照してください。
-*/`fare_leg_rules.txt/` の参照へのリンクを追加しました。[ディスカッション](https://github.com/google/transit/pull/601) を参照してください。
-* 不足していたスペースを追加しました。[ディスカッション](https://github.com/google/transit/pull/587) を参照してください。
+* transfer_type=0 または空の場合 (推奨乗換ポイント)、`from_stop_id` と`to_stop_id`が必須。 [ディスカッション](https://github.com/MobilityData/gtfs/pull/591) を参照してください。
+* 通貨金額の説明を改善しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/615) を参照してください。
+* 運賃の乗り換えルールが方向性を持つことを明確にしました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/602) を参照してください。
+*/`fare_leg_rules.txt/` の参照へのリンクを追加しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/601) を参照してください。
+* 不足していたスペースを追加しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/587) を参照してください。
 
 #### 2025年10月
-* `fare_transfer_rules.txt`の説明を追加し、新しい `現地時間` フィールド タイプを導入しました。[ディスカッション](https:( https://github.com/google/transit/pull/561) を参照してください。
+* `fare_transfer_rules.txt`の説明を追加し、新しい `現地時間` フィールド タイプを導入しました。[ディスカッション](https:( https://github.com/MobilityData/gtfs/pull/561) を参照してください。
 
 #### 2025年9月
-* `agency.txt`と`routes.txt`に `cemv_support` フィールドを追加しました。[ディスカッション](https://github.com/google/transit/pull/545) を参照してください。
-* `stops.txt`に `stop_access` フィールドを追加しました。[ディスカッション](https://github.com/google/transit/pull/515) を参照してください。
+* `agency.txt`と`routes.txt`に `cemv_support` フィールドを追加しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/545) を参照してください。
+* `stops.txt`に `stop_access` フィールドを追加しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/515) を参照してください。
 
 #### 2025年6月
-* `trips.txt`に `cars_allowed` フィールドを追加しました。[ディスカッション](https://github.com/google/transit/pull/547)をご覧ください。
+* `trips.txt`に `cars_allowed` フィールドを追加しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/547)をご覧ください。
 
 #### 2025年4月
-* DRTサービスの `continuous_pickup/continuous_drop_off` の値に1を指定できるように明確化しました。[ディスカッション](https://github.com/google/transit/pull/558) を参照してください。
+* DRTサービスの `continuous_pickup/continuous_drop_off` の値に1を指定できるように明確化しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/558) を参照してください。
 
 #### 2025年2月
-* rider_categories.txtを追加しました。[ディスカッション](https://github.com/google/transit/pull/511) を参照してください。
+* rider_categories.txtを追加しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/511) を参照してください。
 
 #### 2025年1月
-* agency_fare_url を更新して説明を拡張し、運賃情報のみを含めます。[ディスカッション](https://github.com/google/transit/pull/524) を参照してください。
+* agency_fare_url を更新して説明を拡張し、運賃情報のみを含めます。[ディスカッション](https://github.com/MobilityData/gtfs/pull/524) を参照してください。
 
 #### 2024年12月
-* `fare_leg_join_rules.txt` を追加し、実効運賃区間の概念を導入しました。[ディスカッション](https://github.com/google/transit/pull/439) を参照してください。
+* `fare_leg_join_rules.txt` を追加し、実効運賃区間の概念を導入しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/439) を参照してください。
 
 #### 2024年9月
-* transfers.txt の from/to_stop_id および from/to_trip_id フィールドの存在と使用を明確にします。[ディスカッション](https://github.com/google/transit/pull/455) を参照してください。
-* GeoJSON ファイルのポリゴンの有効性ルールを追加しました。[ディスカッション](https://github.com/google/transit/pull/476) を参照してください。
+* transfers.txt の from/to_stop_id および from/to_trip_id フィールドの存在と使用を明確にします。[ディスカッション](https://github.com/MobilityData/gtfs/pull/455) を参照してください。
+* GeoJSON ファイルのポリゴンの有効性ルールを追加しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/476) を参照してください。
 
 #### 2024年8月
-* デマンドサービスのため、stops.txt の存在を変更します。[ディスカッション](https://github.com/google/transit/pull/472) を参照してください。
-* stop_times.txt の timepoint の使用目的を明確にします。[ディスカッション](https://github.com/google/transit/pull/474) を参照してください。
-* ヘッドサインが推奨されることを追加します。[ディスカッション](https://github.com/google/transit/pull/485) を参照してください。
+* デマンドサービスのため、stops.txt の存在を変更します。[ディスカッション](https://github.com/MobilityData/gtfs/pull/472) を参照してください。
+* stop_times.txt の timepoint の使用目的を明確にします。[ディスカッション](https://github.com/MobilityData/gtfs/pull/474) を参照してください。
+* ヘッドサインが推奨されることを追加します。[ディスカッション](https://github.com/MobilityData/gtfs/pull/485) を参照してください。
 
 #### 2024年7月
-* feed_info.txt の要件を更新しました。[ディスカッション](https://github.com/google/transit/pull/460) を参照してください。
-* 形状を含める必要があることを追加しました。[ディスカッション](https://github.com/google/transit/pull/470) を参照してください。
+* feed_info.txt の要件を更新しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/460) を参照してください。
+* 形状を含める必要があることを追加しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/470) を参照してください。
 
 #### 2024年5月
-* `fare_leg_rules.txt` に `rule_priority` フィールドを追加しました。[ディスカッション](https://github.com/google/transit/pull/418) を参照してください。
-* `stops.zone_id` の存在を明確にしました。[ディスカッション](https://github.com/google/transit/pull/432) を参照してください。
+* `fare_leg_rules.txt` に `rule_priority` フィールドを追加しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/418) を参照してください。
+* `stops.zone_id` の存在を明確にしました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/432) を参照してください。
 
 #### 2024年4月
-* チケット商品の定義を明確にしました。[ディスカッション](https://github.com/google/transit/pull/426) を参照してください。
+* チケット商品の定義を明確にしました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/426) を参照してください。
 
 #### 2024年3月
-* GTFS Flex を追加しました。[ディスカッション](https://github.com/google/transit/pull/433) をご覧ください。
+* GTFS Flex を追加しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/433) をご覧ください。
 
 #### 2023年11月
-* ベスト プラクティス: すべてのファイルにデータセット公開ガイドラインと実践推奨事項を追加しました。[ディスカッション](https://github.com/google/transit/pull/406) をご覧ください。
-* networks.txt と route_networks.txt を追加しました。[ディスカッション](https://github.com/google/transit/pull/405) をご覧ください。
+* ベスト プラクティス: すべてのファイルにデータセット公開ガイドラインと実践推奨事項を追加しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/406) をご覧ください。
+* networks.txt と route_networks.txt を追加しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/405) をご覧ください。
 
 #### 2023年8月
-* fare_media_type=1 を追加しました。[ディスカッション](https://github.com/google/transit/pull/385) をご覧ください。
+* fare_media_type=1 を追加しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/385) をご覧ください。
 
 #### 2023年7月
-* GTFS ファイル内のサブフォルダを禁止しました。[ディスカッション](https://github.com/google/transit/pull/379) をご覧ください。
-* 時間または曜日による変動運賃を追加しました。[ディスカッション](https://github.com/google/transit/pull/357) を参照してください。
-* stop_times.txt の暗黙のタイムゾーンを明確にしました。[ディスカッション](https://github.com/google/transit/pull/378) を参照してください。
-* 停車時刻を指定します。shape_dist_traveled は、トリップ 形状の最大距離を超えてはいけません。[ディスカッション](https://github.com/google/transit/pull/380) を参照してください。
-* ベスト プラクティス: 推奨プレゼンスを追加します。[ディスカッション](https://github.com/google/transit/pull/386) を参照してください。
+* GTFS ファイル内のサブフォルダを禁止しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/379) をご覧ください。
+* 時間または曜日による変動運賃を追加しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/357) を参照してください。
+* stop_times.txt の暗黙のタイムゾーンを明確にしました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/378) を参照してください。
+* 停車時刻を指定します。shape_dist_traveled は、トリップ 形状の最大距離を超えてはいけません。[ディスカッション](https://github.com/MobilityData/gtfs/pull/380) を参照してください。
+* ベスト プラクティス: 推奨プレゼンスを追加します。[ディスカッション](https://github.com/MobilityData/gtfs/pull/386) を参照してください。
 
 #### 2023年3月14日
 
-* 運賃メディアを追加しました。[ディスカッション](https://github.com/google/transit/pull/355) を参照してください。
+* 運賃メディアを追加しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/355) を参照してください。
 
 #### 2022年7月26日
 
-* 座席オプションによるトリップ間の乗り換えを追加しました。[ディスカッション](https://github.com/google/transit/pull/303) を参照してください。
+* 座席オプションによるトリップ間の乗り換えを追加しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/303) を参照してください。
 
 #### 2022年5月17日
 
-* GTFS-Fares v2 ベースの実装。[ディスカッション](https://github.com/google/transit/pull/286) を参照してください。
+* GTFS-Fares v2 ベースの実装。[ディスカッション](https://github.com/MobilityData/gtfs/pull/286) を参照してください。
 
 #### 2021年10月22日
 
-* プライマリ ID フィールドと外部 ID フィールドを追加しました。[ディスカッション](https://github.com/google/transit/pull/278) を参照してください。
+* プライマリ ID フィールドと外部 ID フィールドを追加しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/278) を参照してください。
 
 #### 2021年10月5日
 
-* トリップ間およびルート間の乗り換えを追加しました。[ディスカッション](https://github.com/google/transit/pull/284) を参照してください。
+* トリップ間およびルート間の乗り換えを追加しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/284) を参照してください。
 
 #### 2021年9月15日
 
-* 運賃ゲート (pathway_mode=6) を双方向にできるようにしました。[ディスカッション](https://github.com/google/transit/pull/276) を参照してください。
+* 運賃ゲート (pathway_mode=6) を双方向にできるようにしました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/276) を参照してください。
 
 #### 2021年9月13日
 
-* `stop_name` のベスト プラクティスを更新しました。[ディスカッション](https://github.com/google/transit/pull/282) を参照してください。
+* `stop_name` のベスト プラクティスを更新しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/282) を参照してください。
 
 #### 2021年8月27日
 
-* GTFS スケジュールを [RFC 2119](https://datatracker.ietf.org/doc/html/rfc2119) に更新しました。[ディスカッション](https://github.com/google/transit/pull/277) を参照してください。
+* GTFS スケジュールを [RFC 2119](https://datatracker.ietf.org/doc/html/rfc2119) に更新しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/277) を参照してください。
 
 #### 2021年1月4日
 
-* `stop_times.stop_id` の説明を明確化しました。[ディスカッション](https://github.com/google/transit/pull/258) を参照してください。
+* `stop_times.stop_id` の説明を明確化しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/258) を参照してください。
 
-* 正および非ゼロのフィールド符号を定義しました。[ディスカッション](https://github.com/google/transit/pull/251) を参照してください。
+* 正および非ゼロのフィールド符号を定義しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/251) を参照してください。
 
 #### 2020年10月2日
 
-* `frequencies.headway_secs` のフィールド タイプを非負から正の整数に変更しました。 [ディスカッション](https://github.com/google/transit/pull/249) を参照してください。
+* `frequencies.headway_secs` のフィールド タイプを非負から正の整数に変更しました。 [ディスカッション](https://github.com/MobilityData/gtfs/pull/249) を参照してください。
 
 #### 2020年5月25日
 
-* `pathways.txt`、`levels.txt`、`attributions.txt` を翻訳可能なテーブルとして定義しました。多言語の `signposted_as` 値を翻訳するための推奨事項を追加しました。[ディスカッション](https://github.com/google/transit/pull/220) を参照してください。
+* `pathways.txt`、`levels.txt`、`attributions.txt` を翻訳可能なテーブルとして定義しました。多言語の `signposted_as` 値を翻訳するための推奨事項を追加しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/220) を参照してください。
 
 #### 2020年5月13日
 
-* `routes.txt` と `stop_times.txt` に `continuous_pickup` と `continuous_drop_off` を追加しました。`shape_id` を「オプション」から「条件付きで必須」に変更しました。[ディスカッション](https://github.com/google/transit/pull/208) を参照してください。
+* `routes.txt` と `stop_times.txt` に `continuous_pickup` と `continuous_drop_off` を追加しました。`shape_id` を「オプション」から「条件付きで必須」に変更しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/208) を参照してください。
 
 #### 2020年3月24日
 
-* テキスト読み上げフィールドを定義し、`stops.txt` に `tts_stop_name` を追加しました。[ディスカッション](https://github.com/google/transit/pull/49) を参照してください。
+* テキスト読み上げフィールドを定義し、`stops.txt` に `tts_stop_name` を追加しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/49) を参照してください。
 
 #### 2020年2月5日
 
-* トロリーバスとモノレールの `route_types` を追加しました。[ディスカッション](https://github.com/google/transit/pull/174) を参照してください。
+* トロリーバスとモノレールの `route_types` を追加しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/174) を参照してください。
 
 #### 2020年1月9日
 
-* `translations.txt` を追加しました。[ディスカッション](https://github.com/google/transit/pull/180) を参照してください。
+* `translations.txt` を追加しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/180) を参照してください。
 
 #### 2019年12月26日
 
-* `route_type` のケーブル トラムと高所作業車の定義を更新しました。 [ディスカッション](https://github.com/google/transit/pull/186) を参照してください。
+* `route_type` のケーブル トラムと高所作業車の定義を更新しました。 [ディスカッション](https://github.com/MobilityData/gtfs/pull/186) を参照してください。
 
 #### 2019年12月20日
 
-* `attributions.txt` を追加しました。[ディスカッション](https://github.com/google/transit/pull/192) を参照してください。
+* `attributions.txt` を追加しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/192) を参照してください。
 
 #### 2019年8月26日
 
-* `stop_lat` と `stop_lon` を、乗客が車両に搭乗するのを待つ場所に配置するように指定しました。[ディスカッション](https://github.com/google/transit/pull/179) を参照してください。
+* `stop_lat` と `stop_lon` を、乗客が車両に搭乗するのを待つ場所に配置するように指定しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/179) を参照してください。
 
 #### 2019年7月9日
 
-* 到着時間と出発時間のベスト プラクティスを追加しました。[ディスカッション](https://github.com/google/transit/pull/165) を参照してください。
+* 到着時間と出発時間のベスト プラクティスを追加しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/165) を参照してください。
 
-* ヘッドサインのベスト プラクティスを追加しました。[ディスカッション](https://github.com/google/transit/pull/167) を参照してください。
-* `stop_id` のベスト プラクティスを追加しました。[ディスカッション](https://github.com/google/transit/pull/169) を参照してください。
+* ヘッドサインのベスト プラクティスを追加しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/167) を参照してください。
+* `stop_id` のベスト プラクティスを追加しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/169) を参照してください。
 
 #### 2019年6月25日
 
-* 形状 ポイントと停留所の関係を明確にしました。[ディスカッション](https://github.com/google/transit/pull/39) を参照してください。
+* 形状 ポイントと停留所の関係を明確にしました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/39) を参照してください。
 
 #### 2019年4月4日
 
-* `stops.txt` に `platform_code` フィールドを追加しました。[ディスカッション](https://github.com/google/transit/pull/146) を参照してください。
+* `stops.txt` に `platform_code` フィールドを追加しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/146) を参照してください。
 
 #### 2019年3月27日
 
-* `pathways.txt` と `levels.txt` を追加しました。[ディスカッション](https://github.com/google/transit/pull/143) を参照してください。
+* `pathways.txt` と `levels.txt` を追加しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/143) を参照してください。
 
 #### 2019年2月6日
 
-* わかりやすくするために編集とフォーマットを変更しました。 [ディスカッション](https://github.com/google/transit/pull/120) を参照してください。
+* わかりやすくするために編集とフォーマットを変更しました。 [ディスカッション](https://github.com/MobilityData/gtfs/pull/120) を参照してください。
 
 #### 2018年10月2日
 
-* フィールド タイプを因数分解しました。[ディスカッション](https://github.com/google/transit/pull/104) を参照してください。
+* フィールド タイプを因数分解しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/104) を参照してください。
 
 #### 2018年9月14日
 
-* 「条件付きで必須」の概念を追加しました。[ディスカッション](https://github.com/google/transit/pull/100) を参照してください。
+* 「条件付きで必須」の概念を追加しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/100) を参照してください。
 
 #### 2018年9月4日
 
-* `agency_lang` と `feed_lang` の定義を統合しました。[ディスカッション](https://github.com/google/transit/pull/98) を参照してください。
+* `agency_lang` と `feed_lang` の定義を統合しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/98) を参照してください。
 
 #### 2018年8月27日
 
-* `CHANGES.md` と最終更新日を更新しました。 [ディスカッション](https://github.com/google/transit/pull/99) を参照してください。
+* `CHANGES.md` と最終更新日を更新しました。 [ディスカッション](https://github.com/MobilityData/gtfs/pull/99) を参照してください。
 
 #### 2018年8月22日
 
-* `feed_info.txt` ファイルに `feed_contact_email` フィールドと `feed_contact_url` フィールドを追加しました。[ディスカッション](https://github.com/google/transit/pull/31) を参照してください。
+* `feed_info.txt` ファイルに `feed_contact_email` フィールドと `feed_contact_url` フィールドを追加しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/31) を参照してください。
 
 #### 2017年12月11日
 
-* `routes.txt` に `route_sort_order` を追加しました。[ディスカッション](https://github.com/google/transit/pull/83) を参照してください。
+* `routes.txt` に `route_sort_order` を追加しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/83) を参照してください。
 
 #### 2017年3月15日
 
-* 提案者の投票は合計にカウントされないことを明確にしました。[ディスカッション](https://github.com/google/transit/pull/50) を参照してください。
-* 投票を呼び出す前に、少なくとも 1 つの GTFS プロデューサーと 1 つの GTFS コンシューマーが提案された変更を実装する必要があることを明記しました。[ディスカッション](https://github.com/google/transit/pull/46) を参照してください。
+* 提案者の投票は合計にカウントされないことを明確にしました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/50) を参照してください。
+* 投票を呼び出す前に、少なくとも 1 つの GTFS プロデューサーと 1 つの GTFS コンシューマーが提案された変更を実装する必要があることを明記しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/46) を参照してください。
 
 #### 2017年2月7日
 
-* `block_id` と `service_id` の関係を明確にしました。[ディスカッション](https://github.com/google/transit/pull/44) を参照してください。
-* 頻度ベースのサービスは車両の出発時に開始されることを明確にしました。[ディスカッション](https://github.com/google/transit/pull/42) を参照してください。
-* `stop_id` と `stop_code` の説明を明確にしました。[ディスカッション](https://github.com/google/transit/pull/40) を参照してください。
+* `block_id` と `service_id` の関係を明確にしました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/44) を参照してください。
+* 頻度ベースのサービスは車両の出発時に開始されることを明確にしました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/42) を参照してください。
+* `stop_id` と `stop_code` の説明を明確にしました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/40) を参照してください。
 
 #### 2017年12月11日
 
-* `routes.txt` ファイルに `route_sort_order` フィールドを追加しました。[ディスカッション](https://github.com/google/transit/pull/83) を参照してください。
+* `routes.txt` ファイルに `route_sort_order` フィールドを追加しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/83) を参照してください。
 
 #### 2016年11月27日
 
-* `stops.location_type` として駅の入口を追加しました。[ディスカッション](https://github.com/google/transit/pull/30) を参照してください。
+* `stops.location_type` として駅の入口を追加しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/30) を参照してください。
 
 #### 2016年9月2日
 
-* ドキュメントを更新し、`fare_attributes.txt` の下に `agency_id` を追加しました。[ディスカッション](https://github.com/google/transit/pull/27) を参照してください。
+* ドキュメントを更新し、`fare_attributes.txt` の下に `agency_id` を追加しました。[ディスカッション](https://github.com/MobilityData/gtfs/pull/27) を参照してください。
 
 #### 2016年3月16日
 
-* GTFS ドキュメントを https://github.com/google/transit の Github に移行
+* GTFS ドキュメントを https://github.com/MobilityData/gtfs の Github に移行
 
 #### 2016年2月3日
 

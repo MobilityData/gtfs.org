@@ -42,7 +42,7 @@ Discovered the source of a problem with the validator and raised issue #1912! Aw
 
 ## 🗳️ Currently Voting
 
-[**Add GTFS Feed Version to the GTFS real time FeedHeader #434**](https://github.com/google/transit/pull/434)  
+[**Add GTFS Feed Version to the GTFS real time FeedHeader #434**](https://github.com/MobilityData/gtfs/pull/434)  
 This Realtime proposal adds a new field to the feed header to provide information on the GTFS schedule file to be used with the GTFS real time data: feed_version would match the feed_version in the feed_info.txt file of the GTFS
 
 This proposal is produced by SKI+ (SBB) and consumed by TransSee. 
@@ -51,34 +51,34 @@ This proposal is produced by SKI+ (SBB) and consumed by TransSee.
 
 ## 🚀 Recently Adopted
 
-[**Adjustment to trip modifications #497**](https://github.com/google/transit/pull/497)  
+[**Adjustment to trip modifications #497**](https://github.com/MobilityData/gtfs/pull/497)  
 This PR clarifies the GTFS Realtime documentation regarding Trip Modifications, adding support for frequency based services, adding missing extensions fields in the .proto file and making documentation more comprehensive and consistent across different files.
 
 ## 📂 Active Proposals
 
-[**[GTFS Fares v2] Add rider_categories.txt #511**](https://github.com/google/transit/pull/511)  
+[**[GTFS Fares v2] Add rider_categories.txt #511**](https://github.com/MobilityData/gtfs/pull/511)  
 The rider_categories.txt file is part of the GTFS-Fares v2 proposal, aimed at modeling rider categories that are eligible for certain fares.
 
-[**Add stops.stop_access field #515**](https://github.com/google/transit/pull/515)  
+[**Add stops.stop_access field #515**](https://github.com/MobilityData/gtfs/pull/515)  
 This PR adds a stop_access field in stops.txt to indicate how the stop is accessed for a particular station. Please refer to [this proposal](https://docs.google.com/document/d/1huTq9I6Bs38ZGtcG-7Cpns0kT1njV3PoUCjnjEE0Y1E/edit?tab=t.0#heading=h.4jjq7xol2izb) for details. Adding this field is also the first phase of our three-phase plan to improve station modeling.
 
-[**Specify the behaviour of TripUpdate.schedule_relationship = ADDED, and un-deprecate REPLACEMENT #504**](https://github.com/google/transit/pull/504)  
+[**Specify the behaviour of TripUpdate.schedule_relationship = ADDED, and un-deprecate REPLACEMENT #504**](https://github.com/MobilityData/gtfs/pull/504)  
 This PR specifies the behavior of ADDED, and un-deprecate REPLACEMENT, based on the implementation of OpenTripPlanner which specifies the whole journey to be added or replaced. Additional fields, such as headsigns, and pickup / drop-off types, are introduced as required to support the full specification of completely new trips.
 
 **Other open proposals:**
 
-* [Stop Time Events in the past should be kept #502](https://github.com/google/transit/pull/502)  
-* [[GTFS Fares v2] Area Set matching predicates #483](https://github.com/google/transit/pull/483)  
-* [[GTFS-Fares v2] Add fare_leg_join_rules.txt (first iteration) #439](https://github.com/google/transit/pull/439)  
-* [Add Feed Version and GTFS url to the GTFS real time FeedHeader #434](https://github.com/google/transit/pull/434)  
-* [[GTFS-Fares v2] Fare product/media transfer behavior #423](https://github.com/google/transit/pull/423) 
+* [Stop Time Events in the past should be kept #502](https://github.com/MobilityData/gtfs/pull/502)  
+* [[GTFS Fares v2] Area Set matching predicates #483](https://github.com/MobilityData/gtfs/pull/483)  
+* [[GTFS-Fares v2] Add fare_leg_join_rules.txt (first iteration) #439](https://github.com/MobilityData/gtfs/pull/439)  
+* [Add Feed Version and GTFS url to the GTFS real time FeedHeader #434](https://github.com/MobilityData/gtfs/pull/434)  
+* [[GTFS-Fares v2] Fare product/media transfer behavior #423](https://github.com/MobilityData/gtfs/pull/423) 
 
 ## 🔥 Most Active Conversations
 
-[**Allow adding start and end dates to timeframes.txt #506**](https://github.com/google/transit/issues/506)  
+[**Allow adding start and end dates to timeframes.txt #506**](https://github.com/MobilityData/gtfs/issues/506)  
 Evan suggests we add start and end dates for special day fares changes. The suggestion was discussed in the October session for the GTFS-Fares v2 Working Group. For further information, please refer to the meeting notes [here](https://docs.google.com/document/d/1d3g5bMXupdElCKrdv6rhFNN11mrQgEk-ibA7wdqVLTU/edit?usp=sharing).
 
-[**Within the spec documentation, explicitly call out that holiday information should be included #512**](https://github.com/google/transit/issues/512)  
+[**Within the spec documentation, explicitly call out that holiday information should be included #512**](https://github.com/MobilityData/gtfs/issues/512)  
 This proposal seeks to clarify within the GTFS Specification narrative that holiday service known in advance and generally repeating each year should be an explicitly expected element of all GTFS Schedule feeds.
 
 ### Slack conversations on #gtfs
@@ -120,7 +120,7 @@ The 6.0 GTFS Schedule Validator release has removed false positive notices for G
 
 ## 💬 Join the GTFS Community
 
-[**GitHub: google/transit**](https://github.com/google/transit): Share your ideas with the community! Join the official GTFS GitHub repository.
+[**GitHub: google/transit**](https://github.com/MobilityData/gtfs): Share your ideas with the community! Join the official GTFS GitHub repository.
 
 [**GTFS-changes**](https://groups.google.com/g/gtfs-changes): Get updates as soon as they happen, join the GTFS-changes google groups to get information about new pull requests and votes. 
 

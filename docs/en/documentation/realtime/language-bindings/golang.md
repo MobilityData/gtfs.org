@@ -1,7 +1,7 @@
 # Golang GTFS-realtime Language Bindings
 
 Provides Golang structs generated from the
-[GTFS-realtime](https://github.com/google/transit/tree/master/gtfs-realtime) Protocol Buffer specification.  These structs will allow you to parse a binary Protocol Buffer GTFS-realtime data feed into Golang objects.
+[GTFS-realtime](https://github.com/MobilityData/gtfs/tree/master/gtfs-realtime) Protocol Buffer specification.  These structs will allow you to parse a binary Protocol Buffer GTFS-realtime data feed into Golang objects.
 
 ## Add the Dependency
 
@@ -66,4 +66,4 @@ func main() {
 }
 ```
 
-For more details on the naming conventions for the Golang structs generatedfrom the[gtfs-realtime.proto](https://github.com/google/transit/blob/master/gtfs-realtime/proto/gtfs-realtime.proto),check out the[Golang Generated Code](https://developers.google.com/protocol-buffers/docs/reference/go-generated) section of the Protocol Buffers developer site.
+For more details on the naming conventions for the Golang structs generatedfrom the[gtfs-realtime.proto](https://github.com/MobilityData/gtfs/blob/master/gtfs-realtime/proto/gtfs-realtime.proto),check out the[Golang Generated Code](https://developers.google.com/protocol-buffers/docs/reference/go-generated) section of the Protocol Buffers developer site.

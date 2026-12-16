@@ -419,4 +419,4 @@ License information communicates how a GTFS feed or specific files can be used b
          |                     | CC-BY-SA-4.0    |
          | shapes              | 0BSD            |
          | areas               | ODbL-1.0        |
-          Example from [Github](https://github.com/google/transit/pull/607#issuecomment-6423533717) 
+          Example from [Github](https://github.com/MobilityData/gtfs/pull/607#issuecomment-6423533717) 

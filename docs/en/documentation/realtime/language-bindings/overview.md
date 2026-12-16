@@ -2,7 +2,7 @@
 
 ## Introduction
 
-[GTFS Realtime](https://github.com/google/transit/tree/master/gtfs-realtime) is a data format for communicating real-time information about public transit systems. GTFS Realtime data is encoded and decoded using [Protocol Buffers](https://developers.google.com/protocol-buffers/), a compact binary representation designed for fast and efficient processing.  The data schema itself is defined in [gtfs-realtime.proto](https://github.com/google/transit/blob/master/gtfs-realtime/proto/gtfs-realtime.proto).
+[GTFS Realtime](https://github.com/MobilityData/gtfs/tree/master/gtfs-realtime) is a data format for communicating real-time information about public transit systems. GTFS Realtime data is encoded and decoded using [Protocol Buffers](https://developers.google.com/protocol-buffers/), a compact binary representation designed for fast and efficient processing.  The data schema itself is defined in [gtfs-realtime.proto](https://github.com/MobilityData/gtfs/blob/master/gtfs-realtime/proto/gtfs-realtime.proto).
 
 To work with GTFS Realtime data, a developer would typically use the`gtfs-realtime.proto` schema to generate classes in the programming language of their choice. These classes can then be used for constructing GTFS-realtime data model objects and serializing them as binary data or, in the reverse direction, parsing binary data into data model objects.
 

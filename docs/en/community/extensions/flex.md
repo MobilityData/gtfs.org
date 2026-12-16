@@ -20,7 +20,7 @@ This extension describes services that operate according to a schedule, but also
 - **Point-to-zone service**: the rider can board at a fixed stop such as a train station, and then alight anywhere within an area, or vice versa. Departures from some locations are scheduled or timed with other services.
 - **Point deviation or checkpoint service**: the rider can board at a fixed stop, and then alight anywhere among an unordered list of stops, or the opposite. The driver only serves stops at which a request is made.
 
-For more information please see [original proposal](https://github.com/MobilityData/gtfs-flex/blob/master/spec/reference.md) and [issue#382](https://github.com/google/transit/issues/382)(closed since we changed the scope).
+For more information please see [original proposal](https://github.com/MobilityData/gtfs-flex/blob/master/spec/reference.md) and [issue#382](https://github.com/MobilityData/gtfs/issues/382)(closed since we changed the scope).
 
 In the working meeting on June 28th, there was an agreement among the group community to pursue an iteration that covers all fields currently produced and consumed. Therefore, all fields that appear as “**in discussion**” in the [adoption tracker](#adoption-tracker) are included in this PR.
 
@@ -38,11 +38,11 @@ The changes in this PR are:
 
 Here is a [data example](https://docs.google.com/spreadsheets/d/1w5EHuHfxvejqApJFHA1Z0K2KytD9zahwbf8zyRlP_Ls/edit#gid=1451132209) for [RufBus](https://uvg-online.com/rufbus-angermuende/) in Angermünde and Gartzer, Germany. The image below is an example illustrating how the data could be presented in a trip planner:
 
-<img src="https://github.com/google/transit/assets/126435471/c986f79a-0164-4e38-a552-7e37405fe133" width="180" height="400">
+<img src="https://github.com/MobilityData/gtfs/assets/126435471/c986f79a-0164-4e38-a552-7e37405fe133" width="180" height="400">
 
 Visit the Pull Request page to read the full post and contribute to the conversation. 
 
-[See the Pull Request](https://github.com/google/transit/pull/388){ .md-button .md-button--primary }
+[See the Pull Request](https://github.com/MobilityData/gtfs/pull/388){ .md-button .md-button--primary }
 
 [Join #gtfs-flex on Slack](https://share.mobilitydata.org/slack){ .md-button .md-button--primary }
 
@@ -81,8 +81,8 @@ Contact us to add your GTFS-Flex implementation to this page
 - **2018**: MobilityData becomes GTFS-Flex steward and proposes GTFS-Flex v2
 - **November 2020**: Repository up-to-date version of GTFS-Flex and OTP2 ingests GTFS-Flex v2 data
 - **May 2022**: Start of MnDoT pilot (Cambridge Systematics, MNDoT, Token Transit, Transit, Trillium (OptiBus)).  
-- **May 2023**: <a href="https://github.com/google/transit/issues/382" target="_blank">Work on GTFS-Flex: Service Discovery Begins</a>
+- **May 2023**: <a href="https://github.com/MobilityData/gtfs/issues/382" target="_blank">Work on GTFS-Flex: Service Discovery Begins</a>
 - **June 2023**:  <a href="https://mobilitydata.org/recap-mobilitydata-working-meeting-gtfs-flex-service-discovery/" target="_blank">Held Conceptual Working Meeting on GTFS-Flex</a>
-- **July 2023**: <a href="https://github.com/google/transit/pull/388" target="_blank">Published Pull Request #388</a>
-- **August and September 2023**: <a href="https://github.com/google/transit/pull/388" target="_blank">Held "GeoJSON in GTFS?" discussions</a>
-- **March 2024**: <a href="https://github.com/google/transit/pull/433" target="_blank">GTFS Flex was officially adopted</a>
+- **July 2023**: <a href="https://github.com/MobilityData/gtfs/pull/388" target="_blank">Published Pull Request #388</a>
+- **August and September 2023**: <a href="https://github.com/MobilityData/gtfs/pull/388" target="_blank">Held "GeoJSON in GTFS?" discussions</a>
+- **March 2024**: <a href="https://github.com/MobilityData/gtfs/pull/433" target="_blank">GTFS Flex was officially adopted</a>

@@ -8,7 +8,7 @@
  
 # Agregar nuevos campos a GTFS Realtime 
  
- Cuando un productor o consumidor esté interesado en agregar un nuevo campo a la especificación GTFS Realtime, debe abrir una nueva edición en el [repositorio GitHub de GTFS Realtime](https://github.com/google/transit) que describe el campo propuesto y anuncia este nuevo campo (incluido un enlace al problema) en la [lista de correo GTFS Realtime](https://groups.google.com/forum/#! foro/gtfs-realtime). 
+ Cuando un productor o consumidor esté interesado en agregar un nuevo campo a la especificación GTFS Realtime, debe abrir una nueva edición en el [repositorio GitHub de GTFS Realtime](https://github.com/MobilityData/gtfs) que describe el campo propuesto y anuncia este nuevo campo (incluido un enlace al problema) en la [lista de correo GTFS Realtime](https://groups.google.com/forum/#! foro/gtfs-realtime). 
  
 ## Campos *experimentales* 
  1. Si la comunidad puede llegar a un consenso (a) de que el campo propuesto parece útil y (b) sobre el tipo de campo (`optional` vs `repeated`, `string` vs `int` vs `bool` ), luego se asignará un número de campo en el message GTFS Realtime y se hará una nota en el [archivo.proto](../../../documentation/realtime/proto/) y documentación de que este es un campo *experimental* que puede cambiar en el futuro. 
@@ -21,9 +21,9 @@
  
 ## Proceso de modificación de la especificación 
  1. Crear una rama git con actualización de todas las partes relevantes de los archivos de definición, especificación y documentación del protocolo (excepto las traducciones). 
- 1. Cree una Pull Request en https://github.com/google/transit. La Pull Request debe contener una descripción extensa del cambio. El creador de la Pull Request se convierte en el _promotor_. 
+ 1. Cree una Pull Request en https://github.com/MobilityData/gtfs. La Pull Request debe contener una descripción extensa del cambio. El creador de la Pull Request se convierte en el _promotor_. 
  1. Una vez registrada la Pull Request, ésta debe ser anunciada por su promotor en la [lista de correo de GTFS Realtime](https://groups.google.com/forum/#!forum/gtfs-realtime). Una vez anunciada, la Pull Request se considera una propuesta. 
-    - Dado que el promotor es un colaborador, debe firmar el [Acuerdo de licencia de colaborador](https://github.com/google/transit/blob/master/CONTRIBUTING.md) antes de que se pueda aceptar la Pull Request. 
+    - Dado que el promotor es un colaborador, debe firmar el [Acuerdo de licencia de colaborador](https://github.com/MobilityData/gtfs/blob/master/CONTRIBUTING.md) antes de que se pueda aceptar la Pull Request. 
  1. La discusión de la propuesta sigue a continuación. Los comentarios de las Pull Requests deben utilizarse como único foro de discusión. 
     - La discusión dura el tiempo que el promotor considere necesario, pero debe ser de al menos 7 días naturales. 
     - El promotor es responsable de la actualización oportuna de la propuesta (es decir, Pull Request) en función de los comentarios que acepta. 
@@ -47,7 +47,7 @@
  1. Cualquier pull request que permanezca inactiva durante 30 días naturales será cerrado. Cuando se cierra una Pull Request, la propuesta correspondiente se considera abandonada. El promotor puede reabrir la Pull Request en cualquier momento si desea continuar o mantener la conversación. 
 : tenga en cuenta que el promotor puede optar por implementar la función como una [extensión personalizada](#extensiones) en lugar de parte de la especificación oficial. 
  1. Si se acepta la propuesta: 
-    - Google se compromete a fusionar la versión votada de la Pull Request (siempre que los contribuyentes hayan firmado el [CLA](https://github.com/google/transit/blob/master/CONTRIBUTING.md)) y realizar la Pull Request dentro de los 5 días hábiles. 
+    - Google se compromete a fusionar la versión votada de la Pull Request (siempre que los contribuyentes hayan firmado el [CLA](https://github.com/MobilityData/gtfs/blob/master/CONTRIBUTING.md)) y realizar la Pull Request dentro de los 5 días hábiles. 
 : Google se compromete a actualizar oportunamente el repositorio [https://github.com/google/gtfs-realtime-bindings](https://github.com/google/gtfs-realtime-bindings). Se compromete con enlaces gtfs-realtime-bindings que son el resultado de una propuesta; debe hacer referencia a la Pull Request de la propuesta. 
     - Las Traducciones no deben incluirse en la Pull Request original. 
  Google es responsable de actualizar eventualmente las traducciones relevantes a los idiomas admitidos, pero las solicitudes de traducción pura de la comunidad son bienvenidas y se aceptarán tan pronto como se aborden todos los comentarios editoriales. 
@@ -124,6 +124,6 @@ message MyTripDescriptorExtension {
 |1007|Transport for NSW|[timetable@transport.nsw.gov.au](mailto:timetable@transport.nsw.gov.au)|[Discusión](https://groups.google.com/forum/#!msg/gtfs-realtime/WYwIs4Hd_E0/PbkMnELUAwAJ)|
 |1008|SEPTA - Southeastern Pennsylvania Transportation Authority|[Gregory Apessos](mailto:GApessos@septa.org)|https://github.com/septadev|
 |1009|Swiftly|[mike@goswift.ly](mailto:mike@goswift.ly)|[Discusión](https://groups.google.com/forum/#!msg/gtfs-realtime/mmnZV6L-2ls/wVWdknhLBwAJ)|
-|1010|IBI Group|[Ritesh Warade](mailto:transitrealtime@ibigroup.com)|[GitHub proposal for new timestamps in Service Alerts](https://github.com/google/transit/pull/134)|
+|1010|IBI Group|[Ritesh Warade](mailto:transitrealtime@ibigroup.com)|[GitHub proposal for new timestamps in Service Alerts](https://github.com/MobilityData/gtfs/pull/134)|
 |1013|MITFAHR\|DE\|ZENTRALE (MFDZ)|[Holger Bruch](mailto:holger.bruch@mfdz.de)|[Discusión](https://groups.google.com/g/gtfs-realtime/c/IxYh-beoNoo)|
 |9000-9999|RESERVADO - USO INTERNO|[Comunidad GTFS](https://groups.google.com/forum/#!forum/gtfs-realtime)|[Discusión](https://groups.google.com/g/gtfs-realtime/c/IxYh-beoNoo)|

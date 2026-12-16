@@ -255,7 +255,7 @@
  
 ### Pourquoi ne pas simplement changer la référence GTFS ? 
  
- Bonne question ! Le processus d’examen de la spécification, de l’utilisation des données et des besoins a en effet déclenché certaines modifications de la spécification (voir [Pull Requests fermées dans GitHub](https://github.com/google/transit/pulls?q=is%3Apr+is%3Aclosed)). 
+ Bonne question ! Le processus d’examen de la spécification, de l’utilisation des données et des besoins a en effet déclenché certaines modifications de la spécification (voir [Pull Requests fermées dans GitHub](https://github.com/MobilityData/gtfs/pulls?q=is%3Apr+is%3Aclosed)). 
  Les modifications de la référence GTFS sont soumises à un niveau d’examen et de commentaires plus élevé que les bonnes pratiques. Certaines bonnes pratiques sont mergées dans la spécification en fonction de leur niveau d’adoption et du consensus communautaire. À terme, toutes les bonnes pratiques GTFS pourraient faire partie de la référence principale GTFS. 
  
 ### Comment vérifier la conformité à ces bonnes pratiques ? 
@@ -268,7 +268,7 @@
  
 ### Que dois-je faire si je remarque qu’un flux de données GTFS n’est pas conforme à ces bonnes pratiques ? 
  
-Cherchez le point de contact du flux dans les champs [feed_contact_email ou feed_contact_url](https://github.com/google/transit/pull/31/files) dans * feed_info.txt* s’ils existent, ou en recherchant les coordonnées sur le site Web de l’agence de transport ou du producteur de flux. Lorsque vous communiquez le problème au producteur de flux, fournissez le lien vers la bonne pratique GTFS spécifique. (Voir ["Lien vers ce document"](#lien-vers-ce-document)). 
+Cherchez le point de contact du flux dans les champs [feed_contact_email ou feed_contact_url](https://github.com/MobilityData/gtfs/pull/31/files) dans * feed_info.txt* s’ils existent, ou en recherchant les coordonnées sur le site Web de l’agence de transport ou du producteur de flux. Lorsque vous communiquez le problème au producteur de flux, fournissez le lien vers la bonne pratique GTFS spécifique. (Voir ["Lien vers ce document"](#lien-vers-ce-document)). 
  
 ### Comment m’impliquer ? 
  
@@ -287,7 +287,7 @@ Cherchez le point de contact du flux dans les champs [feed_contact_email ou feed
  
 # Comment proposer ou modifier les bonnes pratiques GTFS publiées 
  
- Les bonnes pratiques sont en cours de merge dans la spécification. Si vous souhaitez suggérer une nouvelle bonne pratique, veuillez accéder au [répertoire GitHub de référence GTFS](https://github.com/google/transit/) pour ouvrir une issue ou créer une Pull Request, ou contacter [specifications@mobilitydata.org](mailto:specifications@mobilitydata.org). 
+ Les bonnes pratiques sont en cours de merge dans la spécification. Si vous souhaitez suggérer une nouvelle bonne pratique, veuillez accéder au [répertoire GitHub de référence GTFS](https://github.com/MobilityData/gtfs/) pour ouvrir une issue ou créer une Pull Request, ou contacter [specifications@mobilitydata.org](mailto:specifications@mobilitydata.org). 
  
 ### Lien vers ce document 
  

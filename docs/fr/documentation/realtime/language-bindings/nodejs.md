@@ -2,7 +2,7 @@
  
  [![version npm](https://badge.fury.io/js/gtfs-realtime-bindings.svg)](http://badge.fury.io/js/gtfs-realtime-bindings) 
  
- Fournit des classes JavaScript et leurs types associés générés à partir du [GTFS-realtime](https://github.com/google/transit/tree/master/gtfs-realtime) Protocole Spécification du tampon. Ces classes vous permettront d’analyser un flux de données binaires en temps réel Protocol Buffer GTFS dans des objets JavaScript. 
+ Fournit des classes JavaScript et leurs types associés générés à partir du [GTFS-realtime](https://github.com/MobilityData/gtfs/tree/master/gtfs-realtime) Protocole Spécification du tampon. Ces classes vous permettront d’analyser un flux de données binaires en temps réel Protocol Buffer GTFS dans des objets JavaScript. 
  
  Ces liaisons sont conçues pour être utilisées dans l’environnement [Node.js](http://nodejs.org/), mais avec quelques efforts, elles peuvent probablement être utilisées dans d’autres environnements JavaScript également. 
  
@@ -60,4 +60,4 @@ import fetch from "node-fetch";
 })();
 ```
  
- Pour plus de détails sur les conventions de dénomination des classes JavaScript générées le [gtfs-realtime.proto](https://github.com/google/transit/blob/master/gtfs-realtime/proto/gtfs-realtime.proto), consultez le [projet ProtoBuf.js](https://github.com/dcodeIO/ProtoBuf.js/wiki) que nous utilisons pour gérer la sérialisation de notre tampon de protocole. 
+ Pour plus de détails sur les conventions de dénomination des classes JavaScript générées le [gtfs-realtime.proto](https://github.com/MobilityData/gtfs/blob/master/gtfs-realtime/proto/gtfs-realtime.proto), consultez le [projet ProtoBuf.js](https://github.com/dcodeIO/ProtoBuf.js/wiki) que nous utilisons pour gérer la sérialisation de notre tampon de protocole. 

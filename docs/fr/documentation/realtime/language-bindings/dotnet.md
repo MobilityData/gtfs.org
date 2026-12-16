@@ -3,7 +3,7 @@
  [![Version NuGet](https://badge.fury.io/nu/GtfsRealtimeBindings.svg)](http://badge.fury.io/nu/GtfsRealtimeBindings ) 
  
  Fournit des classes .NET générées à partir du protocole 
- [GTFS-realtime](https://github.com/google/transit/tree/master/gtfs-realtime) Spécification du tampon. Ces classes vous permettront d’analyser un flux de données binaires en temps réel Protocol Buffer GTFS dans des objets C#. 
+ [GTFS-realtime](https://github.com/MobilityData/gtfs/tree/master/gtfs-realtime) Spécification du tampon. Ces classes vous permettront d’analyser un flux de données binaires en temps réel Protocol Buffer GTFS dans des objets C#. 
  
 ## Ajouter la dépendance 
  

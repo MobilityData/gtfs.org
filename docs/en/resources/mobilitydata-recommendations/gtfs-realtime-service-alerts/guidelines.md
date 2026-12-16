@@ -30,9 +30,9 @@ For more detailed information regarding the tradeoff between GTFS Schedule and G
 ## Communication Period and Impact Period (previously Active Period)
 
 !!! Note
-    The field `active_period` was used to specify the time periods covered by the alert. However, it was deprecated in [PR\#546](https://github.com/google/transit/pull/546) to resolve the ambiguity around its use. You could still use `active_period` for backward compatibility reasons.
+    The field `active_period` was used to specify the time periods covered by the alert. However, it was deprecated in [PR\#546](https://github.com/MobilityData/gtfs/pull/546) to resolve the ambiguity around its use. You could still use `active_period` for backward compatibility reasons.
 
-    We recommend the usage of `communication_period` and `impact_period`. Please refer to the migration guide [here](https://github.com/google/transit/blob/master/gtfs-realtime/spec/en/examples/migration-active-period.md) to ensure a smooth transition.
+    We recommend the usage of `communication_period` and `impact_period`. Please refer to the migration guide [here](https://github.com/MobilityData/gtfs/blob/master/gtfs-realtime/spec/en/examples/migration-active-period.md) to ensure a smooth transition.
 
 Guidelines specific to `communication_period` and `impact_period`:
 
@@ -88,7 +88,7 @@ A decision tree containing major use cases of Service Alerts and the correspondi
 
 !!! Info
 
-    Informed Entity could be expanded in the future to allow for the inclusion of other entities such as `pathway_id`. This expansion is subject to ongoing community discussions mainly in the [transit repo](https://github.com/google/transit), or from conversations that start in [working groups](https://community.mobilitydata.org/working-groups#events) and lead to proposals in the transit repo.
+    Informed Entity could be expanded in the future to allow for the inclusion of other entities such as `pathway_id`. This expansion is subject to ongoing community discussions mainly in the [transit repo](https://github.com/MobilityData/gtfs), or from conversations that start in [working groups](https://community.mobilitydata.org/working-groups#events) and lead to proposals in the transit repo.
 
 ## Header Text
 

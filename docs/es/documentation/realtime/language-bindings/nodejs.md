@@ -3,7 +3,7 @@
  [![versión npm](https://badge.fury.io/js/gtfs-realtime-bindings.svg)](http://badge.fury.io/js/gtfs-realtime-bindings) 
  
  Proporciona clases de JavaScript y sus tipos asociados generados a partir de 
- [GTFS-realtime](https://github.com/google/transit/tree/master/gtfs-realtime) Protocolo 
+ [GTFS-realtime](https://github.com/MobilityData/gtfs/tree/master/gtfs-realtime) Protocolo 
  Especificación del buffer. Estas clases le permitirán analizar un protocolo binario 
  Buffer GTFS en tiempo real en objetos JavaScript. 
  
@@ -73,6 +73,6 @@ import fetch from "node-fetch";
  
  Para obtener más detalles sobre las convenciones de nomenclatura para las clases de JavaScript generadas a partir de 
  el 
- [gtfs-realtime.proto](https://github.com/google/transit/blob/master/gtfs-realtime/proto/gtfs-realtime.proto), 
+ [gtfs-realtime.proto](https://github.com/MobilityData/gtfs/blob/master/gtfs-realtime/proto/gtfs-realtime.proto), 
  consulte el [proyecto ProtoBuf.js](https://github.com/dcodeIO/ProtoBuf.js/wiki) 
  que utilizamos para manejar la serialización de nuestro búfer de protocolo. 

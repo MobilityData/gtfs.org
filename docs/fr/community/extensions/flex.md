@@ -20,7 +20,7 @@ L’extension décrit les services qui fonctionnent selon un horaire, mais inclu
  - **Service point à zone** : le passager peut embarquer à un arrêt fixe comme une gare, puis descendre n’importe où dans une zone, ou vice versa. Les départs de certains endroits sont programmés ou synchronisés avec d’autres services. 
  - **Point de déviation ou service de point de contrôle** : le passager peut embarquer à un arrêt fixe, puis descendre n’importe où parmi une liste d’arrêts non ordonnée, ou l’inverse. Le chauffeur dessert uniquement les arrêts pour lesquels une demande est faite. 
  
- Pour plus d’informations, veuillez consulter [proposition originale](https://github.com/MobilityData/gtfs-flex/blob/master/spec/reference.md) et [issue#382](https://github.com/google/transit/issues/382)(fermé depuis que nous avons modifié la portée). 
+ Pour plus d’informations, veuillez consulter [proposition originale](https://github.com/MobilityData/gtfs-flex/blob/master/spec/reference.md) et [issue#382](https://github.com/MobilityData/gtfs/issues/382)(fermé depuis que nous avons modifié la portée). 
  
  Lors de la réunion de travail du 28 juin, il y a eu un accord au sein de la communauté du groupe pour poursuivre une itération qui couvre tous les domaines actuellement produits et consommés. Par conséquent, tous les champs qui apparaissent comme « **en discussion** » dans le [traqueur d’adoption](#suivi-des-adoptions) sont inclus dans cette pull request. 
  
@@ -38,11 +38,11 @@ L’extension décrit les services qui fonctionnent selon un horaire, mais inclu
  
  Voici un [exemple de données](https://docs.google.com/spreadsheets/d/1w5EHuHfxvejqApJFHA1Z0K2KytD9zahwbf8zyRlP_Ls/edit#gid=1451132209) pour [RufBus](https://uvg-online.com/rufbus-angermuende/) à Angermünde et Gartzer, Allemagne. L’image ci-dessous est un exemple illustrant la façon dont les données pourraient être présentées dans un planificateur de voyage : 
  
- <img src="https://github.com/google/transit/assets/126435471/c986f79a-0164-4e38-a552-7e37405fe133" width="180" height="400"> 
+ <img src="https://github.com/MobilityData/gtfs/assets/126435471/c986f79a-0164-4e38-a552-7e37405fe133" width="180" height="400"> 
  
  Visitez la page Pull Request pour lire la description complète et contribuer à la conversation. 
  
- [Voir la Pull Request](https://github.com/google/transit/pull/388){ .md-button .md-button--primary } 
+ [Voir la Pull Request](https://github.com/MobilityData/gtfs/pull/388){ .md-button .md-button--primary } 
  
  [Rejoindre #gtfs-flex sur Slack](https://share.mobilitydata.org/slack){ .md-button .md-button--primary } 
  
@@ -80,8 +80,8 @@ Voici quelques exemples de premières implémentations de GTFS-Flex. Pour trouve
  - **2018** : MobilityData devient steward GTFS-Flex et propose GTFS-Flex v2
  - **Novembre 2020** : Répertoire de la version à jour de GTFS-Flex et OTP2 ingère les données GTFS-Flex v2
  - **Mai 2022** : Début du pilote MnDoT (Cambridge Systematics, MNDoT, Token Transit, Transit, Trillium (OptiBus)). 
- - **Mai 2023** : <a href="https://github.com/google/transit/issues/382" target="_blank">Travaux sur GTFS-Flex : Début de la découverte du service</a> 
+ - **Mai 2023** : <a href="https://github.com/MobilityData/gtfs/issues/382" target="_blank">Travaux sur GTFS-Flex : Début de la découverte du service</a> 
  - **Juin 2023** : <a href="https://mobilitydata.org/recap-mobilitydata-working-meeting-gtfs-flex-service-discovery/" target="_blank">Réunion de travail conceptuelle sur GTFS-Flex</a> 
- - **Juillet 2023** : <a href="https://github.com/google/transit/pull/388" target="_blank">Publication de la Pull Request#388</a> 
- - **Août et septembre 2023** : <a href="https://github.com/google/transit/pull/388" target="_blank">Discussions « GeoJSON dans GTFS ? »</a> 
- - **Mars 2024** : <a href="https://github.com/google/transit/pull/433" target="_blank">GTFS Flex a été officiellement adopté</a> 
+ - **Juillet 2023** : <a href="https://github.com/MobilityData/gtfs/pull/388" target="_blank">Publication de la Pull Request#388</a> 
+ - **Août et septembre 2023** : <a href="https://github.com/MobilityData/gtfs/pull/388" target="_blank">Discussions « GeoJSON dans GTFS ? »</a> 
+ - **Mars 2024** : <a href="https://github.com/MobilityData/gtfs/pull/433" target="_blank">GTFS Flex a été officiellement adopté</a> 

@@ -1,6 +1,6 @@
 # Golang GTFS-realtime 言語バインディング
 
-[GTFS-realtime](https://github.com/google/transit/tree/master/gtfs-realtime) プロトコル バッファ仕様から生成された Golang 構造体を提供します。これらの構造体を使用すると、バイナリ Protocol Buffer GTFS リアルタイム データ フィードを Golang オブジェクトに解析できます。
+[GTFS-realtime](https://github.com/MobilityData/gtfs/tree/master/gtfs-realtime) プロトコル バッファ仕様から生成された Golang 構造体を提供します。これらの構造体を使用すると、バイナリ Protocol Buffer GTFS リアルタイム データ フィードを Golang オブジェクトに解析できます。
 
 ## 依存関係の追加
 
@@ -65,4 +65,4 @@ func main() {
 }
 ```
 
-[gtfs-realtime.proto](https://github.com/google/transit/blob/master/gtfs-realtime/proto/gtfs-realtime.proto) から生成される Golang 構造体の命名規則の詳細については、Protocol Buffers 開発者サイトの [Golang 生成コード](https://developers.google.com/protocol-buffers/docs/reference/go-generated) セクションをご覧ください。
+[gtfs-realtime.proto](https://github.com/MobilityData/gtfs/blob/master/gtfs-realtime/proto/gtfs-realtime.proto) から生成される Golang 構造体の命名規則の詳細については、Protocol Buffers 開発者サイトの [Golang 生成コード](https://developers.google.com/protocol-buffers/docs/reference/go-generated) セクションをご覧ください。

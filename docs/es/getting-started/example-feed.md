@@ -1,6 +1,6 @@
 # Ejemplo de feed GTFS 
 
- Este ejemplo de feed GTFS muestra muestras de datos delimitados por comas para cada archivo en un feed de tránsito. No todos los archivos de datos de muestra que se muestran aquí están relacionados entre sí. También puede [descargar un feed GTFS completo](https://github.com/google/transit/blob/master/gtfs/spec/en/examples/sample-feed-1.zip?raw=true) en su formato final para trabajar también, o explorar los archivos individuales de ese mismo feed en línea [aquí](https://github.com/google/transit/tree/master/gtfs/spec/en/examples/sample-feed-1). 
+ Este ejemplo de feed GTFS muestra muestras de datos delimitados por comas para cada archivo en un feed de tránsito. No todos los archivos de datos de muestra que se muestran aquí están relacionados entre sí. También puede [descargar un feed GTFS completo](https://github.com/MobilityData/gtfs/blob/master/gtfs/spec/en/examples/sample-feed-1.zip?raw=true) en su formato final para trabajar también, o explorar los archivos individuales de ese mismo feed en línea [aquí](https://github.com/MobilityData/gtfs/tree/master/gtfs/spec/en/examples/sample-feed-1). 
  
 ## agency.txt
 
