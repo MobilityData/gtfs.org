@@ -8,7 +8,7 @@ La spécification GTFS Realtime n’est pas gravée dans le marbre. Il s’agit 
  
 # Ajout de nouveaux champs à GTFS Realtime 
  
-Lorsqu’un producteur ou une application réutilisatrice souhaite ajouter un nouveau champ à la spécification GTFS Realtime, il doit ouvrir une nouvelle issue sur le [répertoire GTFS Realtime GitHub](https://github.com/google/transit) décrivant le champ proposé et annoncer ce nouveau champ (y compris un lien vers l'issue) sur la [liste de diffusion GTFS Realtime](https://groups.google.com/forum/#! forum/gtfs-realtime). 
+Lorsqu’un producteur ou une application réutilisatrice souhaite ajouter un nouveau champ à la spécification GTFS Realtime, il doit ouvrir une nouvelle issue sur le [répertoire GTFS Realtime GitHub](https://github.com/MobilityData/gtfs) décrivant le champ proposé et annoncer ce nouveau champ (y compris un lien vers l'issue) sur la [liste de diffusion GTFS Realtime](https://groups.google.com/forum/#! forum/gtfs-realtime). 
 
 ## Champs *expérimentaux* 
 1. Si la communauté parvient à un consensus (a) sur le fait que le champ proposé semble utile et (b) sur le type de champ (`optional` vs `repeated`, `string` vs `int` vs `bool` ), alors un numéro de champ sera alloué dans le message GTFS Realtime et une note sera faite dans le [fichier .proto](../../../documentation/realtime/proto/) et une documentation indiquant qu’il s’agit d’un champ *expérimental* qui pourrait changer à l’avenir. 
@@ -22,9 +22,9 @@ Lorsqu’un producteur ou une application réutilisatrice souhaite ajouter un no
  
 ## Processus de modification des spécifications 
  1. Créer une branche git avec les changements dans les fichiers de définition de protocole, de spécification et de documentation (sauf pour les traductions). 
- 1. Créez une pull request sur https://github.com/google/transit. La pull request doit contenir une description détaillée du correctif. Le créateur de la pull request devient l'_advocate_. 
+ 1. Créez une pull request sur https://github.com/MobilityData/gtfs. La pull request doit contenir une description détaillée du correctif. Le créateur de la pull request devient l'_advocate_. 
  1. Une fois la pull request enregistrée, elle doit être annoncée par son _advocate_ dans la [liste de diffusion GTFS Realtime](https://groups.google.com/forum/#!forum/gtfs-realtime). Une fois annoncée, la pull request est considérée comme une proposition. 
-    - Étant donné que l’_advocate_ est un contributeur, il doit signer le [Contrat de licence de contributeur](https://github.com/google/transit/blob/master/CONTRIBUTING.md) avant que la pull request puisse être acceptée. 
+    - Étant donné que l’_advocate_ est un contributeur, il doit signer le [Contrat de licence de contributeur](https://github.com/MobilityData/gtfs/blob/master/CONTRIBUTING.md) avant que la pull request puisse être acceptée. 
  1. Une discussion sur la proposition s'en suit. Les commentaires des pull requests doivent être utilisés comme seul forum de discussion. 
     - La discussion dure aussi longtemps que l’_advocate_ l’estime nécessaire, mais doit durer au moins 7 jours calendaires. 
     - L’_advocate_ est responsable de la mise à jour en temps opportun de la proposition (c’est-à-dire de la pull request) sur la base des commentaires pour lesquels il est d'accord. 
@@ -124,6 +124,6 @@ message MyTripDescriptorExtension {
 |1007|Transport for NSW|[timetable@transport.nsw.gov.au](mailto:timetable@transport.nsw.gov.au)|[Group discussion](https://groups.google.com/forum/#!msg/gtfs-realtime/WYwIs4Hd_E0/PbkMnELUAwAJ)|
 |1008|SEPTA - Southeastern Pennsylvania Transportation Authority|[Gregory Apessos](mailto:GApessos@septa.org)|https://github.com/septadev|
 |1009|Swiftly|[mike@goswift.ly](mailto:mike@goswift.ly)|[Group Discussion](https://groups.google.com/forum/#!msg/gtfs-realtime/mmnZV6L-2ls/wVWdknhLBwAJ)|
-|1010|IBI Group|[Ritesh Warade](mailto:transitrealtime@ibigroup.com)|[GitHub proposal for new timestamps in Service Alerts](https://github.com/google/transit/pull/134)|
+|1010|IBI Group|[Ritesh Warade](mailto:transitrealtime@ibigroup.com)|[GitHub proposal for new timestamps in Service Alerts](https://github.com/MobilityData/gtfs/pull/134)|
 |1013|MITFAHR\|DE\|ZENTRALE (MFDZ)|[Holger Bruch](mailto:holger.bruch@mfdz.de)|[Group discussion](https://groups.google.com/g/gtfs-realtime/c/IxYh-beoNoo)|
 |9000-9999|RESERVED - INTERNAL USE ONLY|[GTFS Community](https://groups.google.com/forum/#!forum/gtfs-realtime)|[Group discussion](https://groups.google.com/g/gtfs-realtime/c/IxYh-beoNoo)|

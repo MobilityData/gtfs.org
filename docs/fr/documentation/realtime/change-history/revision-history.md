@@ -4,115 +4,115 @@
 
 #### Novembre 2026
 
-* Clarification du comportement attendu dans `feed_entities.md` et ajout de détails sur les valeurs de cause et d’effet des alertes de service. Voir [discussion](https://github.com/google/transit/pull/648).
+* Clarification du comportement attendu dans `feed_entities.md` et ajout de détails sur les valeurs de cause et d’effet des alertes de service. Voir [discussion](https://github.com/MobilityData/gtfs/pull/648).
 
 #### Septembre 2026
 
-* Correction de problèmes mineurs de formatage. Voir [discussion](https://github.com/google/transit/pull/641)
+* Correction de problèmes mineurs de formatage. Voir [discussion](https://github.com/MobilityData/gtfs/pull/641)
 
 #### Août 2026
 
-* Images adoptées dans les alertes de service conformément à la spécification et suppression de l’étiquette « expérimental ». Voir [discussion](https://github.com/google/transit/pull/651).
+* Images adoptées dans les alertes de service conformément à la spécification et suppression de l’étiquette « expérimental ». Voir [discussion](https://github.com/MobilityData/gtfs/pull/651).
 
 #### Juin 2026
-* Ajout de deux nouveaux champs dans Service Alerts: `communication_period` et `impact_period` pour mieux définir active_period. Voir [discussion](https://github.com/google/transit/pull/546)
-* Ajout d'une nouvelle cause SPECIAL_EVENT à la liste des causes dans Service Alerts. Voir [discussion](https://github.com/google/transit/pull/577)
+* Ajout de deux nouveaux champs dans Service Alerts: `communication_period` et `impact_period` pour mieux définir active_period. Voir [discussion](https://github.com/MobilityData/gtfs/pull/546)
+* Ajout d'une nouvelle cause SPECIAL_EVENT à la liste des causes dans Service Alerts. Voir [discussion](https://github.com/MobilityData/gtfs/pull/577)
 
 #### Avril 2026 
-* Correction de fautes de frappe dans gtfs-realtime.proto. Voir [discussion](https://github.com/google/transit/pull/541). 
+* Correction de fautes de frappe dans gtfs-realtime.proto. Voir [discussion](https://github.com/MobilityData/gtfs/pull/541). 
 
 #### Février 2026 
   
-* Correction des exigences et de la cardinalité des trip_ids pour selectedTrips. Voir [discussion](https://github.com/google/transit/pull/609). 
-* Ajout des espaces manquants. Voir [discussion](https://github.com/google/transit/pull/587).
+* Correction des exigences et de la cardinalité des trip_ids pour selectedTrips. Voir [discussion](https://github.com/MobilityData/gtfs/pull/609). 
+* Ajout des espaces manquants. Voir [discussion](https://github.com/MobilityData/gtfs/pull/587).
 
 #### Mai 2025
 
-* Déprécie schedule_relationship `ADDED` au profit de `NEW` et ajoute `REPLACEMENT`. Voir [discussion](https://github.com/google/transit/pull/504).
-* Clarifications supplémentaires concernant les modifications de trajet. Voir [discussion](https://github.com/google/transit/pull/542).
+* Déprécie schedule_relationship `ADDED` au profit de `NEW` et ajoute `REPLACEMENT`. Voir [discussion](https://github.com/MobilityData/gtfs/pull/504).
+* Clarifications supplémentaires concernant les modifications de trajet. Voir [discussion](https://github.com/MobilityData/gtfs/pull/542).
 
 #### Décembre 2024
 
-* Ajout d’un nouveau champ de string qui correspond à feed_info.feed_version du flux de GTFS Schedule sur lequel les données en temps réel sont basées. Voir [discussion](https://github.com/google/transit/pull/434).
+* Ajout d’un nouveau champ de string qui correspond à feed_info.feed_version du flux de GTFS Schedule sur lequel les données en temps réel sont basées. Voir [discussion](https://github.com/MobilityData/gtfs/pull/434).
 
 #### Octobre 2024
 
- * Clarification et petits changements pour les modifications de voyage (Trip Modifications). Voir [discussion](https://github.com/google/transit/pull/497).
+ * Clarification et petits changements pour les modifications de voyage (Trip Modifications). Voir [discussion](https://github.com/MobilityData/gtfs/pull/497).
 
 #### Mars 2024 
  
- * Modifications de voyage adoptées. Voir [discussion](https://github.com/google/transit/pull/403). 
+ * Modifications de voyage adoptées. Voir [discussion](https://github.com/MobilityData/gtfs/pull/403). 
  
 #### Novembre 2022 
  
- * Ajout de la prise en charge des voyages SUPPRIMES. Voir [discussion](https://github.com/google/transit/pull/352). 
+ * Ajout de la prise en charge des voyages SUPPRIMES. Voir [discussion](https://github.com/MobilityData/gtfs/pull/352). 
  
 #### Juillet 2022 
  
- * Ajout de cause_detail et effect_detail. Voir [discussion](https://github.com/google/transit/pull/332) 
- * Ajout de la possibilité de spécifier une valeur accessible en fauteuil roulant dans un TripUpdate. VehicleDescriptor. Voir [discussion](https://github.com/google/transit/pull/340). 
+ * Ajout de cause_detail et effect_detail. Voir [discussion](https://github.com/MobilityData/gtfs/pull/332) 
+ * Ajout de la possibilité de spécifier une valeur accessible en fauteuil roulant dans un TripUpdate. VehicleDescriptor. Voir [discussion](https://github.com/MobilityData/gtfs/pull/340). 
  
 #### Septembre 2021 
  
- * Fonctionnalité/image dans les alertes. Voir [discussion](https://github.com/google/transit/pull/283). 
+ * Fonctionnalité/image dans les alertes. Voir [discussion](https://github.com/MobilityData/gtfs/pull/283). 
  
 #### Août 2021 
  
- * Ajout de GTFS-NewShapes comme expérimental. Voir [discussion](https://github.com/google/transit/pull/272). 
+ * Ajout de GTFS-NewShapes comme expérimental. Voir [discussion](https://github.com/MobilityData/gtfs/pull/272). 
  
 #### Avril 2021 
  
- * Ajout de exit_occupancy_status à TripUpdate. Voir [discussion](https://github.com/google/transit/pull/260). 
+ * Ajout de exit_occupancy_status à TripUpdate. Voir [discussion](https://github.com/MobilityData/gtfs/pull/260). 
  
 #### Février 2021 
  
- * Clarification des descriptions d’occupation GTFS Realtime. Voir [discussion](https://github.com/google/transit/pull/259). 
+ * Clarification des descriptions d’occupation GTFS Realtime. Voir [discussion](https://github.com/MobilityData/gtfs/pull/259). 
  
 #### Septembre 2020 
  
- * Prise en charge de l’encombrement de plusieurs voitures. Voir [discussion](https://github.com/google/transit/pull/237). 
+ * Prise en charge de l’encombrement de plusieurs voitures. Voir [discussion](https://github.com/MobilityData/gtfs/pull/237). 
  
 #### Avril 2020 
  
- * Prise en charge des affectations d’arrêt. Voir [discussion](https://github.com/google/transit/pull/219). 
+ * Prise en charge des affectations d’arrêt. Voir [discussion](https://github.com/MobilityData/gtfs/pull/219). 
  
 #### Juillet 2020 
  
- * Prise en charge des voyages DUPLIQUÉS. Voir [discussion](https://github.com/google/transit/pull/221). 
- * Alerte tts_header_text, tts_description_text n’est plus expérimental. Voir [discussion](https://github.com/google/transit/pull/229). 
- * Étiquetez les trajets GTFS-RT ADDED comme n’étant pas entièrement spécifiés. Voir [discussion](https://github.com/google/transit/pull/230). 
+ * Prise en charge des voyages DUPLIQUÉS. Voir [discussion](https://github.com/MobilityData/gtfs/pull/221). 
+ * Alerte tts_header_text, tts_description_text n’est plus expérimental. Voir [discussion](https://github.com/MobilityData/gtfs/pull/229). 
+ * Étiquetez les trajets GTFS-RT ADDED comme n’étant pas entièrement spécifiés. Voir [discussion](https://github.com/MobilityData/gtfs/pull/230). 
  
 #### Avril 2020 
  
- * Marquer SeverityLevel comme final. Voir [discussion](https://github.com/google/transit/pull/214). 
- * Ajout de occupation_percentage. Voir [discussion](https://github.com/google/transit/pull/213). 
+ * Marquer SeverityLevel comme final. Voir [discussion](https://github.com/MobilityData/gtfs/pull/214). 
+ * Ajout de occupation_percentage. Voir [discussion](https://github.com/MobilityData/gtfs/pull/213). 
  
 #### 12 mars 2020 
  
- * Il est recommandé de fournir des prévisions TripUpdate pour le prochain voyage en bloc. Voir [discussion](https://github.com/google/transit/pull/206). 
+ * Il est recommandé de fournir des prévisions TripUpdate pour le prochain voyage en bloc. Voir [discussion](https://github.com/MobilityData/gtfs/pull/206). 
  
 #### Août 2019 
  
- * Documenter que les trip_updates ne doivent pas nécessairement se produire dans le flux en ordre de bloc. Voir [discussion](https://github.com/google/transit/pull/176). 
- * Ajout de StopTimeUpdate. Valeur UNSCHEDULED de ScheduleRelationship. Voir [discussion](https://github.com/google/transit/pull/173). 
+ * Documenter que les trip_updates ne doivent pas nécessairement se produire dans le flux en ordre de bloc. Voir [discussion](https://github.com/MobilityData/gtfs/pull/176). 
+ * Ajout de StopTimeUpdate. Valeur UNSCHEDULED de ScheduleRelationship. Voir [discussion](https://github.com/MobilityData/gtfs/pull/173). 
  
 #### Mai 2019 
  
- * Ajout d'un effet d’alerte de problème d’accessibilité. Voir [discussion](https://github.com/google/transit/pull/164). 
+ * Ajout d'un effet d’alerte de problème d’accessibilité. Voir [discussion](https://github.com/MobilityData/gtfs/pull/164). 
  
 #### Février 2019 
  
- * Ajout de l’option d’effet NO_EFFECT pour l’alerte de service GTFS Realtime. Voir [discussion](https://github.com/google/transit/pull/137). 
- * Ajout d'un nouveau champ facultatif SeverityLevel au flux d’alertes de service. Voir [discussion](https://github.com/google/transit/pull/136). 
- * Ajout de nouveaux champs facultatifs pour la fonctionnalité de Synthèse Vocale dans le flux d’alertes de service. Voir [discussion](https://github.com/google/transit/pull/135). 
+ * Ajout de l’option d’effet NO_EFFECT pour l’alerte de service GTFS Realtime. Voir [discussion](https://github.com/MobilityData/gtfs/pull/137). 
+ * Ajout d'un nouveau champ facultatif SeverityLevel au flux d’alertes de service. Voir [discussion](https://github.com/MobilityData/gtfs/pull/136). 
+ * Ajout de nouveaux champs facultatifs pour la fonctionnalité de Synthèse Vocale dans le flux d’alertes de service. Voir [discussion](https://github.com/MobilityData/gtfs/pull/135). 
  
 #### Avril 2018 
  
- * Supprimer l’exigence d’arrivée ET de départ stop_time_update pour les voyages PROGRAMMÉS. Voir [discussion](https://github.com/google/transit/pull/165). 
+ * Supprimer l’exigence d’arrivée ET de départ stop_time_update pour les voyages PROGRAMMÉS. Voir [discussion](https://github.com/MobilityData/gtfs/pull/165). 
  
 #### Août 2017 
  
- * Définir la cardinalité sémantique pour les champs GTFS-temps réel. Voir [discussion](https://github.com/google/transit/pull/64). 
+ * Définir la cardinalité sémantique pour les champs GTFS-temps réel. Voir [discussion](https://github.com/MobilityData/gtfs/pull/64). 
  
 #### 30 janvier 2015 
  

@@ -6,7 +6,7 @@
  
  [![Gem Version](https://badge.fury.io/rb/gtfs-realtime-bindings.svg)](https://badge.fury.io/rb/gtfs-realtime-bindings) 
  
- Fournit des classes Ruby générées à partir du [GTFS-realtime](https://github.com/google/transit/tree/master/gtfs- temps réel) Protocole Spécification du tampon. Ces classes vous permettront d’analyser un flux de données binaires en temps réel Protocol Buffer GTFS dans des objets Ruby. 
+ Fournit des classes Ruby générées à partir du [GTFS-realtime](https://github.com/MobilityData/gtfs/tree/master/gtfs- temps réel) Protocole Spécification du tampon. Ces classes vous permettront d’analyser un flux de données binaires en temps réel Protocol Buffer GTFS dans des objets Ruby. 
  
 !!! fail "Deprecated" 
  
@@ -39,4 +39,4 @@ for entity in feed.entity do
 end
 ``` 
  
- Pour plus de détails sur les conventions de dénomination des classes Ruby générées à partir de le [gtfs-realtime.proto](https://github.com/google/transit/blob/master/gtfs-realtime/proto/gtfs-realtime.proto), consultez le [le fichier source gtfs-realtime.pb.rb](https://github.com/MobilityData/gtfs-realtime-bindings/blob/master/ruby/lib/google/transit/gtfs-realtime.pb.rb). 
+ Pour plus de détails sur les conventions de dénomination des classes Ruby générées à partir de le [gtfs-realtime.proto](https://github.com/MobilityData/gtfs/blob/master/gtfs-realtime/proto/gtfs-realtime.proto), consultez le [le fichier source gtfs-realtime.pb.rb](https://github.com/MobilityData/gtfs-realtime-bindings/blob/master/ruby/lib/google/transit/gtfs-realtime.pb.rb). 

@@ -1,7 +1,7 @@
 # Liaisons de langage Golang GTFS-realtime 
  
  Fournit des structures Golang générées à partir du protocole 
- [GTFS-realtime](https://github.com/google/transit/tree/master/gtfs-realtime) Spécification du tampon. Ces structures vous permettront d’analyser un flux de données binaires en temps réel Protocol Buffer GTFS dans des objets Golang. 
+ [GTFS-realtime](https://github.com/MobilityData/gtfs/tree/master/gtfs-realtime) Spécification du tampon. Ces structures vous permettront d’analyser un flux de données binaires en temps réel Protocol Buffer GTFS dans des objets Golang. 
  
 ## Ajouter la dépendance 
  
@@ -66,4 +66,4 @@ func main() {
 }
 ``` 
  
- Pour plus de détails sur les conventions de dénomination des structures Golang générées à partir du [gtfs-realtime.proto](https://github.com/google/transit/blob/master/gtfs-realtime/proto/gtfs-realtime.proto), consultez le [Golang Generated Code](https://developers.google.com/protocol-buffers/docs/reference/go- généré) section du site des développeur·euse de Protocol Buffers. 
+ Pour plus de détails sur les conventions de dénomination des structures Golang générées à partir du [gtfs-realtime.proto](https://github.com/MobilityData/gtfs/blob/master/gtfs-realtime/proto/gtfs-realtime.proto), consultez le [Golang Generated Code](https://developers.google.com/protocol-buffers/docs/reference/go- généré) section du site des développeur·euse de Protocol Buffers. 

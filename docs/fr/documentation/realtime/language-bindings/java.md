@@ -2,7 +2,7 @@
  
  ![Version Maven Central](https://img.shields.io/maven-central/v/org.mobilitydata/gtfs-realtime-bindings.svg) 
  
- Fournit des classes Java générées à partir de la spécification [GTFS-realtime](https://github.com/google/transit/tree/master/gtfs-realtime) Protocol Buffer. Ces classes vous permettront d’analyser un flux de données binaire en temps réel Protocol Buffer GTFS dans des objets Java. 
+ Fournit des classes Java générées à partir de la spécification [GTFS-realtime](https://github.com/MobilityData/gtfs/tree/master/gtfs-realtime) Protocol Buffer. Ces classes vous permettront d’analyser un flux de données binaire en temps réel Protocol Buffer GTFS dans des objets Java. 
  
 ## Ajouter la dépendance 
  
@@ -50,7 +50,7 @@ public class GtfsRealtimeExample {
 }
 ```
  
- Pour plus de détails sur les conventions de dénomination des classes Java générées à partir du le [gtfs-realtime.proto](https://github.com/google/transit/blob/master/gtfs-realtime/proto/gtfs-realtime.proto), consultez le [Code généré Java](https://developers.google.com/protocol-buffers/docs/reference/java-generated) section du site des développeur·euse de Protocol Buffers. 
+ Pour plus de détails sur les conventions de dénomination des classes Java générées à partir du le [gtfs-realtime.proto](https://github.com/MobilityData/gtfs/blob/master/gtfs-realtime/proto/gtfs-realtime.proto), consultez le [Code généré Java](https://developers.google.com/protocol-buffers/docs/reference/java-generated) section du site des développeur·euse de Protocol Buffers. 
  
 ## Historique du projet
 

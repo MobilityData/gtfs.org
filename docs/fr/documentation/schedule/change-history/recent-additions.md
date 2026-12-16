@@ -2,11 +2,11 @@
  
  La référence de GTFS Schedule n’est pas gravée dans le marbre. Il s’agit plutôt d’une spécification ouverte développée et maintenue par la communauté des agences de transport en commun, des développeurs et d’autres parties prenantes qui utilisent GTFS. On s’attend à ce que cette communauté de producteurs et de consommateurs de données GTFS ait des propositions pour étendre la spécification afin de permettre de nouvelles capacités. 
  
- Pour contribuer au GTFS, lisez le [Processus de modification de GTFS Schedule](../../../../community/governance/gtfs_schedule_amendment_process) et suivez les discussions dans les <a href="https://github.com/google/transit/issues" target="_blank">issues</a> ouvertes et <a href="https://github.com/google/transit/pulls" target="_blank">les pull request</a> sur le GTFS répertoire Github ( <a href="https://github.com/google/transit" target="_blank">google/transit</a> ). ![](../../../assets/mark-github.svg) 
+ Pour contribuer au GTFS, lisez le [Processus de modification de GTFS Schedule](../../../../community/governance/gtfs_schedule_amendment_process) et suivez les discussions dans les <a href="https://github.com/MobilityData/gtfs/issues" target="_blank">issues</a> ouvertes et <a href="https://github.com/MobilityData/gtfs/pulls" target="_blank">les pull request</a> sur le GTFS répertoire Github ( <a href="https://github.com/MobilityData/gtfs" target="_blank">google/transit</a> ). ![](../../../assets/mark-github.svg) 
  
  <!-- <div class="row"> 
      <div class="active-container"> 
-         <h3 class="title"><a class="no-icon" href="https://github.com/google/transit/pull/303" target="_blank">Add trip-to-trip transfers with in-seat option</a></h3> 
+         <h3 class="title"><a class="no-icon" href="https://github.com/MobilityData/gtfs/pull/303" target="_blank">Add trip-to-trip transfers with in-seat option</a></h3> 
          <p class="maintainer">#303 opened on Jan 26, 2022 by <a class="no-icon" href="https://github.com/gcamp" target="_blank">gcamp</a></p> 
      </div> 
  </div> 
@@ -15,7 +15,7 @@
  <!-- <div class="row no-active"> 
      <div class="no-active-container"> 
          <h3 class="title">There are currently no active proposals for GTFS Schedule.</h3> 
-         <p class="prompt">Have a proposal? &ensp;➜&ensp; Open a <a href="https://github.com/google/transit/pulls" target="_blank">pull request</a>.</p> 
+         <p class="prompt">Have a proposal? &ensp;➜&ensp; Open a <a href="https://github.com/MobilityData/gtfs/pulls" target="_blank">pull request</a>.</p> 
      </div> 
  </div> 
  <div class="row"></div> --> 
@@ -26,7 +26,7 @@
 
 <div class="row"> 
     <div class="leftcontainer"> 
-        <h3 class="title"> <a href="https://github.com/google/transit/pull/433" class="no-icon" target="_blank">Adoptez GTFS Flex</a></h3> 
+        <h3 class="title"> <a href="https://github.com/MobilityData/gtfs/pull/433" class="no-icon" target="_blank">Adoptez GTFS Flex</a></h3> 
         <p class="maintainer">#433 par <a href="https://github.com/tzujenchanmbd" class="no-icon" target="_blank">tzujenchanmbd</a> a été fusionné le 19 mars 2024</p> 
 </div> 
 <div class="featurelist"> 
@@ -39,7 +39,7 @@
 
 <div class="row"> 
     <div class="leftcontainer"> 
-        <h3 class="title"> <a href="https://github.com/google/transit/pull/405" class="no-icon" target="_blank">Ajoutez les networks.txt et route_networks.txt</a></h3> 
+        <h3 class="title"> <a href="https://github.com/MobilityData/gtfs/pull/405" class="no-icon" target="_blank">Ajoutez les networks.txt et route_networks.txt</a></h3> 
         <p class="maintainer">#406 de <a href="https://github.com/tzujenchanmbd" class="no-icon" target="_blank">tzujenchanmbd</a> a été fusionné le 28 novembre 2023</p> 
     </div> 
     <div class="featurelist"> 
@@ -52,7 +52,7 @@
 
 <div class="row"> 
     <div class="leftcontainer"> 
-        <h3 class="title"> <a href="https://github.com/google/transit/pull/406" class="no-icon" target="_blank">Bonnes pratiques : ajouter des directives de publication d’ensembles de données<br> et bonnes pratiques pour tous les dossiers</a></h3> 
+        <h3 class="title"> <a href="https://github.com/MobilityData/gtfs/pull/406" class="no-icon" target="_blank">Bonnes pratiques : ajouter des directives de publication d’ensembles de données<br> et bonnes pratiques pour tous les dossiers</a></h3> 
         <p class="maintainer"> Le n°406 de <a href="https://github.com/Sergiodero" class="no-icon" target="_blank">Sergiodero</a> a été fusionné le 16 novembre 2023</p> 
     </div> 
     <div class="featurelist"> 
@@ -65,7 +65,7 @@
 
 <div class="row"> 
     <div class="leftcontainer"> 
-        <h3 class="title"> <a href="https://github.com/google/transit/pull/386" class="no-icon" target="_blank">Bonnes pratiques : ajouter une présence recommandée</a></h3> 
+        <h3 class="title"> <a href="https://github.com/MobilityData/gtfs/pull/386" class="no-icon" target="_blank">Bonnes pratiques : ajouter une présence recommandée</a></h3> 
         <p class="maintainer">#386 par <a href="https://github.com/emmambd" class="no-icon" target="_blank">emmambd</a> a été fusionné le 1er août 2023</p> 
     </div> 
     <div class="featurelist"> 
@@ -79,7 +79,7 @@
 
 <div class="row"> 
     <div class="leftcontainer"> 
-        <h3 class="title"> <a href="https://github.com/google/transit/pull/357" class="no-icon" target="_blank">Ajoutez des tarifs variables par heure ou par jour</a></h3> 
+        <h3 class="title"> <a href="https://github.com/MobilityData/gtfs/pull/357" class="no-icon" target="_blank">Ajoutez des tarifs variables par heure ou par jour</a></h3> 
         <p class="maintainer">#357 par <a href="https://github.com/isabelle-dr" class="no-icon" target="_blank">isabelle-dr</a> a été fusionné le 27 juillet 2023</p> 
     </div> 
     <div class="featurelist"> 
@@ -94,7 +94,7 @@
 
 <div class="row"> 
     <div class="leftcontainer"> 
-        <h3 class="title"> <a href="https://github.com/google/transit/pull/355" class="no-icon" target="_blank">Ajouter un support tarifaire</a></h3> 
+        <h3 class="title"> <a href="https://github.com/MobilityData/gtfs/pull/355" class="no-icon" target="_blank">Ajouter un support tarifaire</a></h3> 
         <p class="maintainer">#355 par <a href="https://github.com/isabelle-dr" class="no-icon" target="_blank">isabelle-dr</a> a été fusionné le 14 mars 2023</p> 
     </div> 
     <div class="featurelist"> 

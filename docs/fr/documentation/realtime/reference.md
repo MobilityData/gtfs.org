@@ -17,7 +17,7 @@ Les valeurs suivantes sont utilisées dans le champ * Requis* :
 * **Interdit sous condition**: ce champ est interdit sous certaines conditions, qui sont décrites dans le champ *Description*. En dehors de ces conditions, le champ est facultatif.
 * **Optionnel** : Ce champ est facultatif et n’a pas besoin d’être implémenté par les producteurs. Cependant, si les données sont disponibles dans les systèmes de localisation automatique des véhicules sous-jacents (par exemple, VehiclePosition `timestamp`), il est recommandé aux producteurs de fournir ces champs facultatifs lorsque cela est possible. 
 
-*Notez que les exigences sémantiques n’ont pas été définies dans la version 1.0 de GTFS-realtime, et par conséquent les flux avec `gtfs_realtime_version` de `1` peuvent ne pas répondre à ces exigences (voir [la proposition d’exigences sémantiques](https://github.com/google/transit/pull/64) pour plus de détails).* 
+*Notez que les exigences sémantiques n’ont pas été définies dans la version 1.0 de GTFS-realtime, et par conséquent les flux avec `gtfs_realtime_version` de `1` peuvent ne pas répondre à ces exigences (voir [la proposition d’exigences sémantiques](https://github.com/MobilityData/gtfs/pull/64) pour plus de détails).* 
 
 ### Cardinalité 
 
@@ -26,7 +26,7 @@ Les valeurs suivantes sont utilisées dans le champ * Requis* :
 * **Un** - Un seul élément peut être fourni pour ce champ. Cela correspond aux [cardinalités du tampon de protocole *obligatoire* et *facultatif*](https://developers.google.com/protocol-buffers/docs/proto#simple). 
 * **Plusieurs** - Plusieurs éléments (0, 1 ou plus) peuvent être fournis pour ce champ. Cela correspond à la [cardinalité *répétée* du tampon de protocole](https://developers.google.com/protocol-buffers/docs/proto#simple). 
 
-Faites toujours référence aux champs * Requis* et *Description* pour voir quand un champ est obligatoire, obligatoire sous condition ou facultatif. Veuillez faire référence à [`gtfs-realtime.proto`](https://github.com/google/transit/blob/master/gtfs-realtime/proto/gtfs-realtime.proto) pour la cardinalité du tampon de protocole. 
+Faites toujours référence aux champs * Requis* et *Description* pour voir quand un champ est obligatoire, obligatoire sous condition ou facultatif. Veuillez faire référence à [`gtfs-realtime.proto`](https://github.com/MobilityData/gtfs/blob/master/gtfs-realtime/proto/gtfs-realtime.proto) pour la cardinalité du tampon de protocole. 
 
 ### Types de données du tampon de protocole 
 
@@ -514,7 +514,7 @@ La relation entre ce trajet et le planning statique. Si un nouveau trajet est ef
 
 ## _message_ ModifiedTripSelector
 
-Lorsqu’un service est affecté par une modification de trajet, `ModifiedTripSelector` est utilisé pour sélectionner un trajet. Plus de détails dans la spécification [Trip Modification](https://github.com/google/transit/blob/master/gtfs-realtime/spec/en/trip-modifications.md#linkage-to-tripupdates).
+Lorsqu’un service est affecté par une modification de trajet, `ModifiedTripSelector` est utilisé pour sélectionner un trajet. Plus de détails dans la spécification [Trip Modification](https://github.com/MobilityData/gtfs/blob/master/gtfs-realtime/spec/en/trip-modifications.md#linkage-to-tripupdates).
 
 **Valeurs**
 
@@ -631,19 +631,19 @@ Représente un nouveau Stop ajouté dynamiquement au flux. Tous les champs sont 
 | _**Nom du champ**_ | _**Tapez**_ | _**Requis**_ | _**Cardinalité**_ | _**Description**_ | 
 |--------|------------|----------------|----------------------------------|-------------------| 
 | **stop_id** | [string](https://protobuf.dev/programming-guides/proto2/#scalar) | Requis | Un | Identifiant de l’arrêt. Doit être différent de tout « `stop_id` » défini dans le GTFS (CSV). | 
-| **stop_code** | [TranslatedString](#message-translatedstring) | Optionnel | Un | Voir la définition de [stops.stop_code](https://github.com/google/transit/blob/master/gtfs/spec/en/reference.md#stopstxt) dans (CSV) GTFS. | 
-| **stop_name** | [TranslatedString](#message-translatedstring) | Requis | Un | Voir la définition de [stops.stop_name](https://github.com/google/transit/blob/master/gtfs/spec/en/reference.md#stopstxt) dans (CSV) GTFS. | 
-| **tts_stop_name** | [TranslatedString](#message-translatedstring) | Optionnel | Un | Voir la définition de [stops.tts_stop_name](https://github.com/google/transit/blob/master/gtfs/spec/en/reference.md#stopstxt) dans (CSV) GTFS. | 
-| **stop_desc** | [TranslatedString](#message-translatedstring) | Optionnel | Un | Voir la définition de [stops.stop_desc](https://github.com/google/transit/blob/master/gtfs/spec/en/reference.md#stopstxt) dans (CSV) GTFS. | 
-| **stop_lat** | [float](https://protobuf.dev/programming-guides/proto2/#scalar) | Requis | Un | Voir la définition de [stops.stop_lat](https://github.com/google/transit/blob/master/gtfs/spec/en/reference.md#stopstxt) dans (CSV) GTFS. | 
-| **stop_lon** | [float](https://protobuf.dev/programming-guides/proto2/#scalar) | Requis | Un | Voir la définition de [stops.stop_lon](https://github.com/google/transit/blob/master/gtfs/spec/en/reference.md#stopstxt) dans (CSV) GTFS. | 
-| **zone_id** | [string](https://protobuf.dev/programming-guides/proto2/#scalar) | Optionnel | Un | Voir la définition de [stops.zone_id](https://github.com/google/transit/blob/master/gtfs/spec/en/reference.md#stopstxt) dans (CSV) GTFS. | 
-| **stop_url** | [TranslatedString](#message-translatedstring) | Optionnel | Un | Voir la définition de [stops.stop_url](https://github.com/google/transit/blob/master/gtfs/spec/en/reference.md#stopstxt) dans (CSV) GTFS. | 
-| **parent_station** | [string](https://protobuf.dev/programming-guides/proto2/#scalar) | Optionnel | Un | Voir la définition de [stops.parent_station](https://github.com/google/transit/blob/master/gtfs/spec/en/reference.md#stopstxt) dans (CSV) GTFS. | 
-| **stop_timezone** | [string](https://protobuf.dev/programming-guides/proto2/#scalar) | Optionnel | Un | Voir la définition de [stops.stop_timezone](https://github.com/google/transit/blob/master/gtfs/spec/en/reference.md#stopstxt) dans (CSV) GTFS. | 
-| **wheelchair_boarding** | [WheelchairBoarding](#enum-wheelchairboarding) | Optionnel | Un | Voir la définition de [stops.wheelchair_boarding](https://github.com/google/transit/blob/master/gtfs/spec/en/reference.md#stopstxt) dans (CSV) GTFS. | 
-| **level_id** | [string](https://protobuf.dev/programming-guides/proto2/#scalar) | Optionnel | Un | Voir la définition de [stops.level_id](https://github.com/google/transit/blob/master/gtfs/spec/en/reference.md#stopstxt) dans (CSV) GTFS. | 
-| **platform_code** | [TranslatedString](#message-translatedstring) | Optionnel | Un | Voir la définition de [stops.platform_code](https://github.com/google/transit/blob/master/gtfs/spec/en/reference.md#stopstxt) dans (CSV) GTFS. | 
+| **stop_code** | [TranslatedString](#message-translatedstring) | Optionnel | Un | Voir la définition de [stops.stop_code](https://github.com/MobilityData/gtfs/blob/master/gtfs/spec/en/reference.md#stopstxt) dans (CSV) GTFS. | 
+| **stop_name** | [TranslatedString](#message-translatedstring) | Requis | Un | Voir la définition de [stops.stop_name](https://github.com/MobilityData/gtfs/blob/master/gtfs/spec/en/reference.md#stopstxt) dans (CSV) GTFS. | 
+| **tts_stop_name** | [TranslatedString](#message-translatedstring) | Optionnel | Un | Voir la définition de [stops.tts_stop_name](https://github.com/MobilityData/gtfs/blob/master/gtfs/spec/en/reference.md#stopstxt) dans (CSV) GTFS. | 
+| **stop_desc** | [TranslatedString](#message-translatedstring) | Optionnel | Un | Voir la définition de [stops.stop_desc](https://github.com/MobilityData/gtfs/blob/master/gtfs/spec/en/reference.md#stopstxt) dans (CSV) GTFS. | 
+| **stop_lat** | [float](https://protobuf.dev/programming-guides/proto2/#scalar) | Requis | Un | Voir la définition de [stops.stop_lat](https://github.com/MobilityData/gtfs/blob/master/gtfs/spec/en/reference.md#stopstxt) dans (CSV) GTFS. | 
+| **stop_lon** | [float](https://protobuf.dev/programming-guides/proto2/#scalar) | Requis | Un | Voir la définition de [stops.stop_lon](https://github.com/MobilityData/gtfs/blob/master/gtfs/spec/en/reference.md#stopstxt) dans (CSV) GTFS. | 
+| **zone_id** | [string](https://protobuf.dev/programming-guides/proto2/#scalar) | Optionnel | Un | Voir la définition de [stops.zone_id](https://github.com/MobilityData/gtfs/blob/master/gtfs/spec/en/reference.md#stopstxt) dans (CSV) GTFS. | 
+| **stop_url** | [TranslatedString](#message-translatedstring) | Optionnel | Un | Voir la définition de [stops.stop_url](https://github.com/MobilityData/gtfs/blob/master/gtfs/spec/en/reference.md#stopstxt) dans (CSV) GTFS. | 
+| **parent_station** | [string](https://protobuf.dev/programming-guides/proto2/#scalar) | Optionnel | Un | Voir la définition de [stops.parent_station](https://github.com/MobilityData/gtfs/blob/master/gtfs/spec/en/reference.md#stopstxt) dans (CSV) GTFS. | 
+| **stop_timezone** | [string](https://protobuf.dev/programming-guides/proto2/#scalar) | Optionnel | Un | Voir la définition de [stops.stop_timezone](https://github.com/MobilityData/gtfs/blob/master/gtfs/spec/en/reference.md#stopstxt) dans (CSV) GTFS. | 
+| **wheelchair_boarding** | [WheelchairBoarding](#enum-wheelchairboarding) | Optionnel | Un | Voir la définition de [stops.wheelchair_boarding](https://github.com/MobilityData/gtfs/blob/master/gtfs/spec/en/reference.md#stopstxt) dans (CSV) GTFS. | 
+| **level_id** | [string](https://protobuf.dev/programming-guides/proto2/#scalar) | Optionnel | Un | Voir la définition de [stops.level_id](https://github.com/MobilityData/gtfs/blob/master/gtfs/spec/en/reference.md#stopstxt) dans (CSV) GTFS. | 
+| **platform_code** | [TranslatedString](#message-translatedstring) | Optionnel | Un | Voir la définition de [stops.platform_code](https://github.com/MobilityData/gtfs/blob/master/gtfs/spec/en/reference.md#stopstxt) dans (CSV) GTFS. | 
 
 ### _enum_ WheelchairBoarding 
 

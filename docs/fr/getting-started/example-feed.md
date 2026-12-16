@@ -1,6 +1,6 @@
 # Exemple de flux GTFS 
  
- Cet exemple de flux GTFS affiche des échantillons de données délimités par des virgules pour chaque fichier d’un flux de transit. Les exemples de fichiers de données présentés ici ne sont pas tous liés les uns aux autres. Vous pouvez également [télécharger un flux GTFS complet](https://github.com/google/transit/blob/master/gtfs/spec/en/examples/sample-feed-1.zip?raw=true) sous sa forme finale pour travailler également, ou parcourez les fichiers individuels de ce même flux en ligne [ici](https://github.com/google/transit/tree/master/gtfs/spec/en/examples/sample-feed-1). 
+ Cet exemple de flux GTFS affiche des échantillons de données délimités par des virgules pour chaque fichier d’un flux de transit. Les exemples de fichiers de données présentés ici ne sont pas tous liés les uns aux autres. Vous pouvez également [télécharger un flux GTFS complet](https://github.com/MobilityData/gtfs/blob/master/gtfs/spec/en/examples/sample-feed-1.zip?raw=true) sous sa forme finale pour travailler également, ou parcourez les fichiers individuels de ce même flux en ligne [ici](https://github.com/MobilityData/gtfs/tree/master/gtfs/spec/en/examples/sample-feed-1). 
  
 ## agency.txt 
  
