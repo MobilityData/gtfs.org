@@ -91,7 +91,7 @@ The **fare_transfer_type** is set to 0. This is also called an A + AB transfer, 
 
     Nonconsecutive transfers are still under development and not yet part of the official specification. However, they have been included in this guide to provide a comprehensive overview of the Fare implementation for Translink.
 
-    For more details on nonconsecutive transfers, refer to the associated [pull request](https://github.com/google/transit/pull/498) and [proposal](https://docs.google.com/document/d/1HBskmMx32W7whP-fQGlNlv0c1rgIe0jS8Dm4Rp3R_2I/edit?usp=sharing).
+    For more details on nonconsecutive transfers, refer to the associated [pull request](https://github.com/MobilityData/gtfs/pull/498) and [proposal](https://docs.google.com/document/d/1HBskmMx32W7whP-fQGlNlv0c1rgIe0jS8Dm4Rp3R_2I/edit?usp=sharing).
 
 Nonconsecutive transfers are required when one leg of a journey affects a later, non-adjacent leg. When nonconsecutive transfers are enabled for a transfer rule, that transfer rule can be applied between both consecutive and nonconsecutive legs. This ensures that all possible transfer combinations are considered.
 

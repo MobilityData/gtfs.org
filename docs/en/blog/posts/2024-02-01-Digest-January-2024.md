@@ -34,19 +34,19 @@ As always, thank you for looking out for the smaller transit agencies out there 
 
 **doconnoronca**
 
-Thanks for [asking for clarifications on short term service modifications](https://github.com/google/transit/issues/425), you sparked some valuable interactions. 
+Thanks for [asking for clarifications on short term service modifications](https://github.com/MobilityData/gtfs/issues/425), you sparked some valuable interactions. 
 
 
 ## 📢 Announcements
 
-**[Migration of Outstanding Best Practices issues and PRs #421](https://github.com/google/transit/issues/421) **
+**[Migration of Outstanding Best Practices issues and PRs #421](https://github.com/MobilityData/gtfs/issues/421) **
 
-As part of the GTFS Best Practices migration to the specification, MobilityData has transferred all outstanding issues and PRs to the GTFS specification repository. [Issue #421](https://github.com/google/transit/issues/421) provides a detailed explanation of the migration process and the proposed next steps. With this, we’re hoping to bring more visibility to pending Best Practices suggestions and to restart the discussion around them, so that any improvement that the community finds valuable can be carried forward.
+As part of the GTFS Best Practices migration to the specification, MobilityData has transferred all outstanding issues and PRs to the GTFS specification repository. [Issue #421](https://github.com/MobilityData/gtfs/issues/421) provides a detailed explanation of the migration process and the proposed next steps. With this, we’re hoping to bring more visibility to pending Best Practices suggestions and to restart the discussion around them, so that any improvement that the community finds valuable can be carried forward.
 
 
 ## 📂 Active Proposals
 
-**[GTFS-Flex #388](https://github.com/google/transit/pull/388)** 
+**[GTFS-Flex #388](https://github.com/MobilityData/gtfs/pull/388)** 
 
 The GTFS-Flex proposal allows passengers to discover demand-responsive services on trip planners; it has undergone multiple discussions and is currently being reviewed by contributors. 
 
@@ -59,7 +59,7 @@ The GTFS-Flex proposal allows passengers to discover demand-responsive services 
         * Existing location_groups.txt → location_group_stops.txt
         * New normalized file → location_groups.txt
 
-**[GTFS Trip-Modifications #403](https://github.com/google/transit/pull/403) **
+**[GTFS Trip-Modifications #403](https://github.com/MobilityData/gtfs/pull/403) **
 
 Trip-Modifications are modifications done to a trip to modify its shape, remove stops that are not served, and potentially add temporary stops. [Trip-Modifications is mainly used for visualizing detours and updating realtime predictions.](https://blog.transitapp.com/how-transit-and-swiftly-put-bus-detours-on-the-map/)
 
@@ -72,34 +72,34 @@ First meeting held on January 10, 2024. Items discussed:
 * Keeping a stop sequence only selector for stops or make a change to allow selection of stops with stop ids
     * There was agreement that the usefulness (and ease of production) of using stop_id is strong enough that we should make the change. Transit is going to work on a concrete proposal.
 
-**[[GTFS-Fares v2] Add rule_priority to fare_leg_rules.txt #418](https://github.com/google/transit/pull/418)**
+**[[GTFS-Fares v2] Add rule_priority to fare_leg_rules.txt #418](https://github.com/MobilityData/gtfs/pull/418)**
 
 The rule_priority field defines the order of priority in which matching rules are applied to legs, allowing certain rules to take precedence over others. Its presence acts as a trigger, shifting the empty semantics from "anything except" to “doesn’t affect matching”.
 
-**[[GTFS-Fares v2] Same fare product/media transfer behavior](https://github.com/google/transit/pull/423)** \
+**[[GTFS-Fares v2] Same fare product/media transfer behavior](https://github.com/MobilityData/gtfs/pull/423)** \
 A mechanism to differentiate whether specific transfer rules between two legs require the use of the same fare product/media. This mechanism can distinguish between a 'ticket-based system' (i.e., a product similar to a pass) and a 'stored-value system' (i.e., a general pay-as-you-go product). \
 
 
 
 ## 🔥 Most Active Conversations
 
-**[Modifications to the GTFS Governance: Phasing Plan #413](https://github.com/google/transit/issues/413)**
+**[Modifications to the GTFS Governance: Phasing Plan #413](https://github.com/MobilityData/gtfs/issues/413)**
 
 MobilityData suggests refinements to improve both the formal amendment process and informal aspects of GTFS governance. Included in the issue are common community-identified problems and a proposed phased plan.
 
 
 * Phase 1 is done: 
-    * [Addition of Issue templates on GitHub](https://github.com/google/transit/pull/417)
-    * [Release of GTFS Digest](https://github.com/google/transit/issues/419)
-    * [Modification of labels on GitHub](https://github.com/google/transit/labels) 
+    * [Addition of Issue templates on GitHub](https://github.com/MobilityData/gtfs/pull/417)
+    * [Release of GTFS Digest](https://github.com/MobilityData/gtfs/issues/419)
+    * [Modification of labels on GitHub](https://github.com/MobilityData/gtfs/labels) 
 * Phase 2 is in progress: 
     * Voting proposal in development
 
-**[Use Entity-Relationship Model as Definitive Reference #415](https://github.com/google/transit/issues/415) **
+**[Use Entity-Relationship Model as Definitive Reference #415](https://github.com/MobilityData/gtfs/issues/415) **
 
 Most discussions involve how the data is formatted, rather than explaining the structure itself. The suggestion is to have a clear and formal model that everyone can refer to, making discussions easier and avoiding confusion. The idea is to use tools like dbdiagram.io to visually represent and formalize the GTFS data model.
 
-**[Why is it recommeded that short term service modifications are excluded from GTFS? #425](https://github.com/google/transit/issues/425)**
+**[Why is it recommeded that short term service modifications are excluded from GTFS? #425](https://github.com/MobilityData/gtfs/issues/425)**
 
 The discussion is about why GTFS suggests using GTFS-realtime for service changes within a week. Contributors mention the buffer gives consumers time to digest the feed, helping them ensure data quality, fix errors, and showing new schedules on time. They also discuss managing many GTFS-realtime updates.
 
@@ -125,7 +125,7 @@ Topics : Review Backlog & One route behavior
 
 ## Join the GTFS Community
 
-**[GitHub: google/transit](https://github.com/google/transit)**: Share your ideas with the community! Join the official GTFS GitHub repository.
+**[GitHub: google/transit](https://github.com/MobilityData/gtfs)**: Share your ideas with the community! Join the official GTFS GitHub repository.
 
 **[GTFS-changes](https://groups.google.com/g/gtfs-changes)**: Get updates as soon as they happen, join the GTFS-changes google groups to get information about new pull requests and votes. 
 

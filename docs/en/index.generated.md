@@ -68,7 +68,7 @@ Join the official slack channel and participate in live chat with other GTFS con
 
 The google/transit repository on GitHub is where the standard lives. Propose ideas and engage in discussions.
 
-[Visit Github](https://github.com/google/transit)
+[Visit Github](https://github.com/MobilityData/gtfs)
 
 ### GTFS Digest
 

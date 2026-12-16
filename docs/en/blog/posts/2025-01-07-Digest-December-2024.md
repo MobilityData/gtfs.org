@@ -39,49 +39,49 @@ What a well written issue and on top of that, your first one! Well done!
 
 ## 🗳️ Currently Voting
 
-[**Clarify use of agency_fare_url #524**](https://github.com/google/transit/pull/524)  
+[**Clarify use of agency_fare_url #524**](https://github.com/MobilityData/gtfs/pull/524)  
 This PR extends the definition of agency_fare_url to also include URL pages with fare information instead of just pages that allow purchasing tickets.
 
 * *The voting period ends on January 20th at 23:59:59 UTC.*
 
-[**Specify the behaviour of TripUpdate.schedule_relationship = ADDED, and un-deprecate REPLACEMENT #504**](https://github.com/google/transit/pull/504)  
+[**Specify the behaviour of TripUpdate.schedule_relationship = ADDED, and un-deprecate REPLACEMENT #504**](https://github.com/MobilityData/gtfs/pull/504)  
 This PR specifies the behavior of ADDED, and un-deprecate REPLACEMENT, based on the implementation of OpenTripPlanner which specifies the whole journey to be added or replaced. Additional fields, such as headsigns, and pickup / drop-off types, are introduced as required to support the full specification of completely new trips.
 
 * *The voting period ends on January 15 at 23:59:59 UTC.*
 
 ## 🚀 Recently Adopted
 
-[**Add fare_leg_join_rules.txt #439**](https://github.com/google/transit/pull/439)  
+[**Add fare_leg_join_rules.txt #439**](https://github.com/MobilityData/gtfs/pull/439)  
 This Pull Request introduces the concept of *Effective Fare Leg* in the term definitions, adds fare_leg_join_rules.txt to define effective fare leg, and updates the network_id, from_area_id, to_area_id, from_timeframe_group_id, and to_timeframe_group_id fields in fare_leg_rules.txt to align with this new approach.
 
 * *This proposal is produced by Ito World and consumed by Google.* 
 
 ## 📂 Active Proposals
 
-[**[GTFS Fares v2] Add rider_categories.txt #511**](https://github.com/google/transit/pull/511)  
+[**[GTFS Fares v2] Add rider_categories.txt #511**](https://github.com/MobilityData/gtfs/pull/511)  
 The rider_categories.txt file is part of the GTFS-Fares v2 proposal, aimed at modeling rider categories that are eligible for certain fares.
 
-[**Addition of event_based_trips.txt to specification #527**](https://github.com/google/transit/pull/527)
-This PR builds on issue [#526](https://www.google.com/url?q=https://github.com/google/transit/issues/526&sa=D&source=docs&ust=1736197802148598&usg=AOvVaw05zhgBG-OjK_VKMYBNuHju), it suggests the addition of an event_based_trips.txt file to indicate to consumers and customers that applicable trips are post-event extras.
+[**Addition of event_based_trips.txt to specification #527**](https://github.com/MobilityData/gtfs/pull/527)
+This PR builds on issue [#526](https://www.google.com/url?q=https://github.com/MobilityData/gtfs/issues/526&sa=D&source=docs&ust=1736197802148598&usg=AOvVaw05zhgBG-OjK_VKMYBNuHju), it suggests the addition of an event_based_trips.txt file to indicate to consumers and customers that applicable trips are post-event extras.
 
 
 **Other open proposals:**
 
-* [Stop Time Events in the past should be kept #502](https://github.com/google/transit/pull/502)  
-* [Add stops.stop_access field #515](https://github.com/google/transit/pull/515)  
-* [[GTFS Fares v2] Add nonconsecutive_transfer_allowed field and clarify fare_transfer_type #498](https://github.com/google/transit/pull/498)  
-* [[GTFS Fares v2] Area Set matching predicates #483](https://github.com/google/transit/pull/483)  
-* [[GTFS-Fares v2] Fare product/media transfer behavior #423](https://github.com/google/transit/pull/423) 
+* [Stop Time Events in the past should be kept #502](https://github.com/MobilityData/gtfs/pull/502)  
+* [Add stops.stop_access field #515](https://github.com/MobilityData/gtfs/pull/515)  
+* [[GTFS Fares v2] Add nonconsecutive_transfer_allowed field and clarify fare_transfer_type #498](https://github.com/MobilityData/gtfs/pull/498)  
+* [[GTFS Fares v2] Area Set matching predicates #483](https://github.com/MobilityData/gtfs/pull/483)  
+* [[GTFS-Fares v2] Fare product/media transfer behavior #423](https://github.com/MobilityData/gtfs/pull/423) 
 
 ## 🔥 Most Active Conversations
 
-[**Add communication_period and impact_period to GTFS Service Alerts #521**](https://github.com/google/transit/issues/521)  
+[**Add communication_period and impact_period to GTFS Service Alerts #521**](https://github.com/MobilityData/gtfs/issues/521)  
 The GTFS Realtime Alert active_period field is ambiguous, as it could mean either the alert's display period or the disruption's duration. A proposal suggests adding communication_period for the alert's display and impact_period for the disruption timeframe to clarify its use.
 
-[**Add a provision for event-based trips (to support modeling of trips departing "x minutes following an event") #526**](https://github.com/google/transit/issues/526)
+[**Add a provision for event-based trips (to support modeling of trips departing "x minutes following an event") #526**](https://github.com/MobilityData/gtfs/issues/526)
 This issue proposes a GTFS method to model event-based routes whose return trips depend on the end time of the events. It suggests the addition of an event_based_trips.txt file to indicate to consumers and customers that applicable trips are post-event extras, operating based on an expected event end time.
 
-[**Best Practices: Reasonable lengths in unique ids #518**](https://github.com/google/transit/issues/518)  
+[**Best Practices: Reasonable lengths in unique ids #518**](https://github.com/MobilityData/gtfs/issues/518)  
 This issue proposes to introduce a best practice that sets a recommended character limit for any ID used in a GTFS feed, triggering a validator warning if a value exceeds 36 bytes.
 
 ### Slack conversations on #gtfs
@@ -112,7 +112,7 @@ Michael asked about a [previous PR to revive the removed replacement trips.](htt
 
 ## 💬 Join the GTFS Community
 
-[**GitHub: google/transit**](https://github.com/google/transit): Share your ideas with the community! Join the official GTFS GitHub repository.
+[**GitHub: google/transit**](https://github.com/MobilityData/gtfs): Share your ideas with the community! Join the official GTFS GitHub repository.
 
 [**GTFS-changes**](https://groups.google.com/g/gtfs-changes): Get updates as soon as they happen, join the GTFS-changes google groups to get information about new pull requests and votes. 
 

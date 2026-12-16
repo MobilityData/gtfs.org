@@ -6,7 +6,7 @@
 
 [![PHP version](https://badge.fury.io/ph/google%2Fgtfs-realtime-bindings.svg)](https://badge.fury.io/ph/google%2Fgtfs-realtime-bindings)
 
-Provides PHP classes generated from the [GTFS-realtime](https://github.com/google/transit/tree/master/gtfs-realtime) Protocol Buffer specification.  These classes will allow you to parse a binary Protocol Buffer GTFS-realtime data feed into PHP objects.
+Provides PHP classes generated from the [GTFS-realtime](https://github.com/MobilityData/gtfs/tree/master/gtfs-realtime) Protocol Buffer specification.  These classes will allow you to parse a binary Protocol Buffer GTFS-realtime data feed into PHP objects.
 
 For bindings in other languages, see the [gtfs-realtime-bindings](https://github.com/google/gtfs-realtime-bindings) project.
 
@@ -53,4 +53,4 @@ foreach ($feed->getEntityList() as $entity) {
 }
 ```
 
-For more details on the naming conventions for the PHP classes generated from the [gtfs-realtime.proto](https://github.com/google/transit/blob/master/gtfs-realtime/proto/gtfs-realtime.proto), check out the [the gtfs-realtime.php source file](https://github.com/google/gtfs-realtime-bindings-php/blob/master/src/gtfs-realtime.php).
+For more details on the naming conventions for the PHP classes generated from the [gtfs-realtime.proto](https://github.com/MobilityData/gtfs/blob/master/gtfs-realtime/proto/gtfs-realtime.proto), check out the [the gtfs-realtime.php source file](https://github.com/google/gtfs-realtime-bindings-php/blob/master/src/gtfs-realtime.php).
