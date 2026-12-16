@@ -68,7 +68,7 @@ GTFS Realtime se centra en el cambiante mundo del transporte público y ofrece a
 
 El repositorio google/transit en GitHub es donde el estándar vive. Proponga ideas y participe en discusiones.
 
-[Visite Github](https://github.com/google/transit)
+[Visite Github](https://github.com/MobilityData/gtfs)
 
 ### GTFS Digest
 

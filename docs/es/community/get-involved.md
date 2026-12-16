@@ -5,7 +5,7 @@
  - :simple-slack: Únase a [__Slack__](https://share.mobilitydata.org/slack) y preséntese con la comunidad. 
  - :material-newspaper-variant: suscríbete a [__GTFS Digest__](https://gtfs.org/blog/) para obtener actualizaciones mensuales sobre GTFS. 
  - :fontawesome-solid-user-group: Únase a [__GTFS Changes__](https://groups.google.com/g/gtfs-changes) Grupo de Google para mantenerse informado sobre el desarrollo. 
- - :simple-github: visite [__GitHub__](https://github.com/google/transit) para publicar problemas, participar en discusiones y proponer cambios. 
+ - :simple-github: visite [__GitHub__](https://github.com/MobilityData/gtfs) para publicar problemas, participar en discusiones y proponer cambios. 
  
 </div> 
  
@@ -67,7 +67,7 @@
  
     Se ha formado un grupo de trabajo para modificar el actual proceso de enmienda de especificaciones GTFS. 
  
-    [:octicons-arrow-right-24: Más información](https://github.com/google/transit/issues/436) 
+    [:octicons-arrow-right-24: Más información](https://github.com/MobilityData/gtfs/issues/436) 
  
 </div> 
  

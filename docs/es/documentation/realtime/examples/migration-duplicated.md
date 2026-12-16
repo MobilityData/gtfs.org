@@ -8,9 +8,9 @@ Esta guía de migración define cómo los productores y consumidores que usaban 
 
 *Si usted es un productor o consumidor que **no** ha usado la enumeración `ADDED`, no se requiere ninguna acción: puede producir/consumir viajes `NEW` y/o `DUPLICATED` sin producir/consumir ninguna entidad `ADDED` .* 
 
-Para obtener un historial completo de la enumeración `NEW`, consulte la [propuesta `NEW` y `REPLACEMENT` en GitHub](https://github.com/google/transit/pull/504).
+Para obtener un historial completo de la enumeración `NEW`, consulte la [propuesta `NEW` y `REPLACEMENT` en GitHub](https://github.com/MobilityData/gtfs/pull/504).
  
-Para obtener un historial completo de la enumeración `DUPLICATED`, consulte la propuesta [`DUPLICATED` en GitHub](https://github.com/google/transit/pull/221). 
+Para obtener un historial completo de la enumeración `DUPLICATED`, consulte la propuesta [`DUPLICATED` en GitHub](https://github.com/MobilityData/gtfs/pull/221). 
 
 ### A cuál migrar
 

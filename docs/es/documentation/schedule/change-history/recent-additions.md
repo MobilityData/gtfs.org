@@ -2,11 +2,11 @@
 
  La referencia del GTFS Schedule no está escrita en piedra. Más bien, es una especificación abierta desarrollada y mantenida por la comunidad de agencias de transporte, desarrolladores y otras partes interesadas que utilizan GTFS. Se espera que esta comunidad de productores y consumidores de datos GTFS tenga propuestas para ampliar la especificación para habilitar nuevas capacidades. 
  
- Para contribuir al GTFS, lea el [Proceso de modificación de GTFS Schedule](../../../../community/governance/gtfs_schedule_amendment_process) y siga las discusiones en los <a href="https://github.com/google/transit/issues" target="_blank">temas</a> abiertos y <a href="https://github.com/google/transit/pulls" target="_blank">las Pull Requests</a> en el GTFS Repositorio de Github ( <a href="https://github.com/google/transit" target="_blank">google/transit</a> ). ![](../../../assets/mark-github.svg) 
+ Para contribuir al GTFS, lea el [Proceso de modificación de GTFS Schedule](../../../../community/governance/gtfs_schedule_amendment_process) y siga las discusiones en los <a href="https://github.com/MobilityData/gtfs/issues" target="_blank">temas</a> abiertos y <a href="https://github.com/MobilityData/gtfs/pulls" target="_blank">las Pull Requests</a> en el GTFS Repositorio de Github ( <a href="https://github.com/MobilityData/gtfs" target="_blank">google/transit</a> ). ![](../../../assets/mark-github.svg) 
  
  <!-- <div class="row"> 
      <div class="active-container"> 
-         <h3 class="title"><a class="no-icon" href="https://github.com/google/transit/pull/303" target="_blank">Add trip-to-trip transfers with in-seat option</a></h3> 
+         <h3 class="title"><a class="no-icon" href="https://github.com/MobilityData/gtfs/pull/303" target="_blank">Add trip-to-trip transfers with in-seat option</a></h3> 
          <p class="maintainer">#303 opened on Jan 26, 2022 by <a class="no-icon" href="https://github.com/gcamp" target="_blank">gcamp</a></p> 
      </div> 
  </div> 
@@ -15,7 +15,7 @@
  <!-- <div class="row no-active"> 
      <div class="no-active-container"> 
          <h3 class="title">There are currently no active proposals for GTFS Schedule.</h3> 
-         <p class="prompt">Have a proposal? &ensp;➜&ensp; Open a <a href="https://github.com/google/transit/pulls" target="_blank">pull request</a>.</p> 
+         <p class="prompt">Have a proposal? &ensp;➜&ensp; Open a <a href="https://github.com/MobilityData/gtfs/pulls" target="_blank">pull request</a>.</p> 
      </div> 
  </div> 
  <div class="row"></div> --> 
@@ -26,7 +26,7 @@
  
 <div class="row"> 
     <div class="leftcontainer"> 
-        <h3 class="title"> <a href="https://github.com/google/transit/pull/433" class="no-icon" target="_blank">Adopción de GTFS Flex</a></h3> 
+        <h3 class="title"> <a href="https://github.com/MobilityData/gtfs/pull/433" class="no-icon" target="_blank">Adopción de GTFS Flex</a></h3> 
         <p class="maintainer">#433 por <a href="https://github.com/tzujenchanmbd" class="no-icon" target="_blank">tzujenchanmbd</a> se adoptó el 19 de marzo de 2024</p> 
     </div> 
     <div class="featurelist"> 
@@ -39,7 +39,7 @@
  
 <div class="row"> 
     <div class="leftcontainer"> 
-        <h3 class="title"> <a href="https://github.com/google/transit/pull/405" class="no-icon" target="_blank">networks.txt y route_networks.txt añadidos</a></h3> 
+        <h3 class="title"> <a href="https://github.com/MobilityData/gtfs/pull/405" class="no-icon" target="_blank">networks.txt y route_networks.txt añadidos</a></h3> 
         <p class="maintainer"># 406 por <a href="https://github.com/tzujenchanmbd" class="no-icon" target="_blank">tzujenchanmbd</a> se adoptó el 28 de noviembre de 2023</p> 
     </div> 
     <div class="featurelist"> 
@@ -52,7 +52,7 @@
  
 <div class="row"> 
     <div class="leftcontainer"> 
-        <h3 class="title"> <a href="https://github.com/google/transit/pull/406" class="no-icon" target="_blank">Mejores prácticas: agregar pautas de publicación <br> de feeds y recomendaciones para todos los archivos</a></h3> 
+        <h3 class="title"> <a href="https://github.com/MobilityData/gtfs/pull/406" class="no-icon" target="_blank">Mejores prácticas: agregar pautas de publicación <br> de feeds y recomendaciones para todos los archivos</a></h3> 
         <p class="maintainer">#406 por <a href="https://github.com/Sergiodero" class="no-icon" target="_blank">Sergiodero</a> se adoptó el 16 de noviembre de 2023</p> 
     </div> 
     <div class="featurelist"> 
@@ -65,7 +65,7 @@
  
 <div class="row"> 
     <div class="leftcontainer"> 
-        <h3 class="title"> <a href="https://github.com/google/transit/pull/386" class="no-icon" target="_blank">Mejores prácticas: agregar presencia recomendada</a></h3> 
+        <h3 class="title"> <a href="https://github.com/MobilityData/gtfs/pull/386" class="no-icon" target="_blank">Mejores prácticas: agregar presencia recomendada</a></h3> 
         <p class="maintainer">#386 por <a href="https://github.com/emmambd" class="no-icon" target="_blank">emmambd</a> se adoptó el 1 de agosto de 2023</p> 
     </div> 
     <div class="featurelist"> 
@@ -79,7 +79,7 @@
  
 <div class="row"> 
     <div class="leftcontainer"> 
-        <h3 class="title"> <a href="https://github.com/google/transit/pull/357" class="no-icon" target="_blank">Tarifas variables por hora o día añadidas</a></h3> 
+        <h3 class="title"> <a href="https://github.com/MobilityData/gtfs/pull/357" class="no-icon" target="_blank">Tarifas variables por hora o día añadidas</a></h3> 
         <p class="maintainer"># 357 de <a href="https://github.com/isabelle-dr" class="no-icon" target="_blank">isabelle-dr</a> se adoptó el 27 de julio de 2023</p> 
     </div> 
     <div class="featurelist"> 
@@ -94,7 +94,7 @@
  
 <div class="row"> 
     <div class="leftcontainer"> 
-        <h3 class="title"> <a href="https://github.com/google/transit/pull/355" class="no-icon" target="_blank">Medios de tarifa añadidos</a></h3> 
+        <h3 class="title"> <a href="https://github.com/MobilityData/gtfs/pull/355" class="no-icon" target="_blank">Medios de tarifa añadidos</a></h3> 
         <p class="maintainer">#355 por <a href="https://github.com/isabelle-dr" class="no-icon" target="_blank">isabelle-dr</a> se adoptó el 14 de marzo de 2023</p> 
     </div> 
     <div class="featurelist"> 

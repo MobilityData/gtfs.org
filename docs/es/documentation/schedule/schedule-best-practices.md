@@ -255,7 +255,7 @@
  
 ### ¿Por qué no simplemente cambiar la referencia GTFS? 
  
- ¡Buena pregunta! El proceso de examinar la Especificación, el uso de datos y las necesidades de hecho desencadenó algunos cambios en la Especificación (consulte [Pull Requests cerradas en GitHub](https://github.com/google/transit/pulls?q=is%3Apr+is%3Aclosed)). 
+ ¡Buena pregunta! El proceso de examinar la Especificación, el uso de datos y las necesidades de hecho desencadenó algunos cambios en la Especificación (consulte [Pull Requests cerradas en GitHub](https://github.com/MobilityData/gtfs/pulls?q=is%3Apr+is%3Aclosed)). 
  Las modificaciones de las referencias a las especificaciones están sujetas a un mayor nivel de escrutinio y comentarios que las Mejores Prácticas. Ciertas prácticas recomendadas se están fusionando en la especificación según su nivel de adopción y consenso de la comunidad. Con el tiempo, todas las mejores prácticas de GTFS podrían pasar a formar parte de la referencia principal de GTFS. 
  
 ### ¿Cómo comprobar la conformidad con estas mejores prácticas? 
@@ -268,7 +268,7 @@
  
 ### ¿Qué debo hacer si noto que un feed de datos GTFS no cumple con estas mejores prácticas? 
  
- Identifique el contacto para el feed, utilizando los campos propuestos [feed_contact_email o feed_contact_url](https://github.com/google/transit/pull/31/files) en *feed_info.txt* si existen, o buscar información de contacto en el sitio web de la agencia de transporte o del productor de piensos. Al comunicar el problema al productor de piensos, enlace a la mejor práctica GTFS específica que se esté analizando. (Ver ["Vincular a este documento"](#vincular-a-este-documento)). 
+ Identifique el contacto para el feed, utilizando los campos propuestos [feed_contact_email o feed_contact_url](https://github.com/MobilityData/gtfs/pull/31/files) en *feed_info.txt* si existen, o buscar información de contacto en el sitio web de la agencia de transporte o del productor de piensos. Al comunicar el problema al productor de piensos, enlace a la mejor práctica GTFS específica que se esté analizando. (Ver ["Vincular a este documento"](#vincular-a-este-documento)). 
  
 ### ¿Cómo me involucro? 
  
@@ -285,7 +285,7 @@
  
 # Cómo proponer o modificar las mejores prácticas GTFS publicadas 
  
- Las mejores prácticas están en proceso de fusionarse en la especificación. Si desea sugerir una nueva práctica recomendada, vaya al [repositorio GitHub de referencia GTFS](https://github.com/google/transit/) para abrir un problema o crear un PR, o comuníquese con [specifications@ mobiledata.org](mailto:specificaciones@mobilitydata.org). 
+ Las mejores prácticas están en proceso de fusionarse en la especificación. Si desea sugerir una nueva práctica recomendada, vaya al [repositorio GitHub de referencia GTFS](https://github.com/MobilityData/gtfs/) para abrir un problema o crear un PR, o comuníquese con [specifications@ mobiledata.org](mailto:specificaciones@mobilitydata.org). 
  
 ### Vincular a este documento 
  

@@ -170,7 +170,7 @@
  
     <div class="row"> 
     <div class="leftcontainer"> 
-    <h3 class="title"> <a href="https://github.com/google/transit/pull/212" class="no-icon" target="_blank">GTFS- OccupancyStatus</a></h3> 
+    <h3 class="title"> <a href="https://github.com/MobilityData/gtfs/pull/212" class="no-icon" target="_blank">GTFS- OccupancyStatus</a></h3> 
     <p class="maintainer"> Mantenido por <a href="https://mobilitydata.org/" class="no-icon" target="_blank">MobilityData</a></p> 
     </div> 
     <div class="featurelist"> 

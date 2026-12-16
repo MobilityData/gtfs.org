@@ -3,7 +3,7 @@
  [![Versión de NuGet](https://badge.fury.io/nu/GtfsRealtimeBindings.svg)](http://badge.fury.io/nu/GtfsRealtimeBindings ) 
  
  Proporciona clases .NET generadas a partir del 
- [GTFS-realtime](https://github.com/google/transit/tree/master/gtfs-realtime) Protocol 
+ [GTFS-realtime](https://github.com/MobilityData/gtfs/tree/master/gtfs-realtime) Protocol 
  búfer. Estas clases le permitirán analizar un protocolo binario 
  Buffer GTFS, fuente de datos en tiempo real en objetos C#. 
  
