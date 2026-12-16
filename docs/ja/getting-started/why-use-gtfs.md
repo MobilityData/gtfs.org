@@ -14,7 +14,7 @@ GTFS はコミュニティのコラボレーションによって発展し、継
 
 - **オープンなコラボレーション:**GTFS はオープン データ標準として機能し、誰でも変更や改善を加えることができます。
 - **ガイド付きの進化:**仕様の進化は [MobilityData](https://mobilitydata.org/) と呼ばれる独立した非営利団体によって監視されており、その変更は使いやすさ、後方互換性、実用的な変更という原則に従って行われます。 
-- **コミュニティ主導の開発:**GTFS 仕様は、[GitHub](https://github.com/google/transit) や [Slack](https://share.mobilitydata.org/slack) などのプラットフォームで促進されるコミュニティからの入力とレビューを通じて継続的に改良されています。
+- **コミュニティ主導の開発:**GTFS 仕様は、[GitHub](https://github.com/MobilityData/gtfs) や [Slack](https://share.mobilitydata.org/slack) などのプラットフォームで促進されるコミュニティからの入力とレビューを通じて継続的に改良されています。
 
 [:material-chat-processing: 参加する](../../community/get_involved){ .md-button .md-button--primary }
 [:material-map-plus: アクティブなプロジェクト](../../community/get_involved/#active-projects){ .md-button .md-button--primary }

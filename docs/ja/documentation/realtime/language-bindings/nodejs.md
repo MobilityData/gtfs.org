@@ -2,7 +2,7 @@
 
 [![npm バージョン](https://badge.fury.io/js/gtfs-realtime-bindings.svg)](http://badge.fury.io/js/gtfs-realtime-bindings)
 
-[GTFS-realtime](https://github.com/google/transit/tree/master/gtfs-realtime) プロトコル バッファ仕様から生成された JavaScript クラスとそれに関連する型を提供します。これらのクラスを使用すると、バイナリ プロトコル バッファ GTFS リアルタイム データ フィードを JavaScript オブジェクトに解析できます。
+[GTFS-realtime](https://github.com/MobilityData/gtfs/tree/master/gtfs-realtime) プロトコル バッファ仕様から生成された JavaScript クラスとそれに関連する型を提供します。これらのクラスを使用すると、バイナリ プロトコル バッファ GTFS リアルタイム データ フィードを JavaScript オブジェクトに解析できます。
 
 これらのバインディングは [Node.js](http://nodejs.org/) 環境で使用するように設計されていますが、少し努力すれば、他の JavaScript 環境でも使用できる可能性があります。
 
@@ -60,4 +60,4 @@ import fetch from "node-fetch";
 })();
 ```
 
-[gtfs-realtime.proto](https://github.com/google/transit/blob/master/gtfs-realtime/proto/gtfs-realtime.proto) から生成される JavaScript クラスの命名規則の詳細については、Protocol Buffer のシリアル化を処理するために使用する [ProtoBuf.js プロジェクト](https://github.com/dcodeIO/ProtoBuf.js/wiki) をご覧ください。
+[gtfs-realtime.proto](https://github.com/MobilityData/gtfs/blob/master/gtfs-realtime/proto/gtfs-realtime.proto) から生成される JavaScript クラスの命名規則の詳細については、Protocol Buffer のシリアル化を処理するために使用する [ProtoBuf.js プロジェクト](https://github.com/dcodeIO/ProtoBuf.js/wiki) をご覧ください。

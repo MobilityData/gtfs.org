@@ -2,11 +2,11 @@
 
 GTFS スケジュール リファレンスは、固定されたものではありません。GTFS を使用する交通事業者、開発者、その他の関係者のコミュニティによって開発および保守されているオープン仕様です。GTFS データのプロデューサーとコンシューマーのこのコミュニティは、新しい機能を有効にするために仕様を拡張するための提案をすることが期待されています。
 
-GTFS に貢献するには、[GTFS スケジュール修正プロセス](../../../../community/governance/gtfs_schedule_amendment_process) を読み、GTFS Github リポジトリ (<a href="https://github.com/google/transit" target="_blank">google/transit</a>) のオープンな <a href="https://github.com/google/transit/issues" target="_blank">問題</a> と <a href="https://github.com/google/transit/pulls" target="_blank">プル リクエスト</a> での議論に従ってください。 ![](../../../assets/mark-github.svg)
+GTFS に貢献するには、[GTFS スケジュール修正プロセス](../../../../community/governance/gtfs_schedule_amendment_process) を読み、GTFS Github リポジトリ (<a href="https://github.com/MobilityData/gtfs" target="_blank">google/transit</a>) のオープンな <a href="https://github.com/MobilityData/gtfs/issues" target="_blank">問題</a> と <a href="https://github.com/MobilityData/gtfs/pulls" target="_blank">プル リクエスト</a> での議論に従ってください。 ![](../../../assets/mark-github.svg)
 
 <!-- <div class="row">
     <div class="active-container">
-        <h3 class="title"><a class="no-icon" href="https://github.com/google/transit/pull/303" target="_blank">Add trip-to-trip transfers with in-seat option</a></h3>
+        <h3 class="title"><a class="no-icon" href="https://github.com/MobilityData/gtfs/pull/303" target="_blank">Add trip-to-trip transfers with in-seat option</a></h3>
         <p class="maintainer">#303 opened on Jan 26, 2022 by <a class="no-icon" href="https://github.com/gcamp" target="_blank">gcamp</a></p>
     </div>
 </div>
@@ -15,7 +15,7 @@ GTFS に貢献するには、[GTFS スケジュール修正プロセス](../../.
 <!-- <div class="row no-active">
     <div class="no-active-container">
         <h3 class="title">There are currently no active proposals for GTFS Schedule.</h3>
-        <p class="prompt">Have a proposal? &ensp;➜&ensp; Open a <a href="https://github.com/google/transit/pulls" target="_blank">pull request</a>.</p>
+        <p class="prompt">Have a proposal? &ensp;➜&ensp; Open a <a href="https://github.com/MobilityData/gtfs/pulls" target="_blank">pull request</a>.</p>
     </div>
 </div>
 <div class="row"></div> -->
@@ -26,7 +26,7 @@ GTFS に貢献するには、[GTFS スケジュール修正プロセス](../../.
 
 <div class="row">
 <div class="leftcontainer">
-<h3 class="title"><a href="https://github.com/google/transit/pull/433" class="no-icon" target="_blank">GTFS Flex を採用</a></h3>
+<h3 class="title"><a href="https://github.com/MobilityData/gtfs/pull/433" class="no-icon" target="_blank">GTFS Flex を採用</a></h3>
 <p class="maintainer">#433 by <a href="https://github.com/tzujenchanmbd" class="no-icon" target="_blank">tzujenchanmbd</a> は 2024 年 3 月 19 日に統合されました</p>
 </div>
 <div class="featurelist">
@@ -39,7 +39,7 @@ GTFS に貢献するには、[GTFS スケジュール修正プロセス](../../.
 
 <div class="row">
 <div class="leftcontainer">
-<h3 class="title"><a href="https://github.com/google/transit/pull/405" class="no-icon" target="_blank">networks.txt と route_networks.txt を追加</a></h3>
+<h3 class="title"><a href="https://github.com/MobilityData/gtfs/pull/405" class="no-icon" target="_blank">networks.txt と route_networks.txt を追加</a></h3>
 <p class="maintainer">#406 by <a href="https://github.com/tzujenchanmbd" class="no-icon" target="_blank">tzujenchanmbd</a> は 2023 年 11 月 28 日にマージされました</p>
 </div>
 <div class="featurelist">
@@ -52,7 +52,7 @@ GTFS に貢献するには、[GTFS スケジュール修正プロセス](../../.
 
 <div class="row">
 <div class="leftcontainer">
-<h3 class="title"><a href="https://github.com/google/transit/pull/406" class="no-icon" target="_blank">ベスト プラクティス: <br>すべてのファイルに対するデータセット<br>公開ガイドラインと実践推奨事項を追加します</a></h3>
+<h3 class="title"><a href="https://github.com/MobilityData/gtfs/pull/406" class="no-icon" target="_blank">ベスト プラクティス: <br>すべてのファイルに対するデータセット<br>公開ガイドラインと実践推奨事項を追加します</a></h3>
 <p class="maintainer">#406 by <a href="https://github.com/Sergiodero" class="no-icon" target="_blank">Sergiodero</a> は 2023 年 11 月 16 日にマージされました</p>
 </div>
 <div class="featurelist">
@@ -65,7 +65,7 @@ GTFS に貢献するには、[GTFS スケジュール修正プロセス](../../.
 
 <div class="row">
 <div class="leftcontainer">
-<h3 class="title"><a href="https://github.com/google/transit/pull/386" class="no-icon" target="_blank">ベスト プラクティス: 推奨プレゼンスを追加</a></h3>
+<h3 class="title"><a href="https://github.com/MobilityData/gtfs/pull/386" class="no-icon" target="_blank">ベスト プラクティス: 推奨プレゼンスを追加</a></h3>
 <p class="maintainer">#386 by <a href="https://github.com/emmambd" class="no-icon" target="_blank">emmambd</a> は 2023 年 8 月 1 日にマージされました</p>
 </div>
 <div class="featurelist">
@@ -79,7 +79,7 @@ GTFS に貢献するには、[GTFS スケジュール修正プロセス](../../.
 
 <div class="row">
 <div class="leftcontainer">
-<h3 class="title"><a href="https://github.com/google/transit/pull/357" class="no-icon" target="_blank">時間または曜日による変動運賃の追加</a></h3>
+<h3 class="title"><a href="https://github.com/MobilityData/gtfs/pull/357" class="no-icon" target="_blank">時間または曜日による変動運賃の追加</a></h3>
 <p class="maintainer">#357 by <a href="https://github.com/isabelle-dr" class="no-icon" target="_blank">isabelle-dr</a> は 2023 年 7 月 27 日にマージされました</p>
 </div>
 <div class="featurelist">
@@ -94,7 +94,7 @@ GTFS に貢献するには、[GTFS スケジュール修正プロセス](../../.
 
 <div class="row">
 <div class="leftcontainer">
-<h3 class="title"><a href="https://github.com/google/transit/pull/355" class="no-icon" target="_blank">料金メディアを追加します</a></h3>
+<h3 class="title"><a href="https://github.com/MobilityData/gtfs/pull/355" class="no-icon" target="_blank">料金メディアを追加します</a></h3>
 <p class="maintainer">#355 by <a href="https://github.com/isabelle-dr" class="no-icon" target="_blank">isabelle-dr</a> は 2023 年 3 月 14 日に統合されました</p>
 </div>
 <div class="featurelist">

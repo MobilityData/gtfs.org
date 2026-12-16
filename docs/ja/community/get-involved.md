@@ -10,7 +10,7 @@ description: GTFS コミュニティに参加して、最新情報を入手し�
 - :simple-slack: [__Slack__](https://share.mobilitydata.org/slack) に参加して、コミュニティに自己紹介してください。
 - :material-newspaper-variant: GTFS に関するすべての最新情報を毎月受け取るには、[__GTFS Digest__](https://gtfs.org/blog/) を購読してください。
 - :fontawesome-solid-user-group: 開発に関する最新情報を入手するには、[__GTFS Changes__](https://groups.google.com/g/gtfs-changes) Google グループに参加してください。
-- :simple-github: [__GitHub__](https://github.com/google/transit) にアクセスして、問題を投稿したり、変更に関するディスカッションに参加したり、変更を提案したりしてください。
+- :simple-github: [__GitHub__](https://github.com/MobilityData/gtfs) にアクセスして、問題を投稿したり、変更に関するディスカッションに参加したり、変更を提案したりしてください。
 
 </div> 
 
@@ -72,7 +72,7 @@ GTFS 仕様は固定されたものではありません。GTFS を使用する�
 
     現在の GTFS 仕様修正プロセスを変更するワーキング グループが結成されました。
 
-    [:octicons-arrow-right-24: 詳細](https://github.com/google/transit/issues/436)
+    [:octicons-arrow-right-24: 詳細](https://github.com/MobilityData/gtfs/issues/436)
 
 </div> 
 

@@ -2,7 +2,7 @@
 
 [![PyPI バージョン](https://badge.fury.io/py/gtfs-realtime-bindings.svg)](http://badge.fury.io/py/gtfs-realtime-bindings)
 
-[GTFS-realtime](https://github.com/google/transit/tree/master/gtfs-realtime) プロトコル バッファ仕様から生成された Python クラスを提供します。これらのクラスを使用すると、バイナリ プロトコル バッファ GTFS-realtime データ フィードを Python オブジェクトに解析できます。
+[GTFS-realtime](https://github.com/MobilityData/gtfs/tree/master/gtfs-realtime) プロトコル バッファ仕様から生成された Python クラスを提供します。これらのクラスを使用すると、バイナリ プロトコル バッファ GTFS-realtime データ フィードを Python オブジェクトに解析できます。
 
 ## 依存関係の追加
 
@@ -32,4 +32,4 @@ for entity in feed.entity:
     print(entity.trip_update)
 ```
 
-[gtfs-realtime.proto](https://github.com/google/transit/blob/master/gtfs-realtime/proto/gtfs-realtime.proto) から生成される Python クラスの命名規則の詳細については、Protocol Buffers 開発者サイトの [Python 生成コード](https://developers.google.com/protocol-buffers/docs/reference/python-generated) セクションをご覧ください。
+[gtfs-realtime.proto](https://github.com/MobilityData/gtfs/blob/master/gtfs-realtime/proto/gtfs-realtime.proto) から生成される Python クラスの命名規則の詳細については、Protocol Buffers 開発者サイトの [Python 生成コード](https://developers.google.com/protocol-buffers/docs/reference/python-generated) セクションをご覧ください。

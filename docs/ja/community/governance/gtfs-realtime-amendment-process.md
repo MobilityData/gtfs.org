@@ -8,7 +8,7 @@ GTFSGTFS realtime仕様は固定されたものではありません。GTFSGTFS 
 
 # GTFS realtimeへの新しいフィールドの追加 
 
-プロデューサーまたはコンシューマーがGTFS realtime仕様に新しいフィールドを追加することに関心がある場合は、[GTFS realtimeGitHub リポジトリ](https://github.com/google/transit) で提案フィールドを説明する新しい問題をするべきである、[GTFS realtimeメーリング リスト](https://groups.google.com/forum/#!forum/gtfs-realtime) でこの新しいフィールド (問題へのリンクを含む) を発表する必要があります。
+プロデューサーまたはコンシューマーがGTFS realtime仕様に新しいフィールドを追加することに関心がある場合は、[GTFS realtimeGitHub リポジトリ](https://github.com/MobilityData/gtfs) で提案フィールドを説明する新しい問題をするべきである、[GTFS realtimeメーリング リスト](https://groups.google.com/forum/#!forum/gtfs-realtime) でこの新しいフィールド (問題へのリンクを含む) を発表する必要があります。
 
 ## 実験的フィールド
 1.コミュニティが (a) 提案フィールドが有用であると思われること、および (b) フィールドのタイプ (`optional`と`repeated`、 `string`と`int`と`bool`) について合意に達した場合、 GTFS realtimemessageにフィールド番号が割り当てられ、[.proto file](../../../documentation/realtime/proto/) と、これが将来変更されるしてもよい*試験的* フィールドであることを示すドキュメントが必要です。
@@ -21,9 +21,9 @@ GTFSGTFS realtime仕様は固定されたものではありません。GTFSGTFS 
 
 ## 仕様修正プロセス
 1. プロトコル定義、仕様、ドキュメント ファイル (翻訳を除く) の関連部分をすべて更新した git ブランチを作成します。
-1. https://github.com/google/transit でpull requestを作成します。pull requestには、パッチの詳細な説明を含めるしなければならない。pull requestの作成者が _提唱者_ になります。
+1. https://github.com/MobilityData/gtfs でpull requestを作成します。pull requestには、パッチの詳細な説明を含めるしなければならない。pull requestの作成者が _提唱者_ になります。
 1. pull requestが登録されると、提唱者は [GTFS realtimeメーリング リスト](https://groups.google.com/forum/#!forum/gtfs-realtime) でそれを発表するしなければならないがあります。発表されると、pull requestは提案と見なされます。
-  - 提唱者は貢献者であるため、pull requestが承認される前に [貢献者ライセンス契約](https://github.com/google/transit/blob/master/CONTRIBUTING.md) に署名するしなければならない。
+  - 提唱者は貢献者であるため、pull requestが承認される前に [貢献者ライセンス契約](https://github.com/MobilityData/gtfs/blob/master/CONTRIBUTING.md) に署名するしなければならない。
 1. 提案について次に説明します。pull requestのコメントは、唯一のディスカッション フォーラムとして使用するするべきである。
   - ディスカッションは、アドボケートが必要と考える限り続きますが、少なくとも 7 暦日間は継続する必要がしなければならない。
   - アドボケートは、同意したコメントに基づいて、提案 (pull request) をタイムリーに更新する責任があります。
@@ -44,7 +44,7 @@ GTFSGTFS realtime仕様は固定されたものではありません。GTFSGTFS 
 1. 30 暦日間非アクティブのままになっているpull requestはすべてクローズされます。pull requestがクローズされると、対応する提案は放棄されたものとみなされます。アドボケートは、会話を継続または維持したい場合は、いつでもpull requestを再開してもよい。 
   - 提唱者は、公式仕様の一部としてではなく、[カスタム拡張機能](#_4)として機能を実装することを選択してもよい。
 1.提案が承認された場合:
-  - Google は、pull requestの投票されたバージョンをマージし (貢献者が [CLA](https://github.com/google/transit/blob/master/CONTRIBUTING.md) に署名している場合)、5 営業日以内にpull requestを実行することに尽力します。
+  - Google は、pull requestの投票されたバージョンをマージし (貢献者が [CLA](https://github.com/MobilityData/gtfs/blob/master/CONTRIBUTING.md) に署名している場合)、5 営業日以内にpull requestを実行することに尽力します。
   - Google は、[https://github.com/google/gtfs-realtime-bindings](https://github.com/google/gtfs-realtime-bindings) リポジトリをタイムリーに更新することに尽力します。提案の結果である gtfs-realtime-bindings へのコミットでは、提案のpull requestを参照するするべきである。
   - 翻訳は、元のpull requestに含めしてはいけない。
   Google は、サポートされている言語に関連する翻訳を最終的に更新する責任がありますが、コミュニティからの純粋な翻訳のプル リクエストは歓迎されており、すべての編集コメントに対応次第受け入れられます。
@@ -104,6 +104,6 @@ message MyTripDescriptorExtension {
 |1007|Transport for NSW|[timetable@transport.nsw.gov.au](mailto:timetable@transport.nsw.gov.au)|[グループディスカッション](https://groups.google.com/forum/#!msg/gtfs-realtime/WYwIs4Hd_E0/PbkMnELUAwAJ)|
 |1008|SEPTA- 南東ペンシルバニア交通局|[Gregory Apessos](mailto:GApessos@septa.org)|https://github.com/septadev|
 |1009|Swiftly|[mike@goswift.ly](mailto:mike@goswift.ly)|[グループディスカッション](https://groups.google.com/forum/#!msg/gtfs-realtime/mmnZV6L-2ls/wVWdknhLBwAJ)|
-|1010|IBI グループ|[Ritesh Warade](mailto:transitrealtime@ibigroup.com)|[サービスアラートの新しいタイムスタンプに関する GitHub 提案](https://github.com/google/transit/pull/134)|
+|1010|IBI グループ|[Ritesh Warade](mailto:transitrealtime@ibigroup.com)|[サービスアラートの新しいタイムスタンプに関する GitHub 提案](https://github.com/MobilityData/gtfs/pull/134)|
 |1013|MITFAHR\|DE\|ZENTRALE (MFDZ)|[Holger Bruch](mailto:holger.bruch@mfdz.de)|[グループディスカッション](https://groups.google.com/g/gtfs-realtime/c/IxYh-beoNoo)|
 |9000-9999|予約済み - 社内使用のみ|[GTFS コミュニティ](https://groups.google.com/forum/#!forum/gtfs-realtime)|[グループ ディスカッション](https://groups.google.com/g/gtfs-realtime/c/IxYh-beoNoo)|

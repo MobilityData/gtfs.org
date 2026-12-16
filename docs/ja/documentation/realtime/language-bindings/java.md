@@ -2,7 +2,7 @@
 
 ![Maven Central バージョン](https://img.shields.io/maven-central/v/org.mobilitydata/gtfs-realtime-bindings.svg)
 
-[GTFS-realtime](https://github.com/google/transit/tree/master/gtfs-realtime) プロトコル バッファ仕様から生成された Java クラスを提供します。これらのクラスを使用すると、バイナリ プロトコル バッファ GTFS-realtime データ フィードを Java オブジェクトに解析できます。
+[GTFS-realtime](https://github.com/MobilityData/gtfs/tree/master/gtfs-realtime) プロトコル バッファ仕様から生成された Java クラスを提供します。これらのクラスを使用すると、バイナリ プロトコル バッファ GTFS-realtime データ フィードを Java オブジェクトに解析できます。
 
 ## 依存関係の追加 
 
@@ -49,7 +49,7 @@ public class GtfsRealtimeExample {
 }
 ```
 
-[gtfs-realtime.proto](https://github.com/google/transit/blob/master/gtfs-realtime/proto/gtfs-realtime.proto) から生成される Java クラスの命名規則の詳細については、[Java 生成コード](https://developers.google.com/protocol-buffers/docs/reference/java-generated) セクションの Protocol Buffers 開発者向けセクションをご覧ください。
+[gtfs-realtime.proto](https://github.com/MobilityData/gtfs/blob/master/gtfs-realtime/proto/gtfs-realtime.proto) から生成される Java クラスの命名規則の詳細については、[Java 生成コード](https://developers.google.com/protocol-buffers/docs/reference/java-generated) セクションの Protocol Buffers 開発者向けセクションをご覧ください。
 
 ## プロジェクト履歴
 

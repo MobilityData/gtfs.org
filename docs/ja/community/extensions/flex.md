@@ -20,7 +20,7 @@ GTFS Flex は、デマンド レスポンシブ交通サービスの発見可能
 -**ポイントツーゾーン・サービス**: 乗客は駅などの固定の停留所で乗車し、エリア内の任意の場所で下車できます。またはその逆も可能です。一部の場所からの出発は、他のサービスに合わせてスケジュールまたは時間調整されます。
 -**ポイント逸脱またはチェックポイント サービス**: 乗客は固定の停留所で乗車し、順序付けられていない停留所等のリスト内の任意の場所で降車するか、その逆を行うことができます。運転手は、リクエストがあった停留所等でのみサービスを提供します。
 
-詳細については、[元の提案](https://github.com/MobilityData/gtfs-flex/blob/master/spec/reference.md)および[問題#382](https://github.com/google/transit/issues/382)(スコープを変更したためクローズ)を参照してください。
+詳細については、[元の提案](https://github.com/MobilityData/gtfs-flex/blob/master/spec/reference.md)および[問題#382](https://github.com/MobilityData/gtfs/issues/382)(スコープを変更したためクローズ)を参照してください。
 
 6 月 28 日の作業会議では、グループ コミュニティ間で、現在生成および消費されているすべてのフィールドをカバーするイテレーションを行うことが合意されました。したがって、[採用トラッカー](#_3)で`**議論中**`と表示されるすべてのフィールドがこのPRに含まれています。
 
@@ -38,11 +38,11 @@ GTFS Flex は、デマンド レスポンシブ交通サービスの発見可能
 
 アンガーミュンデとアンガーミュンデの [RufBus](https://uvg-online.com/rufbus-angermuende/) の [データ例](https://docs.google.com/spreadsheets/d/1w5EHuHfxvejqApJFHA1Z0K2KytD9zahwbf8zyRlP_Ls/edit#gid=1451132209) を以下に示します。ガーツァー、ドイツ。下の画像は、便プランナーでデータがどのように表示されるかを示した例です。
 
- <img src="https://github.com/google/transit/assets/126435471/c986f79a-0164-4e38-a552-7e37405fe133" width="180" height="400"> 
+ <img src="https://github.com/MobilityData/gtfs/assets/126435471/c986f79a-0164-4e38-a552-7e37405fe133" width="180" height="400"> 
 
 投稿全体を読んだり、会話に参加したりするには、プルリクエストページにアクセスしてください。 
 
-[プルリクエストを見る](https://github.com/google/transit/pull/388){ .md-button .md-button--primary}
+[プルリクエストを見る](https://github.com/MobilityData/gtfs/pull/388){ .md-button .md-button--primary}
 
 [Slack で #gtfs-flex に参加する](https://share.mobilitydata.org/slack){ .md-button .md-button--primary}
 
@@ -80,8 +80,8 @@ GTFS Flex は、デマンド レスポンシブ交通サービスの発見可能
 - **2018**: MobilityData が GTFS-Flex の管理者となり、GTFS-Flex v2 を提案
 - **2020年11月**: GTFS-Flex と OTP2 の最新バージョンのリポジトリが GTFS-Flex v2 データを取り込む
 - **2022年5月**: MnDoT パイロットの開始 (Cambridge Systematics、MNDoT、Token Transit、Transit、Trillium (OptiBus))。
-- **2023年5月**: <a href="https://github.com/google/transit/issues/382" target="_blank">GTFS-Flexの作業:サービス検出の開始</a>
+- **2023年5月**: <a href="https://github.com/MobilityData/gtfs/issues/382" target="_blank">GTFS-Flexの作業:サービス検出の開始</a>
 - **2023年6月**: <a href="https://mobilitydata.org/recap-mobilitydata-working-meeting-gtfs-flex-service-discovery/" target="_blank">GTFS-Flexの概念ワーキングミーティングを開催</a>
-- **2023年7月**: <a href="https://github.com/google/transit/pull/388" target="_blank">プルリクエスト#388を公開</a>
-- **2023年8月と9月**: <a href="https://github.com/google/transit/pull/388" target="_blank">「GTFSでGeoJSONを使用?」を開催議論</a>
-- **2024年3月**: <a href="https://github.com/google/transit/pull/433" target="_blank">GTFS Flex が正式に採用されました</a>
+- **2023年7月**: <a href="https://github.com/MobilityData/gtfs/pull/388" target="_blank">プルリクエスト#388を公開</a>
+- **2023年8月と9月**: <a href="https://github.com/MobilityData/gtfs/pull/388" target="_blank">「GTFSでGeoJSONを使用?」を開催議論</a>
+- **2024年3月**: <a href="https://github.com/MobilityData/gtfs/pull/433" target="_blank">GTFS Flex が正式に採用されました</a>

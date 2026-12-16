@@ -252,7 +252,7 @@ GTFS ベスト プラクティスが調整されていないと、GTFS を利用
 
 ### GTFS 参照を変更しないのはなぜですか?
 
-よい質問です。仕様、データの使用法、ニーズを調査するプロセスによって、実際に仕様にいくつかの変更が加えられました ([GitHub のクローズされたプル リクエスト](https://github.com/google/transit/pulls?q=is%3Apr+is%3Aclosed) を参照)。
+よい質問です。仕様、データの使用法、ニーズを調査するプロセスによって、実際に仕様にいくつかの変更が加えられました ([GitHub のクローズされたプル リクエスト](https://github.com/MobilityData/gtfs/pulls?q=is%3Apr+is%3Aclosed) を参照)。
 仕様参照の修正は、ベスト プラクティスよりも厳しい精査とコメントの対象となります。特定のベスト プラクティスは、採用レベルとコミュニティの合意に基づいて仕様に統合されています。最終的には、すべての GTFS ベスト プラクティスがコア GTFS リファレンスの一部になる可能性があります。
 
 ### これらのベスト プラクティスへの準拠を確認するにはどうすればよいですか？
@@ -265,7 +265,7 @@ Canonical GTFS schedule Validator は、これらのベスト プラクティス
 
 ### GTFS データ フィードがこれらのベスト プラクティスに準拠していないことに気付いた場合はどうすればするべきであるか?
 
-`feed_info.txt` に [proposed feed\_contact\_email or feed\_contact\_url](https://github.com/google/transit/pull/31/files) フィールドがある場合はそれを使用して、または交通事業者またはフィード プロデューサーのウェブサイトで連絡先情報を検索して、フィードの連絡先を特定します。フィード プロデューサーに問題を伝えるときは、議論中の特定の GTFS ベスト プラクティスにリンクします。 （[`このドキュメントへのリンク`](#_14)を参照してください）。
+`feed_info.txt` に [proposed feed\_contact\_email or feed\_contact\_url](https://github.com/MobilityData/gtfs/pull/31/files) フィールドがある場合はそれを使用して、または交通事業者またはフィード プロデューサーのウェブサイトで連絡先情報を検索して、フィードの連絡先を特定します。フィード プロデューサーに問題を伝えるときは、議論中の特定の GTFS ベスト プラクティスにリンクします。 （[`このドキュメントへのリンク`](#_14)を参照してください）。
 
 ### 参加するにはどうすればいいですか？
 
@@ -284,7 +284,7 @@ GTFS ベスト プラクティスを維持する目的は次のとおりです�
 
 ### 公開されている GTFS ベスト プラクティスを提案または修正する方法
 
-ベスト プラクティスは、現在仕様に統合中です。新しいベスト プラクティスを提案したい場合は、[GTFS リファレンス GitHub リポジトリ](https://github.com/google/transit/) にアクセスして問題を報告または PR を作成するか、[specifications@mobilitydata.org](mailto:specifications@mobilitydata.org) にお問い合わせください。
+ベスト プラクティスは、現在仕様に統合中です。新しいベスト プラクティスを提案したい場合は、[GTFS リファレンス GitHub リポジトリ](https://github.com/MobilityData/gtfs/) にアクセスして問題を報告または PR を作成するか、[specifications@mobilitydata.org](mailto:specifications@mobilitydata.org) にお問い合わせください。
 
 ### このドキュメントへのリンク
 
